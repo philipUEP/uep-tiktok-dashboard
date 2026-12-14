@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:16:27.934527+00:00",
+  "generated_at": "2026-12-14T13:19:41.733453+00:00",
   "weeks": [
     {
       "total_gmv": 1920.46,
@@ -53,9 +53,9 @@
       "_range": "2026-11-30 to 2026-12-06"
     },
     {
-      "total_gmv": 4384.37,
-      "platform_orders": 122,
-      "total_units_sold": 130.0,
+      "total_gmv": 4532.89,
+      "platform_orders": 127,
+      "total_units_sold": 135.0,
       "affiliate_gmv": 1403.6,
       "live_gmv": 158.58,
       "video_views": 89138,
@@ -75,19 +75,19 @@
       1920.46,
       3043.51,
       2738.81,
-      4384.37
+      4532.89
     ],
     "platform_orders": [
       84.0,
       130.0,
       90.0,
-      122.0
+      127.0
     ],
     "total_units_sold": [
       90.0,
       139.0,
       95.0,
-      130.0
+      135.0
     ],
     "affiliate_gmv": [
       1234.9,
@@ -176,17 +176,17 @@
     {
       "metric": "platform_orders",
       "label": "Orders",
-      "current": 122.0,
+      "current": 127.0,
       "prior": 90.0,
-      "pct": 35.6,
+      "pct": 41.1,
       "direction": "up"
     },
     {
       "metric": "total_units_sold",
       "label": "Units",
-      "current": 130.0,
+      "current": 135.0,
       "prior": 95.0,
-      "pct": 36.8,
+      "pct": 42.1,
       "direction": "up"
     },
     {
@@ -208,9 +208,9 @@
     {
       "metric": "total_gmv",
       "label": "GMV",
-      "current": 4384.37,
+      "current": 4532.89,
       "prior": 2738.81,
-      "pct": 60.1,
+      "pct": 65.5,
       "direction": "up"
     },
     {
@@ -277,14 +277,14 @@
     }
   ],
   "ratios": {
-    "gmv_per_sample_shipped": 11.57,
+    "gmv_per_sample_shipped": 11.96,
     "reply_rate_pct": 6.61,
     "videos_per_creator": 1.7,
-    "live_share_of_gmv_pct": 3.6,
-    "affiliate_share_of_gmv_pct": 32.0
+    "live_share_of_gmv_pct": 3.5,
+    "affiliate_share_of_gmv_pct": 31.0
   },
   "freshness": {
-    "pull_age_days": 0.3,
+    "pull_age_days": 0.6,
     "data_through": "2026-12-13"
   },
   "note": "Deterministic signal set from the Cruva REST API. The insights agent interprets these; the numbers are ground truth."
