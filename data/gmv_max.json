@@ -1,81 +1,65 @@
 {
   "_provenance": {
     "source": "Cruva REST /ads/campaigns",
-    "pulled_on": "2026-11-27"
+    "pulled_on": "2026-12-14"
   },
   "periods": {
     "week": {
-      "range": "2026-11-16 to 2026-11-22",
+      "range": "2026-12-07 to 2026-12-13",
       "totals": {
-        "revenue": 1452.63,
-        "spend": 954.28,
-        "orders": 62,
-        "roi": 1.522
+        "revenue": 958.56,
+        "spend": 1539.81,
+        "orders": 17,
+        "roi": 0.623
       },
       "campaigns": [
         {
-          "name": "BFCM Repel GMV Max Campaign",
-          "campaign_id": "1881446278604817",
-          "revenue": 627.9,
-          "spend": 361.66,
-          "roi": 1.736,
-          "orders": 29,
-          "cost_per_order": 12.47,
-          "roas_target": 1.8,
+          "name": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
+          "campaign_id": "1884040869610658",
+          "revenue": 669.6,
+          "spend": 1024.92,
+          "roi": 0.653,
+          "orders": 12,
+          "cost_per_order": 85.41,
+          "roas_target": 2.0,
           "status": "ENABLE",
-          "start": "2026-11-10",
+          "start": "2026-12-08",
           "product_ids": [
-            "1732530504119718107"
+            "1732777280888475867"
           ],
-          "budget": 200.0
+          "budget": 3880.0
         },
         {
-          "name": "BFCM Screendoor GMV Max ",
-          "campaign_id": "1881445487256609",
-          "revenue": 610.08,
-          "spend": 296.08,
-          "roi": 2.061,
-          "orders": 28,
-          "cost_per_order": 10.57,
-          "roas_target": 2.1,
+          "name": "Holiday Haul_Elevate_12-01-2026",
+          "campaign_id": "1883303012592753",
+          "revenue": 227.96,
+          "spend": 315.77,
+          "roi": 0.722,
+          "orders": 4,
+          "cost_per_order": 78.94,
+          "roas_target": 3.0,
           "status": "ENABLE",
-          "start": "2026-11-10",
-          "product_ids": [
-            "1729391862339113179"
-          ],
-          "budget": 300.0
-        },
-        {
-          "name": "BFCM Seat Cushion GMV Max",
-          "campaign_id": "1881572494944289",
-          "revenue": 214.65,
-          "spend": 274.95,
-          "roi": 0.781,
-          "orders": 5,
-          "cost_per_order": 54.99,
-          "roas_target": 1.7,
-          "status": "ENABLE",
-          "start": "2026-11-11",
-          "product_ids": [
-            "1729394250782118107"
-          ],
-          "budget": 150.0
-        },
-        {
-          "name": "BFCM Elevate Seat Cushion GMV Max",
-          "campaign_id": "1881445716726193",
-          "revenue": 0,
-          "spend": 21.59,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 2.2,
-          "status": "ENABLE",
-          "start": "2026-11-10",
+          "start": "2026-12-02",
           "product_ids": [
             "1732530411400171739"
           ],
           "budget": 125.0
+        },
+        {
+          "name": "HolidayHaul_CloudFur_12-01-2026",
+          "campaign_id": "1883302728911873",
+          "revenue": 61.0,
+          "spend": 199.12,
+          "roi": 0.306,
+          "orders": 1,
+          "cost_per_order": 199.12,
+          "roas_target": 2.0,
+          "status": "DISABLE",
+          "start": "2026-12-02",
+          "product_ids": [
+            "1732777280888475867"
+          ],
+          "budget": 500.0
         },
         {
           "name": "EOS, BP, CB GMV MAX BETA",
@@ -684,6 +668,38 @@
           "budget": 400.0
         },
         {
+          "name": "BFCM Screendoor GMV Max ",
+          "campaign_id": "1881445487256609",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 2.1,
+          "status": "ENABLE",
+          "start": "2026-11-10",
+          "product_ids": [
+            "1729391862339113179"
+          ],
+          "budget": 300.0
+        },
+        {
+          "name": "BFCM Elevate Seat Cushion GMV Max",
+          "campaign_id": "1881445716726193",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 2.2,
+          "status": "DISABLE",
+          "start": "2026-11-10",
+          "product_ids": [
+            "1732530411400171739"
+          ],
+          "budget": 125.0
+        },
+        {
           "name": "BFCM Car Seat Cushion GMV Max",
           "campaign_id": "1881446038169601",
           "revenue": 0,
@@ -700,6 +716,38 @@
           "budget": 150.0
         },
         {
+          "name": "BFCM Repel GMV Max Campaign",
+          "campaign_id": "1881446278604817",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 1.8,
+          "status": "ENABLE",
+          "start": "2026-11-10",
+          "product_ids": [
+            "1732530504119718107"
+          ],
+          "budget": 200.0
+        },
+        {
+          "name": "BFCM Seat Cushion GMV Max",
+          "campaign_id": "1881572494944289",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 1.7,
+          "status": "DISABLE",
+          "start": "2026-11-11",
+          "product_ids": [
+            "1729394250782118107"
+          ],
+          "budget": 150.0
+        },
+        {
           "name": "Tiktok shop promotion autocreated_20261125223002",
           "campaign_id": "1882865722972194",
           "revenue": 0,
@@ -708,7 +756,7 @@
           "orders": 0,
           "cost_per_order": 0,
           "roas_target": 10.0,
-          "status": "ENABLE",
+          "status": "DISABLE",
           "start": "2026-12-02",
           "product_ids": [
             "1732777280888475867"
@@ -718,22 +766,54 @@
       ]
     },
     "14d": {
-      "range": "2026-11-09 to 2026-11-22",
+      "range": "2026-11-30 to 2026-12-13",
       "totals": {
-        "revenue": 2807.15,
-        "spend": 1608.96,
-        "orders": 121,
-        "roi": 1.745
+        "revenue": 1877.35,
+        "spend": 2132.92,
+        "orders": 48,
+        "roi": 0.88
       },
       "campaigns": [
         {
+          "name": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
+          "campaign_id": "1884040869610658",
+          "revenue": 669.6,
+          "spend": 1024.92,
+          "roi": 0.653,
+          "orders": 12,
+          "cost_per_order": 85.41,
+          "roas_target": 2.0,
+          "status": "ENABLE",
+          "start": "2026-12-08",
+          "product_ids": [
+            "1732777280888475867"
+          ],
+          "budget": 3880.0
+        },
+        {
+          "name": "Holiday Haul_Elevate_12-01-2026",
+          "campaign_id": "1883303012592753",
+          "revenue": 459.72,
+          "spend": 517.6,
+          "roi": 0.888,
+          "orders": 8,
+          "cost_per_order": 64.7,
+          "roas_target": 3.0,
+          "status": "ENABLE",
+          "start": "2026-12-02",
+          "product_ids": [
+            "1732530411400171739"
+          ],
+          "budget": 125.0
+        },
+        {
           "name": "BFCM Screendoor GMV Max ",
           "campaign_id": "1881445487256609",
-          "revenue": 1585.17,
-          "spend": 701.22,
-          "roi": 2.261,
-          "orders": 70,
-          "cost_per_order": 10.02,
+          "revenue": 417.58,
+          "spend": 176.3,
+          "roi": 2.369,
+          "orders": 19,
+          "cost_per_order": 9.28,
           "roas_target": 2.1,
           "status": "ENABLE",
           "start": "2026-11-10",
@@ -745,11 +825,11 @@
         {
           "name": "BFCM Repel GMV Max Campaign",
           "campaign_id": "1881446278604817",
-          "revenue": 1007.33,
-          "spend": 586.83,
-          "roi": 1.717,
-          "orders": 46,
-          "cost_per_order": 12.76,
+          "revenue": 129.14,
+          "spend": 72.67,
+          "roi": 1.777,
+          "orders": 6,
+          "cost_per_order": 12.11,
           "roas_target": 1.8,
           "status": "ENABLE",
           "start": "2026-11-10",
@@ -759,31 +839,31 @@
           "budget": 200.0
         },
         {
-          "name": "BFCM Seat Cushion GMV Max",
-          "campaign_id": "1881572494944289",
-          "revenue": 214.65,
-          "spend": 293.34,
-          "roi": 0.732,
-          "orders": 5,
-          "cost_per_order": 58.67,
-          "roas_target": 1.7,
-          "status": "ENABLE",
-          "start": "2026-11-11",
+          "name": "HolidayHaul_CloudFur_12-01-2026",
+          "campaign_id": "1883302728911873",
+          "revenue": 111.2,
+          "spend": 328.4,
+          "roi": 0.339,
+          "orders": 2,
+          "cost_per_order": 164.2,
+          "roas_target": 2.0,
+          "status": "DISABLE",
+          "start": "2026-12-02",
           "product_ids": [
-            "1729394250782118107"
+            "1732777280888475867"
           ],
-          "budget": 150.0
+          "budget": 500.0
         },
         {
           "name": "BFCM Elevate Seat Cushion GMV Max",
           "campaign_id": "1881445716726193",
-          "revenue": 0,
-          "spend": 27.54,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
+          "revenue": 90.11,
+          "spend": 1.49,
+          "roi": 60.477,
+          "orders": 1,
+          "cost_per_order": 1.49,
           "roas_target": 2.2,
-          "status": "ENABLE",
+          "status": "DISABLE",
           "start": "2026-11-10",
           "product_ids": [
             "1732530411400171739"
@@ -791,18 +871,18 @@
           "budget": 125.0
         },
         {
-          "name": "BFCM Car Seat Cushion GMV Max",
-          "campaign_id": "1881446038169601",
+          "name": "BFCM Seat Cushion GMV Max",
+          "campaign_id": "1881572494944289",
           "revenue": 0,
-          "spend": 0.03,
+          "spend": 11.54,
           "roi": 0,
           "orders": 0,
           "cost_per_order": 0,
-          "roas_target": 2.5,
+          "roas_target": 1.7,
           "status": "DISABLE",
-          "start": "2026-11-10",
+          "start": "2026-11-11",
           "product_ids": [
-            "1732604651629416667"
+            "1729394250782118107"
           ],
           "budget": 150.0
         },
@@ -1413,6 +1493,22 @@
           "budget": 400.0
         },
         {
+          "name": "BFCM Car Seat Cushion GMV Max",
+          "campaign_id": "1881446038169601",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 2.5,
+          "status": "DISABLE",
+          "start": "2026-11-10",
+          "product_ids": [
+            "1732604651629416667"
+          ],
+          "budget": 150.0
+        },
+        {
           "name": "Tiktok shop promotion autocreated_20261125223002",
           "campaign_id": "1882865722972194",
           "revenue": 0,
@@ -1421,7 +1517,7 @@
           "orders": 0,
           "cost_per_order": 0,
           "roas_target": 10.0,
-          "status": "ENABLE",
+          "status": "DISABLE",
           "start": "2026-12-02",
           "product_ids": [
             "1732777280888475867"
@@ -1431,22 +1527,22 @@
       ]
     },
     "month": {
-      "range": "2026-10-24 to 2026-11-22",
+      "range": "2026-11-14 to 2026-12-13",
       "totals": {
-        "revenue": 2807.15,
-        "spend": 1608.96,
-        "orders": 121,
-        "roi": 1.745
+        "revenue": 6183.07,
+        "spend": 4848.3,
+        "orders": 235,
+        "roi": 1.275
       },
       "campaigns": [
         {
           "name": "BFCM Screendoor GMV Max ",
           "campaign_id": "1881445487256609",
-          "revenue": 1585.17,
-          "spend": 701.22,
-          "roi": 2.261,
-          "orders": 70,
-          "cost_per_order": 10.02,
+          "revenue": 2843.83,
+          "spend": 1337.54,
+          "roi": 2.126,
+          "orders": 134,
+          "cost_per_order": 9.98,
           "roas_target": 2.1,
           "status": "ENABLE",
           "start": "2026-11-10",
@@ -1458,11 +1554,11 @@
         {
           "name": "BFCM Repel GMV Max Campaign",
           "campaign_id": "1881446278604817",
-          "revenue": 1007.33,
-          "spend": 586.83,
-          "roi": 1.717,
-          "orders": 46,
-          "cost_per_order": 12.76,
+          "revenue": 1545.33,
+          "spend": 976.36,
+          "roi": 1.583,
+          "orders": 67,
+          "cost_per_order": 14.57,
           "roas_target": 1.8,
           "status": "ENABLE",
           "start": "2026-11-10",
@@ -1472,15 +1568,31 @@
           "budget": 200.0
         },
         {
+          "name": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
+          "campaign_id": "1884040869610658",
+          "revenue": 669.6,
+          "spend": 1024.92,
+          "roi": 0.653,
+          "orders": 12,
+          "cost_per_order": 85.41,
+          "roas_target": 2.0,
+          "status": "ENABLE",
+          "start": "2026-12-08",
+          "product_ids": [
+            "1732777280888475867"
+          ],
+          "budget": 3880.0
+        },
+        {
           "name": "BFCM Seat Cushion GMV Max",
           "campaign_id": "1881572494944289",
-          "revenue": 214.65,
-          "spend": 293.34,
-          "roi": 0.732,
-          "orders": 5,
-          "cost_per_order": 58.67,
+          "revenue": 463.28,
+          "spend": 602.63,
+          "roi": 0.769,
+          "orders": 11,
+          "cost_per_order": 54.78,
           "roas_target": 1.7,
-          "status": "ENABLE",
+          "status": "DISABLE",
           "start": "2026-11-11",
           "product_ids": [
             "1729394250782118107"
@@ -1488,36 +1600,52 @@
           "budget": 150.0
         },
         {
-          "name": "BFCM Elevate Seat Cushion GMV Max",
-          "campaign_id": "1881445716726193",
-          "revenue": 0,
-          "spend": 27.54,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 2.2,
+          "name": "Holiday Haul_Elevate_12-01-2026",
+          "campaign_id": "1883303012592753",
+          "revenue": 459.72,
+          "spend": 517.6,
+          "roi": 0.888,
+          "orders": 8,
+          "cost_per_order": 64.7,
+          "roas_target": 3.0,
           "status": "ENABLE",
-          "start": "2026-11-10",
+          "start": "2026-12-02",
           "product_ids": [
             "1732530411400171739"
           ],
           "budget": 125.0
         },
         {
-          "name": "BFCM Car Seat Cushion GMV Max",
-          "campaign_id": "1881446038169601",
-          "revenue": 0,
-          "spend": 0.03,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 2.5,
+          "name": "HolidayHaul_CloudFur_12-01-2026",
+          "campaign_id": "1883302728911873",
+          "revenue": 111.2,
+          "spend": 328.4,
+          "roi": 0.339,
+          "orders": 2,
+          "cost_per_order": 164.2,
+          "roas_target": 2.0,
+          "status": "DISABLE",
+          "start": "2026-12-02",
+          "product_ids": [
+            "1732777280888475867"
+          ],
+          "budget": 500.0
+        },
+        {
+          "name": "BFCM Elevate Seat Cushion GMV Max",
+          "campaign_id": "1881445716726193",
+          "revenue": 90.11,
+          "spend": 60.85,
+          "roi": 1.481,
+          "orders": 1,
+          "cost_per_order": 60.85,
+          "roas_target": 2.2,
           "status": "DISABLE",
           "start": "2026-11-10",
           "product_ids": [
-            "1732604651629416667"
+            "1732530411400171739"
           ],
-          "budget": 150.0
+          "budget": 125.0
         },
         {
           "name": "EOS, BP, CB GMV MAX BETA",
@@ -2126,6 +2254,22 @@
           "budget": 400.0
         },
         {
+          "name": "BFCM Car Seat Cushion GMV Max",
+          "campaign_id": "1881446038169601",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 2.5,
+          "status": "DISABLE",
+          "start": "2026-11-10",
+          "product_ids": [
+            "1732604651629416667"
+          ],
+          "budget": 150.0
+        },
+        {
           "name": "Tiktok shop promotion autocreated_20261125223002",
           "campaign_id": "1882865722972194",
           "revenue": 0,
@@ -2134,7 +2278,7 @@
           "orders": 0,
           "cost_per_order": 0,
           "roas_target": 10.0,
-          "status": "ENABLE",
+          "status": "DISABLE",
           "start": "2026-12-02",
           "product_ids": [
             "1732777280888475867"
@@ -2144,70 +2288,22 @@
       ]
     },
     "60d": {
-      "range": "2026-09-24 to 2026-11-22",
+      "range": "2026-10-15 to 2026-12-13",
       "totals": {
-        "revenue": 22028.89,
-        "spend": 14689.69,
-        "orders": 840,
-        "roi": 1.5
+        "revenue": 8471.91,
+        "spend": 6818.15,
+        "orders": 330,
+        "roi": 1.243
       },
       "campaigns": [
         {
-          "name": "Screen Door",
-          "campaign_id": "1865906453543986",
-          "revenue": 8688.54,
-          "spend": 3556.49,
-          "roi": 2.443,
-          "orders": 382,
-          "cost_per_order": 9.31,
-          "roas_target": 2.5,
-          "status": "DISABLE",
-          "start": "2026-05-22",
-          "product_ids": [
-            "1729391862339113179"
-          ],
-          "budget": 500.0
-        },
-        {
-          "name": "Bidet 7/6",
-          "campaign_id": "1869091438759025",
-          "revenue": 6128.41,
-          "spend": 3362.21,
-          "roi": 1.823,
-          "orders": 142,
-          "cost_per_order": 23.68,
-          "roas_target": 2.5,
-          "status": "DISABLE",
-          "start": "2026-06-26",
-          "product_ids": [
-            "1729385884864975067"
-          ],
-          "budget": 1000.0
-        },
-        {
-          "name": "Repel Blitz Ad Campaign 10/5 (1 ROI)",
-          "campaign_id": "1878225250482562",
-          "revenue": 2998.79,
-          "spend": 4018.13,
-          "roi": 0.746,
-          "orders": 141,
-          "cost_per_order": 28.5,
-          "roas_target": 1.2,
-          "status": "DISABLE",
-          "start": "2026-10-05",
-          "product_ids": [
-            "1732530504119718107"
-          ],
-          "budget": 600.0
-        },
-        {
           "name": "BFCM Screendoor GMV Max ",
           "campaign_id": "1881445487256609",
-          "revenue": 1585.17,
-          "spend": 701.22,
-          "roi": 2.261,
-          "orders": 70,
-          "cost_per_order": 10.02,
+          "revenue": 3403.51,
+          "spend": 1600.45,
+          "roi": 2.127,
+          "orders": 157,
+          "cost_per_order": 10.19,
           "roas_target": 2.1,
           "status": "ENABLE",
           "start": "2026-11-10",
@@ -2219,11 +2315,11 @@
         {
           "name": "BFCM Repel GMV Max Campaign",
           "campaign_id": "1881446278604817",
-          "revenue": 1007.33,
-          "spend": 586.83,
-          "roi": 1.717,
-          "orders": 46,
-          "cost_per_order": 12.76,
+          "revenue": 1772.83,
+          "spend": 1119.68,
+          "roi": 1.583,
+          "orders": 77,
+          "cost_per_order": 14.54,
           "roas_target": 1.8,
           "status": "ENABLE",
           "start": "2026-11-10",
@@ -2233,73 +2329,63 @@
           "budget": 200.0
         },
         {
-          "name": "Repel GMV MAX 9/29",
-          "campaign_id": "1877681559235809",
-          "revenue": 575.73,
-          "spend": 1219.74,
-          "roi": 0.472,
-          "orders": 27,
-          "cost_per_order": 45.18,
-          "roas_target": 0.6,
+          "name": "Repel Blitz Ad Campaign 10/5 (1 ROI)",
+          "campaign_id": "1878225250482562",
+          "revenue": 743.97,
+          "spend": 1208.86,
+          "roi": 0.615,
+          "orders": 34,
+          "cost_per_order": 35.55,
+          "roas_target": 1.2,
           "status": "DISABLE",
-          "start": "2026-09-29",
+          "start": "2026-10-05",
           "product_ids": [
             "1732530504119718107"
           ],
-          "budget": 300.0
+          "budget": 600.0
         },
         {
-          "name": "Shop Wide",
-          "campaign_id": "1870566666748178",
-          "revenue": 532.37,
-          "spend": 686.36,
-          "roi": 0.776,
-          "orders": 18,
-          "cost_per_order": 38.13,
+          "name": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
+          "campaign_id": "1884040869610658",
+          "revenue": 669.6,
+          "spend": 1024.92,
+          "roi": 0.653,
+          "orders": 12,
+          "cost_per_order": 85.41,
           "roas_target": 2.0,
-          "status": "DISABLE",
-          "start": "2026-07-13",
+          "status": "ENABLE",
+          "start": "2026-12-08",
           "product_ids": [
-            "1730105130585657563",
-            "1729388554561294555",
-            "1729388475149750491",
-            "1730129570622640347",
-            "1730273357213896923"
+            "1732777280888475867"
           ],
-          "budget": 700.0
+          "budget": 3880.0
         },
         {
-          "name": "[Auto-created] US SS Level Back to School Promotion_20260820202825",
-          "campaign_id": "1874074123260274",
-          "revenue": 297.9,
-          "spend": 237.8,
-          "roi": 1.253,
-          "orders": 9,
-          "cost_per_order": 26.42,
-          "roas_target": 5.4,
+          "name": "Screen Door",
+          "campaign_id": "1865906453543986",
+          "revenue": 593.72,
+          "spend": 248.41,
+          "roi": 2.39,
+          "orders": 25,
+          "cost_per_order": 9.94,
+          "roas_target": 2.5,
           "status": "DISABLE",
-          "start": "2026-08-21",
+          "start": "2026-05-22",
           "product_ids": [
-            "1729391868219986139",
-            "1730130752085856475",
-            "1732530411400171739",
-            "1729385798535319771",
-            "1732530504119718107",
-            "1729385798632640731",
-            "1729385798566514907"
+            "1729391862339113179"
           ],
-          "budget": 200.0
+          "budget": 500.0
         },
         {
           "name": "BFCM Seat Cushion GMV Max",
           "campaign_id": "1881572494944289",
-          "revenue": 214.65,
-          "spend": 293.34,
-          "roi": 0.732,
-          "orders": 5,
-          "cost_per_order": 58.67,
+          "revenue": 463.28,
+          "spend": 610.68,
+          "roi": 0.759,
+          "orders": 11,
+          "cost_per_order": 55.52,
           "roas_target": 1.7,
-          "status": "ENABLE",
+          "status": "DISABLE",
           "start": "2026-11-11",
           "product_ids": [
             "1729394250782118107"
@@ -2307,15 +2393,63 @@
           "budget": 150.0
         },
         {
+          "name": "Holiday Haul_Elevate_12-01-2026",
+          "campaign_id": "1883303012592753",
+          "revenue": 459.72,
+          "spend": 517.6,
+          "roi": 0.888,
+          "orders": 8,
+          "cost_per_order": 64.7,
+          "roas_target": 3.0,
+          "status": "ENABLE",
+          "start": "2026-12-02",
+          "product_ids": [
+            "1732530411400171739"
+          ],
+          "budget": 125.0
+        },
+        {
+          "name": "Bidet 7/6",
+          "campaign_id": "1869091438759025",
+          "revenue": 163.97,
+          "spend": 95.94,
+          "roi": 1.709,
+          "orders": 3,
+          "cost_per_order": 31.98,
+          "roas_target": 2.5,
+          "status": "DISABLE",
+          "start": "2026-06-26",
+          "product_ids": [
+            "1729385884864975067"
+          ],
+          "budget": 1000.0
+        },
+        {
+          "name": "HolidayHaul_CloudFur_12-01-2026",
+          "campaign_id": "1883302728911873",
+          "revenue": 111.2,
+          "spend": 328.4,
+          "roi": 0.339,
+          "orders": 2,
+          "cost_per_order": 164.2,
+          "roas_target": 2.0,
+          "status": "DISABLE",
+          "start": "2026-12-02",
+          "product_ids": [
+            "1732777280888475867"
+          ],
+          "budget": 500.0
+        },
+        {
           "name": "BFCM Elevate Seat Cushion GMV Max",
           "campaign_id": "1881445716726193",
-          "revenue": 0,
-          "spend": 27.54,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
+          "revenue": 90.11,
+          "spend": 63.18,
+          "roi": 1.426,
+          "orders": 1,
+          "cost_per_order": 63.18,
           "roas_target": 2.2,
-          "status": "ENABLE",
+          "status": "DISABLE",
           "start": "2026-11-10",
           "product_ids": [
             "1732530411400171739"
@@ -2803,6 +2937,26 @@
           "budget": 20.0
         },
         {
+          "name": "Shop Wide",
+          "campaign_id": "1870566666748178",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 2.0,
+          "status": "DISABLE",
+          "start": "2026-07-13",
+          "product_ids": [
+            "1730105130585657563",
+            "1729388554561294555",
+            "1729388475149750491",
+            "1730129570622640347",
+            "1730273357213896923"
+          ],
+          "budget": 700.0
+        },
+        {
           "name": "[Auto-created] US Summer Sale Promotion_20260716033958",
           "campaign_id": "1870840754793602",
           "revenue": 0,
@@ -2818,6 +2972,44 @@
             "1729391862019821787"
           ],
           "budget": 200.0
+        },
+        {
+          "name": "[Auto-created] US SS Level Back to School Promotion_20260820202825",
+          "campaign_id": "1874074123260274",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 5.4,
+          "status": "DISABLE",
+          "start": "2026-08-21",
+          "product_ids": [
+            "1729391868219986139",
+            "1730130752085856475",
+            "1732530411400171739",
+            "1729385798535319771",
+            "1732530504119718107",
+            "1729385798632640731",
+            "1729385798566514907"
+          ],
+          "budget": 200.0
+        },
+        {
+          "name": "Repel GMV MAX 9/29",
+          "campaign_id": "1877681559235809",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 0.6,
+          "status": "DISABLE",
+          "start": "2026-09-29",
+          "product_ids": [
+            "1732530504119718107"
+          ],
+          "budget": 300.0
         },
         {
           "name": "[Auto-created] US Black Friday Cyber Monday Promotion_20261105092150",
@@ -2847,7 +3039,7 @@
           "orders": 0,
           "cost_per_order": 0,
           "roas_target": 10.0,
-          "status": "ENABLE",
+          "status": "DISABLE",
           "start": "2026-12-02",
           "product_ids": [
             "1732777280888475867"
@@ -2857,22 +3049,38 @@
       ]
     },
     "90d": {
-      "range": "2026-08-25 to 2026-11-22",
+      "range": "2026-09-15 to 2026-12-13",
       "totals": {
-        "revenue": 52839.8,
-        "spend": 36447.51,
-        "orders": 1916,
-        "roi": 1.45
+        "revenue": 32127.45,
+        "spend": 22128.4,
+        "orders": 1193,
+        "roi": 1.452
       },
       "campaigns": [
         {
+          "name": "Screen Door",
+          "campaign_id": "1865906453543986",
+          "revenue": 11385.59,
+          "spend": 4919.31,
+          "roi": 2.314,
+          "orders": 503,
+          "cost_per_order": 9.78,
+          "roas_target": 2.5,
+          "status": "DISABLE",
+          "start": "2026-05-22",
+          "product_ids": [
+            "1729391862339113179"
+          ],
+          "budget": 500.0
+        },
+        {
           "name": "Bidet 7/6",
           "campaign_id": "1869091438759025",
-          "revenue": 21836.49,
-          "spend": 14299.21,
-          "roi": 1.527,
-          "orders": 527,
-          "cost_per_order": 27.13,
+          "revenue": 8181.6,
+          "spend": 4690.1,
+          "roi": 1.744,
+          "orders": 189,
+          "cost_per_order": 24.82,
           "roas_target": 2.5,
           "status": "DISABLE",
           "start": "2026-06-26",
@@ -2882,20 +3090,20 @@
           "budget": 1000.0
         },
         {
-          "name": "Screen Door",
-          "campaign_id": "1865906453543986",
-          "revenue": 20618.73,
-          "spend": 10932.62,
-          "roi": 1.886,
-          "orders": 962,
-          "cost_per_order": 11.36,
-          "roas_target": 2.5,
-          "status": "DISABLE",
-          "start": "2026-05-22",
+          "name": "BFCM Screendoor GMV Max ",
+          "campaign_id": "1881445487256609",
+          "revenue": 3403.51,
+          "spend": 1600.45,
+          "roi": 2.127,
+          "orders": 157,
+          "cost_per_order": 10.19,
+          "roas_target": 2.1,
+          "status": "ENABLE",
+          "start": "2026-11-10",
           "product_ids": [
             "1729391862339113179"
           ],
-          "budget": 500.0
+          "budget": 300.0
         },
         {
           "name": "Repel Blitz Ad Campaign 10/5 (1 ROI)",
@@ -2914,13 +3122,29 @@
           "budget": 600.0
         },
         {
+          "name": "BFCM Repel GMV Max Campaign",
+          "campaign_id": "1881446278604817",
+          "revenue": 1772.83,
+          "spend": 1119.68,
+          "roi": 1.583,
+          "orders": 77,
+          "cost_per_order": 14.54,
+          "roas_target": 1.8,
+          "status": "ENABLE",
+          "start": "2026-11-10",
+          "product_ids": [
+            "1732530504119718107"
+          ],
+          "budget": 200.0
+        },
+        {
           "name": "Shop Wide",
           "campaign_id": "1870566666748178",
-          "revenue": 2393.55,
-          "spend": 2759.94,
-          "roi": 0.867,
-          "orders": 90,
-          "cost_per_order": 30.67,
+          "revenue": 1515.66,
+          "spend": 1403.84,
+          "roi": 1.08,
+          "orders": 49,
+          "cost_per_order": 28.65,
           "roas_target": 2.0,
           "status": "DISABLE",
           "start": "2026-07-13",
@@ -2934,58 +3158,20 @@
           "budget": 700.0
         },
         {
-          "name": "[Auto-created] US SS Level Back to School Promotion_20260820202825",
-          "campaign_id": "1874074123260274",
-          "revenue": 1609.36,
-          "spend": 1608.91,
-          "roi": 1.0,
-          "orders": 48,
-          "cost_per_order": 33.52,
-          "roas_target": 5.4,
-          "status": "DISABLE",
-          "start": "2026-08-21",
-          "product_ids": [
-            "1729391868219986139",
-            "1730130752085856475",
-            "1732530411400171739",
-            "1729385798535319771",
-            "1732530504119718107",
-            "1729385798632640731",
-            "1729385798566514907"
-          ],
-          "budget": 200.0
-        },
-        {
-          "name": "BFCM Screendoor GMV Max ",
-          "campaign_id": "1881445487256609",
-          "revenue": 1585.17,
-          "spend": 701.22,
-          "roi": 2.261,
-          "orders": 70,
-          "cost_per_order": 10.02,
-          "roas_target": 2.1,
+          "name": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
+          "campaign_id": "1884040869610658",
+          "revenue": 669.6,
+          "spend": 1024.92,
+          "roi": 0.653,
+          "orders": 12,
+          "cost_per_order": 85.41,
+          "roas_target": 2.0,
           "status": "ENABLE",
-          "start": "2026-11-10",
+          "start": "2026-12-08",
           "product_ids": [
-            "1729391862339113179"
+            "1732777280888475867"
           ],
-          "budget": 300.0
-        },
-        {
-          "name": "BFCM Repel GMV Max Campaign",
-          "campaign_id": "1881446278604817",
-          "revenue": 1007.33,
-          "spend": 586.83,
-          "roi": 1.717,
-          "orders": 46,
-          "cost_per_order": 12.76,
-          "roas_target": 1.8,
-          "status": "ENABLE",
-          "start": "2026-11-10",
-          "product_ids": [
-            "1732530504119718107"
-          ],
-          "budget": 200.0
+          "budget": 3880.0
         },
         {
           "name": "Repel GMV MAX 9/29",
@@ -3004,15 +3190,37 @@
           "budget": 300.0
         },
         {
+          "name": "[Auto-created] US SS Level Back to School Promotion_20260820202825",
+          "campaign_id": "1874074123260274",
+          "revenue": 499.83,
+          "spend": 612.34,
+          "roi": 0.816,
+          "orders": 16,
+          "cost_per_order": 38.27,
+          "roas_target": 5.4,
+          "status": "DISABLE",
+          "start": "2026-08-21",
+          "product_ids": [
+            "1729391868219986139",
+            "1730130752085856475",
+            "1732530411400171739",
+            "1729385798535319771",
+            "1732530504119718107",
+            "1729385798632640731",
+            "1729385798566514907"
+          ],
+          "budget": 200.0
+        },
+        {
           "name": "BFCM Seat Cushion GMV Max",
           "campaign_id": "1881572494944289",
-          "revenue": 214.65,
-          "spend": 293.34,
-          "roi": 0.732,
-          "orders": 5,
-          "cost_per_order": 58.67,
+          "revenue": 463.28,
+          "spend": 610.68,
+          "roi": 0.759,
+          "orders": 11,
+          "cost_per_order": 55.52,
           "roas_target": 1.7,
-          "status": "ENABLE",
+          "status": "DISABLE",
           "start": "2026-11-11",
           "product_ids": [
             "1729394250782118107"
@@ -3020,15 +3228,47 @@
           "budget": 150.0
         },
         {
+          "name": "Holiday Haul_Elevate_12-01-2026",
+          "campaign_id": "1883303012592753",
+          "revenue": 459.72,
+          "spend": 517.6,
+          "roi": 0.888,
+          "orders": 8,
+          "cost_per_order": 64.7,
+          "roas_target": 3.0,
+          "status": "ENABLE",
+          "start": "2026-12-02",
+          "product_ids": [
+            "1732530411400171739"
+          ],
+          "budget": 125.0
+        },
+        {
+          "name": "HolidayHaul_CloudFur_12-01-2026",
+          "campaign_id": "1883302728911873",
+          "revenue": 111.2,
+          "spend": 328.4,
+          "roi": 0.339,
+          "orders": 2,
+          "cost_per_order": 164.2,
+          "roas_target": 2.0,
+          "status": "DISABLE",
+          "start": "2026-12-02",
+          "product_ids": [
+            "1732777280888475867"
+          ],
+          "budget": 500.0
+        },
+        {
           "name": "BFCM Elevate Seat Cushion GMV Max",
           "campaign_id": "1881445716726193",
-          "revenue": 0,
-          "spend": 27.54,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
+          "revenue": 90.11,
+          "spend": 63.18,
+          "roi": 1.426,
+          "orders": 1,
+          "cost_per_order": 63.18,
           "roas_target": 2.2,
-          "status": "ENABLE",
+          "status": "DISABLE",
           "start": "2026-11-10",
           "product_ids": [
             "1732530411400171739"
@@ -3560,7 +3800,7 @@
           "orders": 0,
           "cost_per_order": 0,
           "roas_target": 10.0,
-          "status": "ENABLE",
+          "status": "DISABLE",
           "start": "2026-12-02",
           "product_ids": [
             "1732777280888475867"
@@ -3570,77 +3810,61 @@
       ]
     },
     "live7d": {
-      "range": "2026-11-21 to 2026-11-27",
+      "range": "2026-12-08 to 2026-12-14",
       "totals": {
-        "revenue": 1184.2,
-        "spend": 921.27,
-        "orders": 50,
-        "roi": 1.285
+        "revenue": 857.57,
+        "spend": 1374.81,
+        "orders": 15,
+        "roi": 0.624
       },
       "campaigns": [
         {
-          "name": "BFCM Screendoor GMV Max ",
-          "campaign_id": "1881445487256609",
-          "revenue": 802.31,
-          "spend": 424.54,
-          "roi": 1.89,
-          "orders": 37,
-          "cost_per_order": 11.47,
-          "roas_target": 2.1,
+          "name": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
+          "campaign_id": "1884040869610658",
+          "revenue": 669.6,
+          "spend": 1024.92,
+          "roi": 0.653,
+          "orders": 12,
+          "cost_per_order": 85.41,
+          "roas_target": 2.0,
           "status": "ENABLE",
-          "start": "2026-11-10",
+          "start": "2026-12-08",
           "product_ids": [
-            "1729391862339113179"
+            "1732777280888475867"
           ],
-          "budget": 300.0
+          "budget": 3880.0
         },
         {
-          "name": "BFCM Repel GMV Max Campaign",
-          "campaign_id": "1881446278604817",
-          "revenue": 203.33,
-          "spend": 243.25,
-          "roi": 0.836,
-          "orders": 9,
-          "cost_per_order": 27.03,
-          "roas_target": 1.8,
+          "name": "Holiday Haul_Elevate_12-01-2026",
+          "campaign_id": "1883303012592753",
+          "revenue": 187.97,
+          "spend": 276.05,
+          "roi": 0.681,
+          "orders": 3,
+          "cost_per_order": 92.02,
+          "roas_target": 3.0,
           "status": "ENABLE",
-          "start": "2026-11-10",
-          "product_ids": [
-            "1732530504119718107"
-          ],
-          "budget": 200.0
-        },
-        {
-          "name": "BFCM Seat Cushion GMV Max",
-          "campaign_id": "1881572494944289",
-          "revenue": 178.56,
-          "spend": 241.02,
-          "roi": 0.741,
-          "orders": 4,
-          "cost_per_order": 60.26,
-          "roas_target": 1.7,
-          "status": "ENABLE",
-          "start": "2026-11-11",
-          "product_ids": [
-            "1729394250782118107"
-          ],
-          "budget": 150.0
-        },
-        {
-          "name": "BFCM Elevate Seat Cushion GMV Max",
-          "campaign_id": "1881445716726193",
-          "revenue": 0,
-          "spend": 12.46,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 2.2,
-          "status": "ENABLE",
-          "start": "2026-11-10",
+          "start": "2026-12-02",
           "product_ids": [
             "1732530411400171739"
           ],
           "budget": 125.0
+        },
+        {
+          "name": "HolidayHaul_CloudFur_12-01-2026",
+          "campaign_id": "1883302728911873",
+          "revenue": 0,
+          "spend": 73.84,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 2.0,
+          "status": "DISABLE",
+          "start": "2026-12-02",
+          "product_ids": [
+            "1732777280888475867"
+          ],
+          "budget": 500.0
         },
         {
           "name": "EOS, BP, CB GMV MAX BETA",
@@ -4249,6 +4473,38 @@
           "budget": 400.0
         },
         {
+          "name": "BFCM Screendoor GMV Max ",
+          "campaign_id": "1881445487256609",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 2.1,
+          "status": "ENABLE",
+          "start": "2026-11-10",
+          "product_ids": [
+            "1729391862339113179"
+          ],
+          "budget": 300.0
+        },
+        {
+          "name": "BFCM Elevate Seat Cushion GMV Max",
+          "campaign_id": "1881445716726193",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 2.2,
+          "status": "DISABLE",
+          "start": "2026-11-10",
+          "product_ids": [
+            "1732530411400171739"
+          ],
+          "budget": 125.0
+        },
+        {
           "name": "BFCM Car Seat Cushion GMV Max",
           "campaign_id": "1881446038169601",
           "revenue": 0,
@@ -4265,6 +4521,38 @@
           "budget": 150.0
         },
         {
+          "name": "BFCM Repel GMV Max Campaign",
+          "campaign_id": "1881446278604817",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 1.8,
+          "status": "ENABLE",
+          "start": "2026-11-10",
+          "product_ids": [
+            "1732530504119718107"
+          ],
+          "budget": 200.0
+        },
+        {
+          "name": "BFCM Seat Cushion GMV Max",
+          "campaign_id": "1881572494944289",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 1.7,
+          "status": "DISABLE",
+          "start": "2026-11-11",
+          "product_ids": [
+            "1729394250782118107"
+          ],
+          "budget": 150.0
+        },
+        {
           "name": "Tiktok shop promotion autocreated_20261125223002",
           "campaign_id": "1882865722972194",
           "revenue": 0,
@@ -4273,7 +4561,7 @@
           "orders": 0,
           "cost_per_order": 0,
           "roas_target": 10.0,
-          "status": "ENABLE",
+          "status": "DISABLE",
           "start": "2026-12-02",
           "product_ids": [
             "1732777280888475867"

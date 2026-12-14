@@ -1,8 +1,8 @@
 {
- "generated_on": "2026-11-27T07:08:49Z",
- "window": "2026-11-16 to 2026-11-22",
+ "generated_on": "2026-12-14T07:20:06Z",
+ "window": "2026-12-07 to 2026-12-13",
  "source": "Google Sheets 1XozV2gPcRuSCECMa7FIF9ELmOH4icawplxL-FFH3dcI tab 'Break-even by Product'",
- "assumptions_generated_on": "2026-11-27T07:08:41Z",
+ "assumptions_generated_on": "2026-12-14T07:19:38Z",
  "assumptions": {
   "watch_band_pct": 15.0,
   "min_ad_spend": 200.0,
@@ -12,723 +12,371 @@
  },
  "campaigns": [
   {
-   "campaign": "BFCM Repel GMV Max Campaign",
-   "campaign_id": "1881446278604817",
-   "product": "\u3010Black Friday\u3011Repel Travel Umbrella, 100MPH Windproof Tested, 9-Rib Fiberglass, Auto Open/Close, Lightweight for Commute & Travel",
+   "campaign": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
+   "campaign_id": "1884040869610658",
+   "product": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
    "matched": true,
    "be_basis": "unpriced SKUs: no SKU under this product has a break-even row yet",
    "product_ids": [
-    "1732530504119718107"
+    "1732777280888475867"
    ],
    "sku_coverage": {
-    "skus_total": 23,
+    "skus_total": 5,
     "skus_mapped": 0,
-    "units_total": 30,
+    "units_total": 17,
     "units_covered": 0,
     "pct_units_covered": 0.0
    },
    "unmapped_skus": [
     {
-     "sku_id": "1732530562875494619",
-     "name": "Black",
-     "units": 16,
-     "price": 23.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732694432146428123",
-     "name": "Clear",
-     "units": 1,
-     "price": 29.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732707643491651803",
-     "name": "Black 4pack",
+     "sku_id": "1732777321793818843",
+     "name": "Starlight",
      "units": 0,
-     "price": null,
+     "price": 69.0,
      "why": "no cost row in the cost model"
     },
     {
-     "sku_id": "1732694432146886875",
-     "name": "Starry Night",
+     "sku_id": "1732777295697252571",
+     "name": "Saddle Sun",
+     "units": 5,
+     "price": 69.0,
+     "why": "no cost row in the cost model"
+    },
+    {
+     "sku_id": "1732777295697055963",
+     "name": "Moon Dust",
      "units": 2,
-     "price": 29.99,
+     "price": 69.0,
      "why": "no cost row in the cost model"
     },
     {
-     "sku_id": "1732707650287079643",
-     "name": "Navy Blue",
-     "units": 1,
-     "price": 29.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732694432146755803",
-     "name": "3-PACK Black",
-     "units": 0,
-     "price": 59.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732694432146165979",
-     "name": "Slate Blue",
-     "units": 0,
-     "price": 29.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732694432146362587",
-     "name": "Yellow",
-     "units": 1,
-     "price": 29.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732694432146559195",
-     "name": "White Fog",
-     "units": 2,
-     "price": 29.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732694432146231515",
-     "name": "Black/Red",
-     "units": 3,
-     "price": 29.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732530572481433819",
-     "name": "Lavendar",
-     "units": 0,
-     "price": null,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732707643491455195",
-     "name": "Pastel pink",
+     "sku_id": "1732777295697187035",
+     "name": "Mesa Rose",
      "units": 4,
-     "price": 29.99,
+     "price": 69.0,
      "why": "no cost row in the cost model"
     },
     {
-     "sku_id": "1732707643491586267",
-     "name": "Pastel Lavendar",
-     "units": 0,
-     "price": 29.99,
+     "sku_id": "1732777295697121499",
+     "name": "Canyon Blue",
+     "units": 6,
+     "price": 69.0,
      "why": "no cost row in the cost model"
-    },
+    }
+   ],
+   "spend": 1024.92,
+   "revenue": 669.6,
+   "orders": 12,
+   "roi": 0.653,
+   "roas_target": 2.0,
+   "be_roas": null,
+   "pause_below_roas": null,
+   "margin_ad_pct": null,
+   "cm3_after_ads": null,
+   "status": "ENABLE",
+   "flag": "Pause",
+   "action": "ROAS is under 1.0x, so the spend exceeds the revenue it returns before any product cost. Pause it now, or raise the target above 1.0x at minimum. P&L row for CloudFur (TikTok exclusive) has no COGS/MCF yet, so the true break-even cannot be set; fix that row and re-run.",
+   "target_is_below_break_even": null,
+   "product_margin_ad_pct": null
+  },
+  {
+   "campaign": "Holiday Haul_Elevate_12-01-2026",
+   "campaign_id": "1883303012592753",
+   "product": "\u3010Holiday Deal\u3011Everlasting Comfort Elevate Memory Foam Seat Cushion & Lumbar Support, Contoured Design, Non-Slip, for Office, Car & Gaming Chairs",
+   "matched": true,
+   "be_basis": "unpriced SKUs: no SKU under this product has a break-even row yet",
+   "product_ids": [
+    "1732530411400171739"
+   ],
+   "sku_coverage": {
+    "skus_total": 9,
+    "skus_mapped": 0,
+    "units_total": 4,
+    "units_covered": 0,
+    "pct_units_covered": 0.0
+   },
+   "unmapped_skus": [
     {
-     "sku_id": "1732694432146034907",
-     "name": "Pastel Blue",
-     "units": 0,
-     "price": 29.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732694432146624731",
-     "name": "Black Fog",
-     "units": 0,
-     "price": 29.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732530571945677019",
-     "name": "Light Blue",
+     "sku_id": "1732530405080469723",
+     "name": "",
      "units": 0,
      "price": null,
      "why": "no cost row in the cost model"
     },
     {
-     "sku_id": "1732707643491520731",
-     "name": "Pastel Mint",
-     "units": 0,
-     "price": 29.99,
+     "sku_id": "1732604751738278107",
+     "name": "Seat \u00b7 Closed-U",
+     "units": 1,
+     "price": 49.99,
      "why": "no cost row in the cost model"
     },
     {
-     "sku_id": "1732694432146493659",
-     "name": "Blue Sky",
-     "units": 0,
-     "price": 29.99,
+     "sku_id": "1732604751738409179",
+     "name": "Back \u00b7 Winged",
+     "units": 1,
+     "price": 49.99,
      "why": "no cost row in the cost model"
     },
     {
-     "sku_id": "1732694432146100443",
-     "name": "Red",
-     "units": 0,
-     "price": 29.99,
+     "sku_id": "1732843324499529947",
+     "name": "Set \u00b7 Closed-U+Winged",
+     "units": 1,
+     "price": 89.99,
      "why": "no cost row in the cost model"
     },
     {
-     "sku_id": "1732530572481368283",
-     "name": "Rainbow",
-     "units": 0,
-     "price": 29.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732694432146297051",
-     "name": "Gray",
-     "units": 0,
-     "price": 29.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732694432146690267",
-     "name": "2-PACK Black",
+     "sku_id": "1732604751738343643",
+     "name": "Back \u00b7 Bubble",
      "units": 0,
      "price": 49.99,
      "why": "no cost row in the cost model"
     },
     {
-     "sku_id": "1732694432146821339",
-     "name": "Black Premium",
-     "units": 0,
-     "price": 34.99,
-     "why": "no cost row in the cost model"
-    }
-   ],
-   "spend": 361.66,
-   "revenue": 627.9,
-   "orders": 29,
-   "roi": 1.736,
-   "roas_target": 1.8,
-   "be_roas": 2.2,
-   "pause_below_roas": 1.9,
-   "margin_ad_pct": 45.4,
-   "cm3_after_ads": -76.59,
-   "status": "ENABLE",
-   "flag": "Pause",
-   "action": "It is live on a target of 1.80x, which is below its 2.2x break-even, so it can hit target and still lose money. Raise the return target to at least 2.2x (break-even), or pause and move the budget to a campaign above break-even.",
-   "target_is_below_break_even": true,
-   "product_margin_ad_pct": 45.4
-  },
-  {
-   "campaign": "BFCM Screendoor GMV Max ",
-   "campaign_id": "1881445487256609",
-   "product": "\u3010Black Friday\u3011Flux Phenom Magnetic Screen Door (38x82 in), Hands-Free Automatic Self-Closing, 52 Magnets, No-Drill Install, for Patios & Porches, Apartments, RVs",
-   "matched": true,
-   "be_basis": "SKU blend: average of 1 of 7 SKUs (none of them sold in this window)",
-   "product_ids": [
-    "1729391862339113179"
-   ],
-   "sku_coverage": {
-    "skus_total": 7,
-    "skus_mapped": 1,
-    "units_total": 31,
-    "units_covered": 0,
-    "pct_units_covered": 0.0
-   },
-   "unmapped_skus": [
-    {
-     "sku_id": "1732283771626623195",
-     "name": "Mesh Black,Default",
-     "units": 27,
-     "price": 23.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732283771626688731",
-     "name": "Fiberglass Black,Default",
-     "units": 2,
-     "price": 27.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732384554433482971",
-     "name": "Solid Thermal,Default",
-     "units": 0,
-     "price": 23.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732384554433417435",
-     "name": "Quilted Thermal,Default",
+     "sku_id": "1732843324499595483",
+     "name": "Set \u00b7 Closed-U+Bubble",
      "units": 1,
-     "price": 23.99,
+     "price": 89.99,
      "why": "no cost row in the cost model"
     },
     {
-     "sku_id": "1732357652881117403",
-     "name": "Mesh White,Default",
-     "units": 1,
-     "price": 27.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732357652881051867",
-     "name": "1732357652881051867",
+     "sku_id": "1732604751738212571",
+     "name": "Seat \u00b7 Open-U",
      "units": 0,
-     "price": null,
+     "price": 73.99,
+     "why": "no cost row in the cost model"
+    },
+    {
+     "sku_id": "1732843324499661019",
+     "name": "Set \u00b7 Open-U+Winged",
+     "units": 0,
+     "price": 109.99,
+     "why": "no cost row in the cost model"
+    },
+    {
+     "sku_id": "1732843324499726555",
+     "name": "Set \u00b7 Open-U+Bubble",
+     "units": 0,
+     "price": 109.99,
      "why": "no cost row in the cost model"
     }
    ],
-   "spend": 296.08,
-   "revenue": 610.08,
-   "orders": 28,
-   "roi": 2.061,
-   "roas_target": 2.1,
-   "be_roas": 4.0,
-   "pause_below_roas": 3.2,
-   "margin_ad_pct": 26.8,
-   "cm3_after_ads": -132.58,
+   "spend": 315.77,
+   "revenue": 227.96,
+   "orders": 4,
+   "roi": 0.722,
+   "roas_target": 3.0,
+   "be_roas": 2.0,
+   "pause_below_roas": 1.7,
+   "margin_ad_pct": 50.0,
+   "cm3_after_ads": -201.79,
    "status": "ENABLE",
    "flag": "Pause",
-   "action": "It is live on a target of 2.10x, which is below its 4.0x break-even, so it can hit target and still lose money. Raise the return target to at least 4.0x (break-even), or pause and move the budget to a campaign above break-even.",
-   "target_is_below_break_even": true,
-   "product_margin_ad_pct": 26.8
-  },
-  {
-   "campaign": "BFCM Seat Cushion GMV Max",
-   "campaign_id": "1881572494944289",
-   "product": "\u3010Black Friday\u3011Everlasting Comfort Memory Foam Seat Cushion, U-Shaped Cutout, Non-Slip, for Office, Car & Airplane Seats",
-   "matched": true,
-   "be_basis": "SKU blend: blended over 1 of 8 SKUs (60% of units sold)",
-   "product_ids": [
-    "1729394250782118107"
-   ],
-   "sku_coverage": {
-    "skus_total": 8,
-    "skus_mapped": 1,
-    "units_total": 5,
-    "units_covered": 3,
-    "pct_units_covered": 60.0
-   },
-   "unmapped_skus": [
-    {
-     "sku_id": "1732571230965436635",
-     "name": "Gel Top \u00b7 Black",
-     "units": 0,
-     "price": 67.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1729394250782445787",
-     "name": "",
-     "units": 0,
-     "price": null,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732571230965371099",
-     "name": "Gel Infused \u00b7 Black",
-     "units": 0,
-     "price": 63.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732256663212429531",
-     "name": "Gel-Infused Combo",
-     "units": 0,
-     "price": 79.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1729394250782380251",
-     "name": "Original \u00b7 Gray",
-     "units": 0,
-     "price": 59.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732571230000156891",
-     "name": "XL Original \u00b7 Black",
-     "units": 2,
-     "price": 69.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1729394250782314715",
-     "name": "",
-     "units": 0,
-     "price": null,
-     "why": "no cost row in the cost model"
-    }
-   ],
-   "spend": 274.95,
-   "revenue": 214.65,
-   "orders": 5,
-   "roi": 0.781,
-   "roas_target": 1.7,
-   "be_roas": 2.5,
-   "pause_below_roas": 2.1,
-   "margin_ad_pct": 40.2,
-   "cm3_after_ads": -188.66,
-   "status": "ENABLE",
-   "flag": "Pause",
-   "action": "It is live on a target of 1.70x, which is below its 2.5x break-even, so it can hit target and still lose money. Raise the return target to at least 2.5x (break-even), or pause and move the budget to a campaign above break-even.",
-   "target_is_below_break_even": true,
-   "product_margin_ad_pct": 40.2
+   "action": "Raise the return target to at least 2.0x (break-even), or pause and move the budget to a campaign above break-even.",
+   "target_is_below_break_even": false,
+   "product_margin_ad_pct": 50.0
   }
  ],
  "live_campaigns": [
   {
-   "campaign": "BFCM Repel GMV Max Campaign",
-   "campaign_id": "1881446278604817",
-   "product": "\u3010Black Friday\u3011Repel Travel Umbrella, 100MPH Windproof Tested, 9-Rib Fiberglass, Auto Open/Close, Lightweight for Commute & Travel",
+   "campaign": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
+   "campaign_id": "1884040869610658",
+   "product": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
    "matched": true,
    "be_basis": "unpriced SKUs: no SKU under this product has a break-even row yet",
    "product_ids": [
-    "1732530504119718107"
+    "1732777280888475867"
    ],
    "sku_coverage": {
-    "skus_total": 23,
+    "skus_total": 5,
     "skus_mapped": 0,
-    "units_total": 9,
+    "units_total": 16,
     "units_covered": 0,
     "pct_units_covered": 0.0
    },
    "unmapped_skus": [
     {
-     "sku_id": "1732530562875494619",
-     "name": "Black",
-     "units": 6,
-     "price": 23.99,
+     "sku_id": "1732777321793818843",
+     "name": "Starlight",
+     "units": 0,
+     "price": 69.0,
      "why": "no cost row in the cost model"
     },
     {
-     "sku_id": "1732694432146428123",
-     "name": "Clear",
-     "units": 1,
-     "price": 29.99,
+     "sku_id": "1732777295697252571",
+     "name": "Saddle Sun",
+     "units": 5,
+     "price": 69.0,
      "why": "no cost row in the cost model"
     },
     {
-     "sku_id": "1732707643491651803",
-     "name": "Black 4pack",
+     "sku_id": "1732777295697055963",
+     "name": "Moon Dust",
+     "units": 2,
+     "price": 69.0,
+     "why": "no cost row in the cost model"
+    },
+    {
+     "sku_id": "1732777295697187035",
+     "name": "Mesa Rose",
+     "units": 4,
+     "price": 69.0,
+     "why": "no cost row in the cost model"
+    },
+    {
+     "sku_id": "1732777295697121499",
+     "name": "Canyon Blue",
+     "units": 5,
+     "price": 69.0,
+     "why": "no cost row in the cost model"
+    }
+   ],
+   "spend": 1024.92,
+   "revenue": 669.6,
+   "orders": 12,
+   "roi": 0.653,
+   "roas_target": 2.0,
+   "be_roas": null,
+   "pause_below_roas": null,
+   "margin_ad_pct": null,
+   "cm3_after_ads": null,
+   "status": "ENABLE",
+   "flag": "Pause",
+   "action": "ROAS is under 1.0x, so the spend exceeds the revenue it returns before any product cost. Pause it now, or raise the target above 1.0x at minimum. P&L row for CloudFur (TikTok exclusive) has no COGS/MCF yet, so the true break-even cannot be set; fix that row and re-run.",
+   "target_is_below_break_even": null
+  },
+  {
+   "campaign": "Holiday Haul_Elevate_12-01-2026",
+   "campaign_id": "1883303012592753",
+   "product": "\u3010Holiday Deal\u3011Everlasting Comfort Elevate Memory Foam Seat Cushion & Lumbar Support, Contoured Design, Non-Slip, for Office, Car & Gaming Chairs",
+   "matched": true,
+   "be_basis": "unpriced SKUs: no SKU under this product has a break-even row yet",
+   "product_ids": [
+    "1732530411400171739"
+   ],
+   "sku_coverage": {
+    "skus_total": 9,
+    "skus_mapped": 0,
+    "units_total": 3,
+    "units_covered": 0,
+    "pct_units_covered": 0.0
+   },
+   "unmapped_skus": [
+    {
+     "sku_id": "1732530405080469723",
+     "name": "",
      "units": 0,
      "price": null,
      "why": "no cost row in the cost model"
     },
     {
-     "sku_id": "1732694432146886875",
-     "name": "Starry Night",
-     "units": 0,
-     "price": 29.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732707650287079643",
-     "name": "Navy Blue",
-     "units": 0,
-     "price": 29.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732694432146755803",
-     "name": "3-PACK Black",
-     "units": 0,
-     "price": 59.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732694432146165979",
-     "name": "Slate Blue",
-     "units": 0,
-     "price": 29.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732694432146362587",
-     "name": "Yellow",
-     "units": 0,
-     "price": 29.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732694432146559195",
-     "name": "White Fog",
-     "units": 0,
-     "price": 29.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732694432146231515",
-     "name": "Black/Red",
-     "units": 0,
-     "price": 29.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732530572481433819",
-     "name": "Lavendar",
-     "units": 0,
-     "price": null,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732707643491455195",
-     "name": "Pastel pink",
+     "sku_id": "1732604751738278107",
+     "name": "Seat \u00b7 Closed-U",
      "units": 1,
-     "price": 29.99,
+     "price": 49.99,
      "why": "no cost row in the cost model"
     },
     {
-     "sku_id": "1732707643491586267",
-     "name": "Pastel Lavendar",
-     "units": 0,
-     "price": 29.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732694432146034907",
-     "name": "Pastel Blue",
-     "units": 0,
-     "price": 29.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732694432146624731",
-     "name": "Black Fog",
-     "units": 0,
-     "price": 29.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732530571945677019",
-     "name": "Light Blue",
-     "units": 0,
-     "price": null,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732707643491520731",
-     "name": "Pastel Mint",
-     "units": 1,
-     "price": 29.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732694432146493659",
-     "name": "Blue Sky",
-     "units": 0,
-     "price": 29.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732694432146100443",
-     "name": "Red",
-     "units": 0,
-     "price": 29.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732530572481368283",
-     "name": "Rainbow",
-     "units": 0,
-     "price": 29.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732694432146297051",
-     "name": "Gray",
-     "units": 0,
-     "price": 29.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732694432146690267",
-     "name": "2-PACK Black",
+     "sku_id": "1732604751738409179",
+     "name": "Back \u00b7 Winged",
      "units": 0,
      "price": 49.99,
      "why": "no cost row in the cost model"
     },
     {
-     "sku_id": "1732694432146821339",
-     "name": "Black Premium",
-     "units": 0,
-     "price": 34.99,
-     "why": "no cost row in the cost model"
-    }
-   ],
-   "spend": 243.25,
-   "revenue": 203.33,
-   "orders": 9,
-   "roi": 0.836,
-   "roas_target": 1.8,
-   "be_roas": 2.2,
-   "pause_below_roas": 1.9,
-   "margin_ad_pct": 45.4,
-   "cm3_after_ads": -150.94,
-   "status": "ENABLE",
-   "flag": "Pause",
-   "action": "It is live on a target of 1.80x, which is below its 2.2x break-even, so it can hit target and still lose money. Raise the return target to at least 2.2x (break-even), or pause and move the budget to a campaign above break-even.",
-   "target_is_below_break_even": true
-  },
-  {
-   "campaign": "BFCM Seat Cushion GMV Max",
-   "campaign_id": "1881572494944289",
-   "product": "\u3010Black Friday\u3011Everlasting Comfort Memory Foam Seat Cushion, U-Shaped Cutout, Non-Slip, for Office, Car & Airplane Seats",
-   "matched": true,
-   "be_basis": "SKU blend: blended over 1 of 8 SKUs (50% of units sold)",
-   "product_ids": [
-    "1729394250782118107"
-   ],
-   "sku_coverage": {
-    "skus_total": 8,
-    "skus_mapped": 1,
-    "units_total": 4,
-    "units_covered": 2,
-    "pct_units_covered": 50.0
-   },
-   "unmapped_skus": [
-    {
-     "sku_id": "1732571230965436635",
-     "name": "Gel Top \u00b7 Black",
-     "units": 0,
-     "price": 67.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1729394250782445787",
-     "name": "",
-     "units": 0,
-     "price": null,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732571230965371099",
-     "name": "Gel Infused \u00b7 Black",
-     "units": 0,
-     "price": 63.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732256663212429531",
-     "name": "Gel-Infused Combo",
-     "units": 0,
-     "price": 79.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1729394250782380251",
-     "name": "Original \u00b7 Gray",
-     "units": 0,
-     "price": 59.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732571230000156891",
-     "name": "XL Original \u00b7 Black",
-     "units": 2,
-     "price": 69.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1729394250782314715",
-     "name": "",
-     "units": 0,
-     "price": null,
-     "why": "no cost row in the cost model"
-    }
-   ],
-   "spend": 241.02,
-   "revenue": 178.56,
-   "orders": 4,
-   "roi": 0.741,
-   "roas_target": 1.7,
-   "be_roas": 2.5,
-   "pause_below_roas": 2.1,
-   "margin_ad_pct": 40.2,
-   "cm3_after_ads": -169.24,
-   "status": "ENABLE",
-   "flag": "Pause",
-   "action": "It is live on a target of 1.70x, which is below its 2.5x break-even, so it can hit target and still lose money. Raise the return target to at least 2.5x (break-even), or pause and move the budget to a campaign above break-even.",
-   "target_is_below_break_even": true
-  },
-  {
-   "campaign": "BFCM Screendoor GMV Max ",
-   "campaign_id": "1881445487256609",
-   "product": "\u3010Black Friday\u3011Flux Phenom Magnetic Screen Door (38x82 in), Hands-Free Automatic Self-Closing, 52 Magnets, No-Drill Install, for Patios & Porches, Apartments, RVs",
-   "matched": true,
-   "be_basis": "SKU blend: average of 1 of 7 SKUs (none of them sold in this window)",
-   "product_ids": [
-    "1729391862339113179"
-   ],
-   "sku_coverage": {
-    "skus_total": 7,
-    "skus_mapped": 1,
-    "units_total": 37,
-    "units_covered": 0,
-    "pct_units_covered": 0.0
-   },
-   "unmapped_skus": [
-    {
-     "sku_id": "1732283771626623195",
-     "name": "Mesh Black,Default",
-     "units": 31,
-     "price": 23.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732283771626688731",
-     "name": "Fiberglass Black,Default",
-     "units": 4,
-     "price": 27.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732384554433482971",
-     "name": "Solid Thermal,Default",
-     "units": 0,
-     "price": 23.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732384554433417435",
-     "name": "Quilted Thermal,Default",
+     "sku_id": "1732843324499529947",
+     "name": "Set \u00b7 Closed-U+Winged",
      "units": 1,
-     "price": 23.99,
+     "price": 89.99,
      "why": "no cost row in the cost model"
     },
     {
-     "sku_id": "1732357652881117403",
-     "name": "Mesh White,Default",
-     "units": 1,
-     "price": 27.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732357652881051867",
-     "name": "1732357652881051867",
+     "sku_id": "1732604751738343643",
+     "name": "Back \u00b7 Bubble",
      "units": 0,
-     "price": null,
+     "price": 49.99,
+     "why": "no cost row in the cost model"
+    },
+    {
+     "sku_id": "1732843324499595483",
+     "name": "Set \u00b7 Closed-U+Bubble",
+     "units": 1,
+     "price": 89.99,
+     "why": "no cost row in the cost model"
+    },
+    {
+     "sku_id": "1732604751738212571",
+     "name": "Seat \u00b7 Open-U",
+     "units": 0,
+     "price": 73.99,
+     "why": "no cost row in the cost model"
+    },
+    {
+     "sku_id": "1732843324499661019",
+     "name": "Set \u00b7 Open-U+Winged",
+     "units": 0,
+     "price": 109.99,
+     "why": "no cost row in the cost model"
+    },
+    {
+     "sku_id": "1732843324499726555",
+     "name": "Set \u00b7 Open-U+Bubble",
+     "units": 0,
+     "price": 109.99,
      "why": "no cost row in the cost model"
     }
    ],
-   "spend": 424.54,
-   "revenue": 802.31,
-   "orders": 37,
-   "roi": 1.89,
-   "roas_target": 2.1,
-   "be_roas": 4.0,
-   "pause_below_roas": 3.2,
-   "margin_ad_pct": 26.8,
-   "cm3_after_ads": -209.52,
+   "spend": 276.05,
+   "revenue": 187.97,
+   "orders": 3,
+   "roi": 0.681,
+   "roas_target": 3.0,
+   "be_roas": 2.0,
+   "pause_below_roas": 1.7,
+   "margin_ad_pct": 50.0,
+   "cm3_after_ads": -182.06,
    "status": "ENABLE",
    "flag": "Pause",
-   "action": "It is live on a target of 2.10x, which is below its 4.0x break-even, so it can hit target and still lose money. Raise the return target to at least 4.0x (break-even), or pause and move the budget to a campaign above break-even.",
-   "target_is_below_break_even": true
+   "action": "Raise the return target to at least 2.0x (break-even), or pause and move the budget to a campaign above break-even.",
+   "target_is_below_break_even": false
   }
  ],
- "live_window": "2026-11-21 to 2026-11-27",
+ "live_window": "2026-12-08 to 2026-12-14",
  "products": [
+  {
+   "product": "Clear Rear Bidet",
+   "seller_sku": "BUTT-W2-W",
+   "input_needed": false,
+   "variants": 3,
+   "price": 34.99,
+   "units": 9,
+   "gmv": 444.31,
+   "units_ad": 0,
+   "ads_spend": 0,
+   "ads_revenue": 0,
+   "organic_revenue": 444.31,
+   "cm3": 6.12,
+   "cm3_per_unit": 0.68,
+   "margin_ad_pct": 17.0,
+   "be_roas_ad": 5.9,
+   "pause_below_roas": 5.0,
+   "advertise": "Yes",
+   "margin_basis": "Clear Rear Bidet \u2013 Original White",
+   "listings_matched": 1
+  },
   {
    "product": "Screen Door",
    "seller_sku": "SD-F1",
    "input_needed": false,
    "variants": 2,
    "price": 21.99,
-   "units": 31,
-   "gmv": 523.83,
-   "units_ad": 28,
-   "ads_spend": 296.08,
-   "ads_revenue": 610.08,
-   "organic_revenue": 0.0,
-   "cm3": -116.48,
-   "cm3_per_unit": -3.76,
+   "units": 8,
+   "gmv": 190.83,
+   "units_ad": 0,
+   "ads_spend": 0,
+   "ads_revenue": 0,
+   "organic_revenue": 190.83,
+   "cm3": 38.4,
+   "cm3_per_unit": 4.8,
    "margin_ad_pct": 26.8,
    "be_roas_ad": 3.7,
    "pause_below_roas": 3.2,
@@ -742,14 +390,14 @@
    "input_needed": false,
    "variants": 3,
    "price": 51.99,
-   "units": 30,
-   "gmv": 519.53,
-   "units_ad": 29,
-   "ads_spend": 361.66,
-   "ads_revenue": 627.9,
-   "organic_revenue": 0.0,
-   "cm3": 344.56,
-   "cm3_per_unit": 11.49,
+   "units": 4,
+   "gmv": 111.12,
+   "units_ad": 0,
+   "ads_spend": 0,
+   "ads_revenue": 0,
+   "organic_revenue": 111.12,
+   "cm3": 86.12,
+   "cm3_per_unit": 21.53,
    "margin_ad_pct": 45.4,
    "be_roas_ad": 2.2,
    "pause_below_roas": 1.9,
@@ -758,61 +406,19 @@
    "listings_matched": 1
   },
   {
-   "product": "Original Seat Cushion",
-   "seller_sku": "SC-B-LD",
-   "input_needed": false,
-   "variants": 1,
-   "price": 39.99,
-   "units": 5,
-   "gmv": 132.62,
-   "units_ad": 5,
-   "ads_spend": 274.95,
-   "ads_revenue": 214.65,
-   "organic_revenue": 0.0,
-   "cm3": -194.55,
-   "cm3_per_unit": -38.91,
-   "margin_ad_pct": 40.2,
-   "be_roas_ad": 2.5,
-   "pause_below_roas": 2.1,
-   "advertise": "Yes",
-   "margin_basis": "Original Seat Cushion",
-   "listings_matched": 2
-  },
-  {
-   "product": "Clear Rear Bidet",
-   "seller_sku": "BUTT-W2-W",
-   "input_needed": false,
-   "variants": 3,
-   "price": 34.99,
-   "units": 3,
-   "gmv": 149.27,
-   "units_ad": 0,
-   "ads_spend": 0,
-   "ads_revenue": 0,
-   "organic_revenue": 149.27,
-   "cm3": 2.04,
-   "cm3_per_unit": 0.68,
-   "margin_ad_pct": 17.0,
-   "be_roas_ad": 5.9,
-   "pause_below_roas": 5.0,
-   "advertise": "Yes",
-   "margin_basis": "Clear Rear Bidet \u2013 Original White",
-   "listings_matched": 1
-  },
-  {
    "product": "Elevate Seat Cushion",
    "seller_sku": "PSC-U-B",
    "input_needed": false,
    "variants": 1,
    "price": 59.99,
-   "units": 0,
-   "gmv": 0.0,
-   "units_ad": 0,
-   "ads_spend": 0,
-   "ads_revenue": 0,
+   "units": 4,
+   "gmv": 194.4,
+   "units_ad": 4,
+   "ads_spend": 315.77,
+   "ads_revenue": 227.96,
    "organic_revenue": 0.0,
-   "cm3": 0.0,
-   "cm3_per_unit": null,
+   "cm3": -195.73,
+   "cm3_per_unit": -48.93,
    "margin_ad_pct": 50.0,
    "be_roas_ad": 2.0,
    "pause_below_roas": 1.7,
@@ -821,15 +427,36 @@
    "listings_matched": 1
   },
   {
-   "product": "Repel Automatic Umbrella",
+   "product": "Original Seat Cushion",
+   "seller_sku": "SC-B-LD",
+   "input_needed": false,
+   "variants": 1,
+   "price": 39.99,
+   "units": 3,
+   "gmv": 120.74,
+   "units_ad": 0,
+   "ads_spend": 0,
+   "ads_revenue": 0,
+   "organic_revenue": 120.74,
+   "cm3": 36.24,
+   "cm3_per_unit": 12.08,
+   "margin_ad_pct": 40.2,
+   "be_roas_ad": 2.5,
+   "pause_below_roas": 2.1,
+   "advertise": "Yes",
+   "margin_basis": "Original Seat Cushion",
+   "listings_matched": 2
+  },
+  {
+   "product": "CloudFur",
    "seller_sku": "TBD",
    "input_needed": true,
    "variants": 1,
-   "gmv": 0.0,
-   "units": 0,
-   "ads_spend": 0,
-   "ads_revenue": 0,
-   "units_ad": 0,
+   "gmv": 616.92,
+   "units": 17,
+   "ads_spend": 1024.92,
+   "ads_revenue": 669.6,
+   "units_ad": 12,
    "cm3": null,
    "cm3_per_unit": null,
    "margin_ad_pct": null,
@@ -839,12 +466,12 @@
    "listings_matched": 1
   },
   {
-   "product": "CloudFur",
+   "product": "Repel Automatic Umbrella",
    "seller_sku": "TBD",
    "input_needed": true,
    "variants": 1,
-   "gmv": 0.0,
-   "units": 0,
+   "gmv": 11.75,
+   "units": 1,
    "ads_spend": 0,
    "ads_revenue": 0,
    "units_ad": 0,
@@ -858,19 +485,19 @@
   }
  ],
  "summary": {
-  "campaigns_judged": 3,
-  "pause": 3,
+  "campaigns_judged": 2,
+  "pause": 2,
   "watch": 0,
   "keep": 0,
   "no_break_even": 0,
-  "cm3_after_ads_total": -397.83,
-  "target_below_break_even": 3,
+  "cm3_after_ads_total": -201.79,
+  "target_below_break_even": 0,
   "products_missing_inputs": 2,
-  "week_cm3_total": 35.57,
-  "live_campaigns_judged": 3,
-  "live_pause": 3,
-  "live_cm3_after_ads_total": -529.7,
-  "live_spend_total": 908.81
+  "week_cm3_total": -28.85,
+  "live_campaigns_judged": 2,
+  "live_pause": 2,
+  "live_cm3_after_ads_total": -182.06,
+  "live_spend_total": 1300.97
  },
  "privacy_note": "Per-product COGS, MCF and storage are withheld from this file: it is published on a public URL. The full cost stack stays in breakeven_flags_full.json."
 }

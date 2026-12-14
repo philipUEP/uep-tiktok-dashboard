@@ -1,59 +1,59 @@
 {
-  "updated_at": "2026-11-27T07:21:42+00:00",
+  "updated_at": "2026-12-14T07:21:55+00:00",
   "items": [
     {
-      "metric": "Replies (week, three week run 14 to 7 to 5)",
-      "current": 5,
-      "prior": 7,
-      "pct": -28.6,
+      "metric": "GMV per sample shipped",
+      "current": 11.57,
+      "prior": 91.29,
+      "pct": -87.3,
       "direction": "down",
-      "effect": "Third straight weekly drop at a 13.51% reply rate caps sample approvals near 6 per week and thins creator posts three to four weeks out.",
-      "action": "Lift DM volume from 37 to 90 per week with one 24 hour follow up to non-repliers."
+      "effect": "Sample volume grew 12.6x week over week while GMV grew 60.1 percent, so each shipped sample now returns a fraction of its prior week value.",
+      "action": "Gate sample approvals on GPM and post rate before shipping so review and shipping spend follows creators who convert."
     },
     {
-      "metric": "Creators posting (week)",
-      "current": 32,
-      "prior": 40,
-      "pct": -20.0,
+      "metric": "GMV Max ROAS",
+      "current": 0.623,
+      "prior": 1.549,
+      "pct": -59.8,
       "direction": "down",
-      "effect": "Videos rose 61.3% to 121 on 20% fewer creators, concentrating reach so the top two creators now hold 36.7% of affiliate GMV.",
-      "action": "Win back the creators who posted last week but not this week with a bundle offer and a sample restock."
+      "effect": "Ad revenue of 958.56 on 1,539.81 spend leaves a 581.25 deficit, and the CloudFur autopilot campaign holds 66.6 percent of spend at 0.653 ROAS.",
+      "action": "Cap or pause the CloudFur autopilot campaign until its ROAS clears 1.2, and keep HolidayHaul_CloudFur disabled at 0.306 ROAS."
     },
     {
-      "metric": "Affiliate GMV (week, share 64.3% of GMV)",
-      "current": 1234.9,
-      "prior": 1518.49,
-      "pct": -18.7,
+      "metric": "Views per video",
+      "current": 762,
+      "prior": 1168,
+      "pct": -34.8,
       "direction": "down",
-      "effect": "Affiliate share fell from 77.8% to 64.3% while sylviaapproved dropped 65.9%, so ads now carry 75.6% of revenue at a 1.522 ROAS.",
-      "action": "Hold affiliate at or above 70% of GMV by pairing the DM wave with post reminders to creators holding samples."
+      "effect": "Videos posted rose 53.9 percent while total views stayed flat, so reach per video is falling and video attributed GMV (1,141.94) is at risk two to three weeks out.",
+      "action": "Brief accepted creators from the top CloudFur blanket hooks and require two posts per creator instead of the current 1.7 videos per creator."
     },
     {
-      "metric": "LIVE GMV (47 streams, 58,631 views, three week zero run)",
+      "metric": "Ad spend",
+      "current": 1539.81,
+      "prior": 593.11,
+      "pct": 159.6,
+      "direction": "up",
+      "effect": "Spend almost tripled while ad attributed revenue only rose to 958.56, pushing blended ROAS down from 3.34 over 14 days to 2.85 this week.",
+      "action": "Hold total ad spend at the prior week level until campaign ROAS is above 1.2 for five consecutive days."
+    },
+    {
+      "metric": "Samples delivered",
+      "current": 213,
+      "prior": 24,
+      "pct": 787.5,
+      "direction": "up",
+      "effect": "Delivery expanded 8.9x and 111 requests still sit in To Review, so content and posting capacity will lag the sample inflow.",
+      "action": "Assign a daily review slot and clear the 111 request backlog against a 14 day ship window."
+    },
+    {
+      "metric": "Collab invites",
       "current": 0,
       "prior": 0,
       "pct": 0.0,
       "direction": "down",
-      "effect": "Three straight weeks of zero LIVE GMV leaves 58,631 views and the 47 stream roster converting nothing.",
-      "action": "Add a pinned bundle and a checkout call every 10 minutes, or move the airtime to affiliate posts by 2026-12-04."
-    },
-    {
-      "metric": "BFCM Seat Cushion GMV Max ROAS (target 1.7)",
-      "current": 0.781,
-      "prior": 1.7,
-      "pct": -54.1,
-      "direction": "down",
-      "effect": "The campaign spent 274.95 dollars for 5 orders at 54.99 cost per order, and with Elevate Seat Cushion the pair is 81.89 underwater before COGS.",
-      "action": "Pause both seat cushion campaigns and move the budget to BFCM Screendoor at 2.061 ROAS."
-    },
-    {
-      "metric": "Sample requests expired (189 of 300, flag threshold 50%)",
-      "current": 63.0,
-      "prior": 63.7,
-      "pct": -1.1,
-      "direction": "down",
-      "effect": "Expiry rather than rejection (1.3%) is the binding constraint, with 53 fresh requests sitting in To Review and only 4 of 300 reaching Posted.",
-      "action": "Clear the 53 To Review requests within 48 hours and set a 48 hour approval SLA with affiliate ops."
+      "effect": "No collab invites have been sent in three straight weeks, so affiliate growth depends on DM outreach alone and affiliate share of GMV has slipped to 32.0 percent.",
+      "action": "Restart Target Collaboration invites as part of the 250 A-List Creators task before its 2026-12-31 due date."
     }
   ]
 }
