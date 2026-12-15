@@ -33,19 +33,19 @@
     }
   ],
   "freshness": {
-    "pulled_on": "2026-12-14",
+    "pulled_on": "2026-12-15",
     "data_through": "2026-12-13",
     "status": "complete",
-    "note": "Pulled from Cruva REST API on 2026-12-14. Complete attribution through 2026-12-13."
+    "note": "Pulled from Cruva REST API on 2026-12-15. Complete attribution through 2026-12-13."
   },
   "latest_source_check": {
-    "date": "2026-12-13",
-    "seller_center_gmv": 1036.15,
-    "orders": 32,
-    "units": 33,
-    "gmv_max_revenue": 324.99,
-    "gmv_max_spend": 241.69,
-    "gmv_max_roas": 1.3446563780048824,
+    "date": "2026-12-14",
+    "seller_center_gmv": 955.98,
+    "orders": 28,
+    "units": 30,
+    "gmv_max_revenue": 879.2,
+    "gmv_max_spend": 609.85,
+    "gmv_max_roas": 1.4416659834385506,
     "attribution_status": "complete"
   },
   "periods": {
@@ -65,11 +65,11 @@
         "m": {
           "Orders": 127,
           "Units sold": 135.0,
-          "Affiliate GMV": 1403.6,
-          "Commission": 178.77,
-          "Videos posted": 117,
-          "Creators posting": 69,
-          "Video views": 89138,
+          "Affiliate GMV": 1744.44,
+          "Commission": 225.32,
+          "Videos posted": 147,
+          "Creators posting": 89,
+          "Video views": 116497,
           "LIVE GMV": 158.58,
           "DMs sent": 560,
           "Sample requests": 742,
@@ -79,11 +79,11 @@
         "deltas": {
           "Orders": 41.11,
           "Units sold": 42.11,
-          "Affiliate GMV": 14.34,
-          "Commission": 12.19,
-          "Videos posted": 53.95,
-          "Creators posting": 53.33,
-          "Video views": 0.38,
+          "Affiliate GMV": 42.11,
+          "Commission": 41.41,
+          "Videos posted": 93.42,
+          "Creators posting": 97.78,
+          "Video views": 31.19,
           "LIVE GMV": 10000,
           "DMs sent": 627.27,
           "Sample requests": 265.52,
@@ -99,7 +99,7 @@
           "Replies": 37,
           "Sample requests": 742,
           "Approved samples": 496,
-          "Delivered samples": 213
+          "Delivered samples": 214
         },
         "totals": {
           "DMs sent": 560,
@@ -108,7 +108,7 @@
           "Sample requests": 742,
           "Samples approved": 496,
           "Samples shipped": 379,
-          "Samples delivered": 213,
+          "Samples delivered": 214,
           "Creators with sales": 24
         },
         "daily": [
@@ -170,7 +170,7 @@
             356,
             285,
             null,
-            18
+            19
           ],
           [
             "2026-12-13",
@@ -190,9 +190,9 @@
           "np.shelleyfinds",
           225.18,
           3,
-          43,
+          384,
           34.26,
-          2,
+          3,
           2
         ],
         [
@@ -200,7 +200,7 @@
           "sylviaapproved",
           125.34,
           4,
-          3562,
+          4172,
           18.87,
           4,
           0
@@ -210,7 +210,7 @@
           "christianjohnson2022",
           118.0,
           4,
-          3349,
+          4668,
           12.55,
           0,
           0
@@ -220,7 +220,7 @@
           "lolaslife365",
           107.04,
           4,
-          818,
+          999,
           12.0,
           0,
           0
@@ -240,7 +240,7 @@
           "helinaye4",
           91.97,
           1,
-          5,
+          7,
           10.2,
           0,
           0
@@ -250,7 +250,7 @@
           "buckeyeupnorth",
           77.74,
           1,
-          261,
+          290,
           9.0,
           0,
           0
@@ -260,7 +260,7 @@
           "juliacvlogs",
           55.2,
           2,
-          3281,
+          3488,
           13.24,
           2,
           0
@@ -280,7 +280,7 @@
           "muscle_dad",
           49.99,
           1,
-          28793,
+          39968,
           7.5,
           0,
           0
@@ -294,8 +294,8 @@
           "np.shelleyfinds",
           66.6,
           2,
-          42,
-          6,
+          73,
+          7,
           "https://tiktok.com/@np.shelleyfinds/video/7718555221424721183"
         ],
         [
@@ -305,7 +305,7 @@
           "juliacvlogs",
           55.2,
           2,
-          1506,
+          1528,
           2,
           "https://tiktok.com/@juliacvlogs/video/7716352558138199310"
         ],
@@ -316,8 +316,8 @@
           "itslalasturn",
           38.2,
           1,
-          574,
-          2,
+          615,
+          4,
           "https://tiktok.com/@itslalasturn/video/7716978825652915486"
         ],
         [
@@ -360,7 +360,7 @@
           "everlasting_comfort",
           0,
           0,
-          43,
+          47,
           0,
           "https://tiktok.com/@everlasting_comfort/video/7715138181154229518"
         ],
@@ -371,7 +371,7 @@
           "everlasting_comfort",
           0,
           0,
-          132,
+          143,
           0,
           "https://tiktok.com/@everlasting_comfort/video/7715138385081322765"
         ],
@@ -393,7 +393,7 @@
           "nicolecalub_",
           0,
           0,
-          338,
+          404,
           1,
           "https://tiktok.com/@nicolecalub_/video/7716353155658681630"
         ]
@@ -415,11 +415,11 @@
         "m": {
           "Orders": 217,
           "Units sold": 230.0,
-          "Affiliate GMV": 2631.13,
-          "Commission": 338.11,
-          "Videos posted": 193,
-          "Creators posting": 109,
-          "Video views": 177938,
+          "Affiliate GMV": 2971.97,
+          "Commission": 384.66,
+          "Videos posted": 223,
+          "Creators posting": 129,
+          "Video views": 205297,
           "LIVE GMV": 158.58,
           "DMs sent": 637,
           "Sample requests": 945,
@@ -429,11 +429,11 @@
         "deltas": {
           "Orders": 1.4,
           "Units sold": 0.44,
-          "Affiliate GMV": -24.34,
-          "Commission": -27.02,
-          "Videos posted": -46.39,
-          "Creators posting": 65.15,
-          "Video views": -57.66,
+          "Affiliate GMV": -14.54,
+          "Commission": -16.97,
+          "Videos posted": -38.06,
+          "Creators posting": 95.45,
+          "Video views": -51.15,
           "LIVE GMV": 1585700.0,
           "DMs sent": -27.28,
           "Sample requests": 605.22,
@@ -449,7 +449,7 @@
           "Replies": 46,
           "Sample requests": 945,
           "Approved samples": 542,
-          "Delivered samples": 237
+          "Delivered samples": 238
         },
         "totals": {
           "DMs sent": 637,
@@ -458,7 +458,7 @@
           "Sample requests": 945,
           "Samples approved": 542,
           "Samples shipped": 409.0,
-          "Samples delivered": 237,
+          "Samples delivered": 238,
           "Creators with sales": 35
         },
         "daily": [
@@ -590,7 +590,7 @@
             356,
             285,
             null,
-            18
+            19
           ],
           [
             "2026-12-13",
@@ -610,7 +610,7 @@
           "sylviaapproved",
           518.92,
           21,
-          14157,
+          14767,
           71.51,
           4,
           0
@@ -620,7 +620,7 @@
           "lolaslife365",
           253.3,
           9,
-          1453,
+          1634,
           27.0,
           0,
           0
@@ -630,9 +630,9 @@
           "np.shelleyfinds",
           225.18,
           3,
-          43,
+          384,
           34.26,
-          2,
+          3,
           2
         ],
         [
@@ -640,7 +640,7 @@
           "muscle_dad",
           149.97,
           3,
-          56173,
+          67348,
           22.5,
           0,
           0
@@ -650,7 +650,7 @@
           "ivf.momtok",
           137.69,
           6,
-          2556,
+          2804,
           14.0,
           0,
           0
@@ -660,7 +660,7 @@
           "christianjohnson2022",
           118.0,
           4,
-          4226,
+          5545,
           12.55,
           0,
           0
@@ -680,7 +680,7 @@
           "helinaye4",
           91.97,
           1,
-          10,
+          12,
           10.2,
           0,
           0
@@ -690,7 +690,7 @@
           "brookechiro",
           89.99,
           1,
-          693,
+          784,
           11.25,
           0,
           0
@@ -700,7 +700,7 @@
           "buckeyeupnorth",
           77.74,
           1,
-          546,
+          575,
           9.0,
           0,
           0
@@ -714,7 +714,7 @@
           "everlasting_comfort",
           143.16,
           2,
-          854,
+          949,
           0,
           "https://tiktok.com/@everlasting_comfort/video/7714047896173202701"
         ],
@@ -725,8 +725,8 @@
           "np.shelleyfinds",
           66.6,
           2,
-          42,
-          6,
+          73,
+          7,
           "https://tiktok.com/@np.shelleyfinds/video/7718555221424721183"
         ],
         [
@@ -736,7 +736,7 @@
           "juliacvlogs",
           55.2,
           2,
-          1506,
+          1528,
           2,
           "https://tiktok.com/@juliacvlogs/video/7716352558138199310"
         ],
@@ -747,7 +747,7 @@
           "everlasting_comfort",
           47.99,
           1,
-          387,
+          458,
           0,
           "https://tiktok.com/@everlasting_comfort/video/7714047032234757390"
         ],
@@ -758,8 +758,8 @@
           "itslalasturn",
           38.2,
           1,
-          574,
-          2,
+          615,
+          4,
           "https://tiktok.com/@itslalasturn/video/7716978825652915486"
         ],
         [
@@ -780,7 +780,7 @@
           "everlasting_comfort",
           0,
           0,
-          270,
+          277,
           1,
           "https://tiktok.com/@everlasting_comfort/video/7710290674062593294"
         ],
@@ -835,11 +835,11 @@
         "m": {
           "Orders": 460,
           "Units sold": 488.0,
-          "Affiliate GMV": 6720.12,
-          "Commission": 881.29,
-          "Videos posted": 574,
-          "Creators posting": 166,
-          "Video views": 678383,
+          "Affiliate GMV": 7060.96,
+          "Commission": 927.84,
+          "Videos posted": 604,
+          "Creators posting": 186,
+          "Video views": 705742,
           "LIVE GMV": 158.59,
           "DMs sent": 1518,
           "Sample requests": 1088,
@@ -849,11 +849,11 @@
         "deltas": {
           "Orders": 38.14,
           "Units sold": 32.25,
-          "Affiliate GMV": 21.78,
-          "Commission": -10.09,
-          "Videos posted": 6.69,
-          "Creators posting": 4.4,
-          "Video views": -26.87,
+          "Affiliate GMV": 27.96,
+          "Commission": -5.34,
+          "Videos posted": 12.27,
+          "Creators posting": 16.98,
+          "Video views": -23.92,
           "LIVE GMV": -83.1,
           "DMs sent": 197.65,
           "Sample requests": 125.73,
@@ -869,7 +869,7 @@
           "Replies": 57,
           "Sample requests": 1088,
           "Approved samples": 572,
-          "Delivered samples": 267
+          "Delivered samples": 268
         },
         "totals": {
           "DMs sent": 1518,
@@ -878,7 +878,7 @@
           "Sample requests": 1088,
           "Samples approved": 572,
           "Samples shipped": 439.0,
-          "Samples delivered": 267,
+          "Samples delivered": 268,
           "Creators with sales": 63
         },
         "daily": [
@@ -1170,7 +1170,7 @@
             356,
             285,
             null,
-            18
+            19
           ],
           [
             "2026-12-13",
@@ -1190,7 +1190,7 @@
           "sylviaapproved",
           2147.27,
           100,
-          122473,
+          123083,
           302.0,
           66,
           0
@@ -1200,7 +1200,7 @@
           "boldvideos7",
           442.98,
           23,
-          52482,
+          52537,
           62.29,
           0,
           1
@@ -1210,7 +1210,7 @@
           "lolaslife365",
           304.95,
           11,
-          1973,
+          2154,
           33.0,
           0,
           0
@@ -1220,7 +1220,7 @@
           "buckeyeupnorth",
           257.72,
           3,
-          1043,
+          1072,
           27.0,
           0,
           0
@@ -1230,7 +1230,7 @@
           "seashelltides",
           248.83,
           3,
-          492,
+          511,
           27.0,
           0,
           0
@@ -1240,9 +1240,9 @@
           "np.shelleyfinds",
           225.18,
           3,
-          43,
+          384,
           34.26,
-          2,
+          3,
           2
         ],
         [
@@ -1250,7 +1250,7 @@
           "muscle_dad",
           213.41,
           4,
-          264580,
+          275755,
           32.25,
           0,
           0
@@ -1260,7 +1260,7 @@
           "ivf.momtok",
           205.85,
           10,
-          4681,
+          4929,
           23.0,
           0,
           0
@@ -1270,7 +1270,7 @@
           "mrhotpicks",
           201.01,
           9,
-          7368,
+          7383,
           28.23,
           0,
           0
@@ -1280,7 +1280,7 @@
           "keniaher.77",
           200.29,
           11,
-          13871,
+          13891,
           29.52,
           0,
           0
@@ -1294,7 +1294,7 @@
           "everlasting_comfort",
           143.16,
           2,
-          854,
+          949,
           0,
           "https://tiktok.com/@everlasting_comfort/video/7714047896173202701"
         ],
@@ -1305,8 +1305,8 @@
           "np.shelleyfinds",
           66.6,
           2,
-          42,
-          6,
+          73,
+          7,
           "https://tiktok.com/@np.shelleyfinds/video/7718555221424721183"
         ],
         [
@@ -1316,7 +1316,7 @@
           "juliacvlogs",
           55.2,
           2,
-          1506,
+          1528,
           2,
           "https://tiktok.com/@juliacvlogs/video/7716352558138199310"
         ],
@@ -1327,7 +1327,7 @@
           "everlasting_comfort",
           47.99,
           1,
-          387,
+          458,
           0,
           "https://tiktok.com/@everlasting_comfort/video/7714047032234757390"
         ],
@@ -1338,7 +1338,7 @@
           "sylviaapproved",
           46.74,
           2,
-          198,
+          199,
           5,
           "https://tiktok.com/@sylviaapproved/video/7713092701649947934"
         ],
@@ -1349,8 +1349,8 @@
           "itslalasturn",
           38.2,
           1,
-          574,
-          2,
+          615,
+          4,
           "https://tiktok.com/@itslalasturn/video/7716978825652915486"
         ],
         [
@@ -1360,7 +1360,7 @@
           "sylviaapproved",
           37.23,
           1,
-          2396,
+          2397,
           9,
           "https://tiktok.com/@sylviaapproved/video/7710801229374360863"
         ],
@@ -1415,11 +1415,11 @@
         "m": {
           "Orders": 793,
           "Units sold": 857.0,
-          "Affiliate GMV": 12238.27,
-          "Commission": 1861.46,
-          "Videos posted": 1112,
-          "Creators posting": 298,
-          "Video views": 1606064,
+          "Affiliate GMV": 12579.11,
+          "Commission": 1908.01,
+          "Videos posted": 1142,
+          "Creators posting": 318,
+          "Video views": 1633423,
           "LIVE GMV": 1097.23,
           "DMs sent": 2028,
           "Sample requests": 1570,
@@ -1429,11 +1429,11 @@
         "deltas": {
           "Orders": -76.09,
           "Units sold": -76.05,
-          "Affiliate GMV": -83.27,
-          "Commission": -88.43,
-          "Videos posted": 5.3,
-          "Creators posting": -32.43,
-          "Video views": -67.66,
+          "Affiliate GMV": -82.8,
+          "Commission": -88.15,
+          "Videos posted": 8.14,
+          "Creators posting": -27.89,
+          "Video views": -67.11,
           "LIVE GMV": -96.22,
           "DMs sent": -97.42,
           "Sample requests": 21.99,
@@ -1449,7 +1449,7 @@
           "Replies": 96,
           "Sample requests": 1570,
           "Approved samples": 590,
-          "Delivered samples": 299
+          "Delivered samples": 300
         },
         "totals": {
           "DMs sent": 2028,
@@ -1458,7 +1458,7 @@
           "Sample requests": 1570,
           "Samples approved": 590,
           "Samples shipped": 462.0,
-          "Samples delivered": 299,
+          "Samples delivered": 300,
           "Creators with sales": 95
         },
         "daily": [
@@ -2050,7 +2050,7 @@
             356,
             285,
             null,
-            18
+            19
           ],
           [
             "2026-12-13",
@@ -2070,7 +2070,7 @@
           "sylviaapproved",
           4230.04,
           196,
-          270739,
+          271349,
           746.28,
           85,
           0
@@ -2080,7 +2080,7 @@
           "muscle_dad",
           545.35,
           10,
-          733591,
+          744766,
           101.75,
           2,
           0
@@ -2090,7 +2090,7 @@
           "keniaher.77",
           462.94,
           21,
-          19438,
+          19458,
           70.34,
           0,
           0
@@ -2100,7 +2100,7 @@
           "boldvideos7",
           452.97,
           24,
-          60237,
+          60292,
           64.29,
           2,
           1
@@ -2110,7 +2110,7 @@
           "jaterao92",
           356.02,
           6,
-          3588,
+          3672,
           69.9,
           0,
           0
@@ -2130,7 +2130,7 @@
           "ivf.momtok",
           306.03,
           16,
-          7787,
+          8035,
           38.0,
           0,
           0
@@ -2140,7 +2140,7 @@
           "lolaslife365",
           304.95,
           11,
-          2240,
+          2421,
           33.0,
           0,
           0
@@ -2160,7 +2160,7 @@
           "mrhotpicks",
           280.37,
           11,
-          22830,
+          22845,
           40.43,
           39,
           0
@@ -2174,7 +2174,7 @@
           "boldvideos7",
           452.97,
           25,
-          60224,
+          60279,
           626,
           "https://tiktok.com/@boldvideos7/video/7697010109947350302"
         ],
@@ -2185,7 +2185,7 @@
           "everlasting_comfort",
           143.16,
           2,
-          854,
+          949,
           0,
           "https://tiktok.com/@everlasting_comfort/video/7714047896173202701"
         ],
@@ -2194,10 +2194,10 @@
           "If you have a cozy girl in your life this is the perfect gift. @UPPER ECHELON PRODUCTS #TikTokShopBl",
           "christianjohnson2022",
           "christianjohnson2022",
-          118.0,
-          4,
-          3342,
-          9,
+          140.38,
+          5,
+          4446,
+          10,
           "https://tiktok.com/@christianjohnson2022/video/7706213352762051871"
         ],
         [
@@ -2207,7 +2207,7 @@
           "helinaye4",
           91.97,
           3,
-          487,
+          489,
           27,
           "https://tiktok.com/@helinaye4/video/7704320208403451149"
         ],
@@ -2218,8 +2218,8 @@
           "np.shelleyfinds",
           66.6,
           2,
-          42,
-          6,
+          73,
+          7,
           "https://tiktok.com/@np.shelleyfinds/video/7718555221424721183"
         ],
         [
@@ -2229,7 +2229,7 @@
           "josedv43",
           65.39,
           3,
-          3501,
+          3502,
           9,
           "https://tiktok.com/@josedv43/video/7705522571839687949"
         ],
@@ -2240,7 +2240,7 @@
           "juliacvlogs",
           55.2,
           2,
-          1506,
+          1528,
           2,
           "https://tiktok.com/@juliacvlogs/video/7716352558138199310"
         ],
@@ -2273,7 +2273,7 @@
           "everlasting_comfort",
           47.99,
           1,
-          387,
+          458,
           0,
           "https://tiktok.com/@everlasting_comfort/video/7714047032234757390"
         ]
@@ -2295,11 +2295,11 @@
         "m": {
           "Orders": 1900,
           "Units sold": 2050.0,
-          "Affiliate GMV": 34976.26,
-          "Commission": 6261.11,
-          "Videos posted": 1714,
-          "Creators posting": 449,
-          "Video views": 3479329,
+          "Affiliate GMV": 35317.1,
+          "Commission": 6307.66,
+          "Videos posted": 1744,
+          "Creators posting": 469,
+          "Video views": 3506688,
           "LIVE GMV": 7433.57,
           "DMs sent": 38583,
           "Sample requests": 2263,
@@ -2309,11 +2309,11 @@
         "deltas": {
           "Orders": -74.49,
           "Units sold": -75.62,
-          "Affiliate GMV": -78.72,
-          "Commission": -83.42,
-          "Videos posted": -11.47,
-          "Creators posting": -48.27,
-          "Video views": -75.06,
+          "Affiliate GMV": -78.51,
+          "Commission": -83.3,
+          "Videos posted": -9.92,
+          "Creators posting": -45.97,
+          "Video views": -74.87,
           "LIVE GMV": -81.66,
           "DMs sent": -61.96,
           "Sample requests": 0.8,
@@ -2329,7 +2329,7 @@
           "Replies": 233,
           "Sample requests": 2263,
           "Approved samples": 791,
-          "Delivered samples": 482
+          "Delivered samples": 483
         },
         "totals": {
           "DMs sent": 38583,
@@ -2338,7 +2338,7 @@
           "Sample requests": 2263,
           "Samples approved": 791,
           "Samples shipped": 654.0,
-          "Samples delivered": 482,
+          "Samples delivered": 483,
           "Creators with sales": 161
         },
         "daily": [
@@ -3230,7 +3230,7 @@
             356,
             285,
             null,
-            18
+            19
           ],
           [
             "2026-12-13",
@@ -3250,7 +3250,7 @@
           "sylviaapproved",
           10206.37,
           506,
-          795145,
+          795755,
           2069.48,
           112,
           0
@@ -3270,7 +3270,7 @@
           "muscle_dad",
           2804.31,
           66,
-          889452,
+          900627,
           583.25,
           2,
           0
@@ -3280,7 +3280,7 @@
           "jaterao92",
           1531.49,
           41,
-          55709,
+          55793,
           329.05,
           0,
           0
@@ -3290,7 +3290,7 @@
           "fortune0420",
           1392.83,
           34,
-          997,
+          998,
           375.25,
           1,
           87
@@ -3300,7 +3300,7 @@
           "courtney_gonzales19",
           1184.96,
           61,
-          74755,
+          74832,
           248.35,
           85,
           0
@@ -3310,7 +3310,7 @@
           "keniaher.77",
           1019.01,
           49,
-          52191,
+          52211,
           162.54,
           3,
           0
@@ -3320,7 +3320,7 @@
           "the.gem.of.gemini",
           588.68,
           27,
-          20673,
+          20689,
           94.04,
           7,
           0
@@ -3340,7 +3340,7 @@
           "boldvideos7",
           517.87,
           26,
-          60237,
+          60292,
           78.15,
           2,
           1
@@ -3354,7 +3354,7 @@
           "boldvideos7",
           452.97,
           25,
-          60224,
+          60279,
           626,
           "https://tiktok.com/@boldvideos7/video/7697010109947350302"
         ],
@@ -3420,7 +3420,7 @@
           "everlasting_comfort",
           143.16,
           2,
-          854,
+          949,
           0,
           "https://tiktok.com/@everlasting_comfort/video/7714047896173202701"
         ],
@@ -3429,10 +3429,10 @@
           "If you have a cozy girl in your life this is the perfect gift. @UPPER ECHELON PRODUCTS #TikTokShopBl",
           "christianjohnson2022",
           "christianjohnson2022",
-          118.0,
-          4,
-          3342,
-          9,
+          140.38,
+          5,
+          4446,
+          10,
           "https://tiktok.com/@christianjohnson2022/video/7706213352762051871"
         ],
         [
@@ -3442,7 +3442,7 @@
           "helinaye4",
           91.97,
           3,
-          487,
+          489,
           27,
           "https://tiktok.com/@helinaye4/video/7704320208403451149"
         ],

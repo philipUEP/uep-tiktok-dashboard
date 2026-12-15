@@ -1,50 +1,41 @@
 {
-  "updated_at": "2026-12-14T07:21:55+00:00",
+  "updated_at": "2026-12-15T07:21:00+00:00",
   "items": [
     {
       "metric": "GMV per sample shipped",
-      "current": 11.57,
+      "current": 11.96,
       "prior": 91.29,
-      "pct": -87.3,
+      "pct": -86.9,
       "direction": "down",
-      "effect": "Sample volume grew 12.6x week over week while GMV grew 60.1 percent, so each shipped sample now returns a fraction of its prior week value.",
-      "action": "Gate sample approvals on GPM and post rate before shipping so review and shipping spend follows creators who convert."
+      "effect": "Sample shipments grew 12.6x to 379 while GMV grew 65.5 percent, so each shipped sample returns about an eighth of its prior week value.",
+      "action": "Gate sample approvals on GPM of 15 or more and post rate of 85 percent or more, and cap weekly shipments until GMV per sample recovers above 30."
     },
     {
       "metric": "GMV Max ROAS",
-      "current": 0.623,
+      "current": 0.649,
       "prior": 1.549,
-      "pct": -59.8,
+      "pct": -58.1,
       "direction": "down",
-      "effect": "Ad revenue of 958.56 on 1,539.81 spend leaves a 581.25 deficit, and the CloudFur autopilot campaign holds 66.6 percent of spend at 0.653 ROAS.",
-      "action": "Cap or pause the CloudFur autopilot campaign until its ROAS clears 1.2, and keep HolidayHaul_CloudFur disabled at 0.306 ROAS."
+      "effect": "Ad revenue of 1008.76 on 1554.55 spend leaves a 545.79 deficit, with the CloudFur autopilot campaign holding 66.7 percent of spend at 0.694 ROAS.",
+      "action": "Pause or cap the CloudFur autopilot campaign and move its budget to BFCM Screendoor at 2.369 ROAS and BFCM Repel at 1.777, both enabled with zero spend this week."
+    },
+    {
+      "metric": "Reply rate",
+      "current": 6.61,
+      "prior": 11.69,
+      "pct": -43.5,
+      "direction": "down",
+      "effect": "DMs sent grew 627.3 percent to 560 while replies reached only 37, so send volume is scaling into lower-quality targets.",
+      "action": "Pause lists replying under 10 percent and rebuild the send list from the top CloudFur buyer profiles."
     },
     {
       "metric": "Views per video",
-      "current": 762,
+      "current": 792,
       "prior": 1168,
-      "pct": -34.8,
+      "pct": -32.2,
       "direction": "down",
-      "effect": "Videos posted rose 53.9 percent while total views stayed flat, so reach per video is falling and video attributed GMV (1,141.94) is at risk two to three weeks out.",
-      "action": "Brief accepted creators from the top CloudFur blanket hooks and require two posts per creator instead of the current 1.7 videos per creator."
-    },
-    {
-      "metric": "Ad spend",
-      "current": 1539.81,
-      "prior": 593.11,
-      "pct": 159.6,
-      "direction": "up",
-      "effect": "Spend almost tripled while ad attributed revenue only rose to 958.56, pushing blended ROAS down from 3.34 over 14 days to 2.85 this week.",
-      "action": "Hold total ad spend at the prior week level until campaign ROAS is above 1.2 for five consecutive days."
-    },
-    {
-      "metric": "Samples delivered",
-      "current": 213,
-      "prior": 24,
-      "pct": 787.5,
-      "direction": "up",
-      "effect": "Delivery expanded 8.9x and 111 requests still sit in To Review, so content and posting capacity will lag the sample inflow.",
-      "action": "Assign a daily review slot and clear the 111 request backlog against a 14 day ship window."
+      "effect": "Videos posted rose 93.4 percent to 147 while total views rose 31.2 percent, leaving video attributed GMV of 1482.78 exposed two to three weeks out.",
+      "action": "Require two posts per accepted creator, up from 1.65 videos per creator, and brief from the top three CloudFur hooks."
     },
     {
       "metric": "Collab invites",
@@ -52,8 +43,17 @@
       "prior": 0,
       "pct": 0.0,
       "direction": "down",
-      "effect": "No collab invites have been sent in three straight weeks, so affiliate growth depends on DM outreach alone and affiliate share of GMV has slipped to 32.0 percent.",
-      "action": "Restart Target Collaboration invites as part of the 250 A-List Creators task before its 2026-12-31 due date."
+      "effect": "No collab invites have been sent in three straight weeks, so affiliate growth rests on DMs alone and affiliate share of GMV has slipped to 38.5 percent from 44.8.",
+      "action": "Restart Target Collaboration invites under the 250 A-List Creators task, due 2026-12-31, with a named owner this week."
+    },
+    {
+      "metric": "Samples awaiting review",
+      "current": 148,
+      "prior": 111,
+      "pct": 33.3,
+      "direction": "up",
+      "effect": "148 of 300 requests now sit in To Review, 49.3 percent of the pipeline, delaying shipping and pushing the next content wave further into January.",
+      "action": "Clear the 148 To Review backlog in daily review slots against a 14 day ship window and reject requests below the GPM threshold."
     }
   ]
 }

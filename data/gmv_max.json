@@ -1,7 +1,7 @@
 {
   "_provenance": {
     "source": "Cruva REST /ads/campaigns",
-    "pulled_on": "2026-12-14"
+    "pulled_on": "2026-12-15"
   },
   "periods": {
     "week": {
@@ -3810,22 +3810,22 @@
       ]
     },
     "live7d": {
-      "range": "2026-12-08 to 2026-12-14",
+      "range": "2026-12-09 to 2026-12-15",
       "totals": {
-        "revenue": 957.97,
-        "spend": 1442.96,
-        "orders": 17,
-        "roi": 0.664
+        "revenue": 1786.97,
+        "spend": 1747.61,
+        "orders": 32,
+        "roi": 1.023
       },
       "campaigns": [
         {
           "name": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
           "campaign_id": "1884040869610658",
-          "revenue": 770.0,
-          "spend": 1079.3,
-          "roi": 0.713,
-          "orders": 14,
-          "cost_per_order": 77.09,
+          "revenue": 1599.0,
+          "spend": 1469.5,
+          "roi": 1.088,
+          "orders": 29,
+          "cost_per_order": 50.67,
           "roas_target": 2.0,
           "status": "ENABLE",
           "start": "2026-12-08",
@@ -3838,10 +3838,10 @@
           "name": "Holiday Haul_Elevate_12-01-2026",
           "campaign_id": "1883303012592753",
           "revenue": 187.97,
-          "spend": 289.82,
-          "roi": 0.649,
+          "spend": 278.11,
+          "roi": 0.676,
           "orders": 3,
-          "cost_per_order": 96.61,
+          "cost_per_order": 92.7,
           "roas_target": 3.0,
           "status": "ENABLE",
           "start": "2026-12-02",
@@ -3849,22 +3849,6 @@
             "1732530411400171739"
           ],
           "budget": 125.0
-        },
-        {
-          "name": "HolidayHaul_CloudFur_12-01-2026",
-          "campaign_id": "1883302728911873",
-          "revenue": 0,
-          "spend": 73.84,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 2.0,
-          "status": "DISABLE",
-          "start": "2026-12-02",
-          "product_ids": [
-            "1732777280888475867"
-          ],
-          "budget": 500.0
         },
         {
           "name": "EOS, BP, CB GMV MAX BETA",
@@ -4567,6 +4551,22 @@
             "1732777280888475867"
           ],
           "budget": 200.0
+        },
+        {
+          "name": "HolidayHaul_CloudFur_12-01-2026",
+          "campaign_id": "1883302728911873",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 2.0,
+          "status": "DISABLE",
+          "start": "2026-12-02",
+          "product_ids": [
+            "1732777280888475867"
+          ],
+          "budget": 500.0
         }
       ],
       "in_progress": true

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:19:41.733453+00:00",
+  "generated_at": "2026-12-15T07:11:08.769962+00:00",
   "weeks": [
     {
       "total_gmv": 1920.46,
@@ -56,17 +56,17 @@
       "total_gmv": 4532.89,
       "platform_orders": 127,
       "total_units_sold": 135.0,
-      "affiliate_gmv": 1403.6,
+      "affiliate_gmv": 1744.44,
       "live_gmv": 158.58,
-      "video_views": 89138,
+      "video_views": 116497,
       "dms_sent": 560,
       "tc_invites_sent": 0,
       "replies": 37,
       "sample_requests": 742,
       "samples_shipped": 379,
-      "samples_delivered": 213,
-      "videos_posted": 117,
-      "distinct_creators": 69,
+      "samples_delivered": 214,
+      "videos_posted": 147,
+      "distinct_creators": 89,
       "_range": "2026-12-07 to 2026-12-13"
     }
   ],
@@ -93,7 +93,7 @@
       1234.9,
       2242.64,
       1227.53,
-      1403.6
+      1744.44
     ],
     "live_gmv": [
       0.0,
@@ -105,7 +105,7 @@
       223215.0,
       197006.0,
       88800.0,
-      89138.0
+      116497.0
     ],
     "dms_sent": [
       37.0,
@@ -141,36 +141,28 @@
       5.0,
       25.0,
       24.0,
-      213.0
+      214.0
     ],
     "videos_posted": [
       122.0,
       238.0,
       76.0,
-      117.0
+      147.0
     ],
     "distinct_creators": [
       32.0,
       49.0,
       45.0,
-      69.0
+      89.0
     ]
   },
   "changes": [
     {
       "metric": "video_views",
       "label": "Video views",
-      "current": 89138.0,
+      "current": 116497.0,
       "prior": 88800.0,
-      "pct": 0.4,
-      "direction": "up"
-    },
-    {
-      "metric": "affiliate_gmv",
-      "label": "Affiliate GMV",
-      "current": 1403.6,
-      "prior": 1227.53,
-      "pct": 14.3,
+      "pct": 31.2,
       "direction": "up"
     },
     {
@@ -190,19 +182,11 @@
       "direction": "up"
     },
     {
-      "metric": "distinct_creators",
-      "label": "Creators posting",
-      "current": 69.0,
-      "prior": 45.0,
-      "pct": 53.3,
-      "direction": "up"
-    },
-    {
-      "metric": "videos_posted",
-      "label": "Videos posted",
-      "current": 117.0,
-      "prior": 76.0,
-      "pct": 53.9,
+      "metric": "affiliate_gmv",
+      "label": "Affiliate GMV",
+      "current": 1744.44,
+      "prior": 1227.53,
+      "pct": 42.1,
       "direction": "up"
     },
     {
@@ -211,6 +195,22 @@
       "current": 4532.89,
       "prior": 2738.81,
       "pct": 65.5,
+      "direction": "up"
+    },
+    {
+      "metric": "videos_posted",
+      "label": "Videos posted",
+      "current": 147.0,
+      "prior": 76.0,
+      "pct": 93.4,
+      "direction": "up"
+    },
+    {
+      "metric": "distinct_creators",
+      "label": "Creators posting",
+      "current": 89.0,
+      "prior": 45.0,
+      "pct": 97.8,
       "direction": "up"
     },
     {
@@ -240,9 +240,9 @@
     {
       "metric": "samples_delivered",
       "label": "Samples delivered",
-      "current": 213.0,
+      "current": 214.0,
       "prior": 24.0,
-      "pct": 787.5,
+      "pct": 791.7,
       "direction": "up"
     },
     {
@@ -279,12 +279,12 @@
   "ratios": {
     "gmv_per_sample_shipped": 11.96,
     "reply_rate_pct": 6.61,
-    "videos_per_creator": 1.7,
+    "videos_per_creator": 1.65,
     "live_share_of_gmv_pct": 3.5,
-    "affiliate_share_of_gmv_pct": 31.0
+    "affiliate_share_of_gmv_pct": 38.5
   },
   "freshness": {
-    "pull_age_days": 0.6,
+    "pull_age_days": 0.3,
     "data_through": "2026-12-13"
   },
   "note": "Deterministic signal set from the Cruva REST API. The insights agent interprets these; the numbers are ground truth."

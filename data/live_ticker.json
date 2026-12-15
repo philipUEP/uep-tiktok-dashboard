@@ -1,27 +1,27 @@
 {
   "_provenance": {
     "source": "Cruva REST /shop/stats + /ads/campaigns (in-progress week, live read)",
-    "pulled_at": "2026-12-14T13:23:02.052936+00:00"
+    "pulled_at": "2026-12-15T07:24:02.083865+00:00"
   },
-  "week_range": "2026-12-14 to 2026-12-14",
+  "week_range": "2026-12-14 to 2026-12-15",
   "values": {
-    "total_gmv": 52.59,
-    "platform_orders": 2,
-    "total_units_sold": 2.0,
+    "total_gmv": 955.98,
+    "platform_orders": 28,
+    "total_units_sold": 30.0,
     "affiliate_gmv": 0.0,
     "commission": 0.0,
-    "videos_posted": 0,
-    "distinct_creators": 0,
+    "videos_posted": 26,
+    "distinct_creators": 23,
     "video_views": 0,
     "live_gmv": 0.0,
-    "dms_sent": 0,
-    "sample_requests": 68,
-    "samples_approved": 34,
-    "lives_posted": 8,
-    "gmv_max_revenue": 50.2,
-    "gmv_max_spend": 53.410000000000004,
-    "gmv_max_roas": 0.94
+    "dms_sent": 58,
+    "sample_requests": 123,
+    "samples_approved": 44,
+    "lives_posted": 27,
+    "gmv_max_revenue": 879.2,
+    "gmv_max_spend": 609.8499999999999,
+    "gmv_max_roas": 1.442
   },
-  "stale": false,
-  "last_error": null
+  "stale": true,
+  "last_error": "backing off after previous failure"
 }

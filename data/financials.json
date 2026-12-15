@@ -1,7 +1,7 @@
 {
   "_provenance": {
     "source": "Cruva REST API /shop/stats, /ads/campaigns, /timeseries/products, /shop/skus",
-    "pulled_on": "2026-12-14",
+    "pulled_on": "2026-12-15",
     "note": "Operational P&L view. COGS is not populated in Cruva, so no gross-profit line is computed; the net line excludes COGS."
   },
   "cogs": {
@@ -14,8 +14,8 @@
       "range": "2026-12-07 to 2026-12-13",
       "revenue": {
         "total_gmv": 4532.89,
-        "affiliate_gmv": 1403.6,
-        "video_gmv": 1141.94,
+        "affiliate_gmv": 1744.44,
+        "video_gmv": 1482.78,
         "live_gmv": 158.58,
         "shop_tab_gmv": 3300.25,
         "gmv_max_revenue": 1008.76,
@@ -23,27 +23,27 @@
       },
       "spend": {
         "ad_spend": 1554.5500000000002,
-        "commission": 178.77,
-        "refund_amount": 182.5,
+        "commission": 225.32,
+        "refund_amount": 205.1,
         "shipping_fees": 942.4
       },
-      "net_after_ads_commissions_refunds": 2617.07,
+      "net_after_ads_commissions_refunds": 2547.92,
       "ratios": {
         "blended_roas": 2.9159,
         "gmv_max_roas": 0.6489,
-        "commission_rate_pct": 12.74,
-        "refund_rate_pct": 4.03,
+        "commission_rate_pct": 12.92,
+        "refund_rate_pct": 4.52,
         "aov": 35.69,
-        "gpm": 12.81,
-        "emv": 445.69,
-        "gmv_per_sample_delivered": 6.59
+        "gpm": 12.73,
+        "emv": 582.49,
+        "gmv_per_sample_delivered": 8.15
       },
       "volume": {
         "orders": 127,
         "units_sold": 135.0,
-        "creators": 69,
-        "samples_delivered": 213,
-        "video_views": 89138
+        "creators": 89,
+        "samples_delivered": 214,
+        "video_views": 116497
       },
       "products": [
         {
@@ -378,7 +378,7 @@
         },
         {
           "product_id": "1730130928473313499",
-          "product_name": "Everlasting Comfort Adjustable Rectangular Memory Foam Under Desk Foot Rest - 17.5x13x6\" Ergonomic High-Density Foam Footrest Furniture Accessories, Breathable Washable Cover, for Office & Gaming Use, Improves Posture, Supports Better Circulation",
+          "product_name": "Everlasting Comfort Adjustable Rectangular Memory Foam Under Desk Foot Rest - 17.5x13x6\" Ergonomic High-Density Footrest, Breathable Washable Cover, Versatile for Office & Gaming Use, Improves Posture, Supports Circulation, Office Furniture Accessory",
           "price": 39.99,
           "total_gmv": 0,
           "share_pct": 0.0,
@@ -415,8 +415,8 @@
       "range": "2026-11-30 to 2026-12-13",
       "revenue": {
         "total_gmv": 7271.7,
-        "affiliate_gmv": 2631.13,
-        "video_gmv": 2319.48,
+        "affiliate_gmv": 2971.97,
+        "video_gmv": 2660.32,
         "live_gmv": 158.58,
         "shop_tab_gmv": 5088.8,
         "gmv_max_revenue": 1927.55,
@@ -424,27 +424,27 @@
       },
       "spend": {
         "ad_spend": 2147.66,
-        "commission": 338.11,
-        "refund_amount": 285.55,
+        "commission": 384.66,
+        "refund_amount": 308.15,
         "shipping_fees": 1618.8
       },
-      "net_after_ads_commissions_refunds": 4500.38,
+      "net_after_ads_commissions_refunds": 4431.23,
       "ratios": {
         "blended_roas": 3.3859,
         "gmv_max_roas": 0.8975,
-        "commission_rate_pct": 12.85,
-        "refund_rate_pct": 3.93,
+        "commission_rate_pct": 12.94,
+        "refund_rate_pct": 4.24,
         "aov": 33.51,
-        "gpm": 13.04,
-        "emv": 889.69,
-        "gmv_per_sample_delivered": 11.1
+        "gpm": 12.96,
+        "emv": 1026.48,
+        "gmv_per_sample_delivered": 12.49
       },
       "volume": {
         "orders": 217,
         "units_sold": 230.0,
-        "creators": 109,
-        "samples_delivered": 237,
-        "video_views": 177938
+        "creators": 129,
+        "samples_delivered": 238,
+        "video_views": 205297
       },
       "products": [
         {
@@ -779,7 +779,7 @@
         },
         {
           "product_id": "1730130928473313499",
-          "product_name": "Everlasting Comfort Adjustable Rectangular Memory Foam Under Desk Foot Rest - 17.5x13x6\" Ergonomic High-Density Foam Footrest Furniture Accessories, Breathable Washable Cover, for Office & Gaming Use, Improves Posture, Supports Better Circulation",
+          "product_name": "Everlasting Comfort Adjustable Rectangular Memory Foam Under Desk Foot Rest - 17.5x13x6\" Ergonomic High-Density Footrest, Breathable Washable Cover, Versatile for Office & Gaming Use, Improves Posture, Supports Circulation, Office Furniture Accessory",
           "price": 39.99,
           "total_gmv": 0,
           "share_pct": 0.0,
@@ -816,8 +816,8 @@
       "range": "2026-11-14 to 2026-12-13",
       "revenue": {
         "total_gmv": 12959.39,
-        "affiliate_gmv": 6720.12,
-        "video_gmv": 6154.54,
+        "affiliate_gmv": 7060.96,
+        "video_gmv": 6495.38,
         "live_gmv": 158.59,
         "shop_tab_gmv": 7547.51,
         "gmv_max_revenue": 6233.27,
@@ -825,27 +825,27 @@
       },
       "spend": {
         "ad_spend": 4863.039999999999,
-        "commission": 881.29,
-        "refund_amount": 550.57,
+        "commission": 927.84,
+        "refund_amount": 573.17,
         "shipping_fees": 3458.0
       },
-      "net_after_ads_commissions_refunds": 6664.49,
+      "net_after_ads_commissions_refunds": 6595.34,
       "ratios": {
         "blended_roas": 2.6649,
         "gmv_max_roas": 1.2818,
-        "commission_rate_pct": 13.11,
-        "refund_rate_pct": 4.25,
+        "commission_rate_pct": 13.14,
+        "refund_rate_pct": 4.42,
         "aov": 28.17,
-        "gpm": 9.03,
-        "emv": 3391.91,
-        "gmv_per_sample_delivered": 25.17
+        "gpm": 9.17,
+        "emv": 3528.71,
+        "gmv_per_sample_delivered": 26.35
       },
       "volume": {
         "orders": 460,
         "units_sold": 488.0,
-        "creators": 166,
-        "samples_delivered": 267,
-        "video_views": 678383
+        "creators": 186,
+        "samples_delivered": 268,
+        "video_views": 705742
       },
       "products": [
         {
@@ -1180,7 +1180,7 @@
         },
         {
           "product_id": "1730130928473313499",
-          "product_name": "Everlasting Comfort Adjustable Rectangular Memory Foam Under Desk Foot Rest - 17.5x13x6\" Ergonomic High-Density Foam Footrest Furniture Accessories, Breathable Washable Cover, for Office & Gaming Use, Improves Posture, Supports Better Circulation",
+          "product_name": "Everlasting Comfort Adjustable Rectangular Memory Foam Under Desk Foot Rest - 17.5x13x6\" Ergonomic High-Density Footrest, Breathable Washable Cover, Versatile for Office & Gaming Use, Improves Posture, Supports Circulation, Office Furniture Accessory",
           "price": 39.99,
           "total_gmv": 0,
           "share_pct": 0.0,
@@ -1217,8 +1217,8 @@
       "range": "2026-10-15 to 2026-12-13",
       "revenue": {
         "total_gmv": 21832.75,
-        "affiliate_gmv": 12238.27,
-        "video_gmv": 10843.9,
+        "affiliate_gmv": 12579.11,
+        "video_gmv": 11184.74,
         "live_gmv": 1097.23,
         "shop_tab_gmv": 11012.58,
         "gmv_max_revenue": 8522.109999999999,
@@ -1226,27 +1226,27 @@
       },
       "spend": {
         "ad_spend": 6832.89,
-        "commission": 1861.46,
-        "refund_amount": 2223.28,
+        "commission": 1908.01,
+        "refund_amount": 2245.88,
         "shipping_fees": 5905.2
       },
-      "net_after_ads_commissions_refunds": 10915.12,
+      "net_after_ads_commissions_refunds": 10845.97,
       "ratios": {
         "blended_roas": 3.1952,
         "gmv_max_roas": 1.2472,
-        "commission_rate_pct": 15.21,
-        "refund_rate_pct": 10.18,
+        "commission_rate_pct": 15.17,
+        "refund_rate_pct": 10.29,
         "aov": 27.53,
-        "gpm": 6.64,
-        "emv": 8030.32,
-        "gmv_per_sample_delivered": 40.93
+        "gpm": 6.74,
+        "emv": 8167.11,
+        "gmv_per_sample_delivered": 41.93
       },
       "volume": {
         "orders": 793,
         "units_sold": 857.0,
-        "creators": 298,
-        "samples_delivered": 299,
-        "video_views": 1606064
+        "creators": 318,
+        "samples_delivered": 300,
+        "video_views": 1633423
       },
       "products": [
         {
@@ -1526,7 +1526,7 @@
         },
         {
           "product_id": "1730130928473313499",
-          "product_name": "Everlasting Comfort Adjustable Rectangular Memory Foam Under Desk Foot Rest - 17.5x13x6\" Ergonomic High-Density Foam Footrest Furniture Accessories, Breathable Washable Cover, for Office & Gaming Use, Improves Posture, Supports Better Circulation",
+          "product_name": "Everlasting Comfort Adjustable Rectangular Memory Foam Under Desk Foot Rest - 17.5x13x6\" Ergonomic High-Density Footrest, Breathable Washable Cover, Versatile for Office & Gaming Use, Improves Posture, Supports Circulation, Office Furniture Accessory",
           "price": 39.99,
           "total_gmv": 37.99,
           "share_pct": 0.2,
@@ -1640,8 +1640,8 @@
       "range": "2026-09-15 to 2026-12-13",
       "revenue": {
         "total_gmv": 49677.34,
-        "affiliate_gmv": 34976.26,
-        "video_gmv": 27150.01,
+        "affiliate_gmv": 35317.1,
+        "video_gmv": 27490.85,
         "live_gmv": 7433.57,
         "shop_tab_gmv": 16927.84,
         "gmv_max_revenue": 32177.649999999998,
@@ -1649,27 +1649,27 @@
       },
       "spend": {
         "ad_spend": 22143.140000000003,
-        "commission": 6261.11,
-        "refund_amount": 6073.77,
+        "commission": 6307.66,
+        "refund_amount": 6096.37,
         "shipping_fees": 14082.8
       },
-      "net_after_ads_commissions_refunds": 15199.32,
+      "net_after_ads_commissions_refunds": 15130.17,
       "ratios": {
         "blended_roas": 2.2435,
         "gmv_max_roas": 1.4532,
-        "commission_rate_pct": 17.9,
-        "refund_rate_pct": 12.23,
+        "commission_rate_pct": 17.86,
+        "refund_rate_pct": 12.27,
         "aov": 26.15,
-        "gpm": 7.75,
-        "emv": 17396.65,
-        "gmv_per_sample_delivered": 72.56
+        "gpm": 7.78,
+        "emv": 17533.44,
+        "gmv_per_sample_delivered": 73.12
       },
       "volume": {
         "orders": 1900,
         "units_sold": 2050.0,
-        "creators": 449,
-        "samples_delivered": 482,
-        "video_views": 3479329
+        "creators": 469,
+        "samples_delivered": 483,
+        "video_views": 3506688
       },
       "products": [
         {
@@ -1971,7 +1971,7 @@
         },
         {
           "product_id": "1730130928473313499",
-          "product_name": "Everlasting Comfort Adjustable Rectangular Memory Foam Under Desk Foot Rest - 17.5x13x6\" Ergonomic High-Density Foam Footrest Furniture Accessories, Breathable Washable Cover, for Office & Gaming Use, Improves Posture, Supports Better Circulation",
+          "product_name": "Everlasting Comfort Adjustable Rectangular Memory Foam Under Desk Foot Rest - 17.5x13x6\" Ergonomic High-Density Footrest, Breathable Washable Cover, Versatile for Office & Gaming Use, Improves Posture, Supports Circulation, Office Furniture Accessory",
           "price": 39.99,
           "total_gmv": 37.99,
           "share_pct": 0.1,

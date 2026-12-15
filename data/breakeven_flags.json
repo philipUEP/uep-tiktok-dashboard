@@ -1,8 +1,8 @@
 {
- "generated_on": "2026-12-14T13:20:26Z",
+ "generated_on": "2026-12-15T07:13:23Z",
  "window": "2026-12-07 to 2026-12-13",
  "source": "Google Sheets 1XozV2gPcRuSCECMa7FIF9ELmOH4icawplxL-FFH3dcI tab 'Break-even by Product'",
- "assumptions_generated_on": "2026-12-14T13:20:22Z",
+ "assumptions_generated_on": "2026-12-15T07:13:06Z",
  "assumptions": {
   "watch_band_pct": 15.0,
   "min_ad_spend": 200.0,
@@ -178,73 +178,6 @@
  ],
  "live_campaigns": [
   {
-   "campaign": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
-   "campaign_id": "1884040869610658",
-   "product": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-   "matched": true,
-   "be_basis": "unpriced SKUs: no SKU under this product has a break-even row yet",
-   "product_ids": [
-    "1732777280888475867"
-   ],
-   "sku_coverage": {
-    "skus_total": 5,
-    "skus_mapped": 0,
-    "units_total": 18,
-    "units_covered": 0,
-    "pct_units_covered": 0.0
-   },
-   "unmapped_skus": [
-    {
-     "sku_id": "1732777321793818843",
-     "name": "Starlight",
-     "units": 0,
-     "price": 69.0,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732777295697252571",
-     "name": "Saddle Sun",
-     "units": 5,
-     "price": 69.0,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732777295697055963",
-     "name": "Moon Dust",
-     "units": 2,
-     "price": 69.0,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732777295697187035",
-     "name": "Mesa Rose",
-     "units": 5,
-     "price": 69.0,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732777295697121499",
-     "name": "Canyon Blue",
-     "units": 6,
-     "price": 69.0,
-     "why": "no cost row in the cost model"
-    }
-   ],
-   "spend": 1079.3,
-   "revenue": 770.0,
-   "orders": 14,
-   "roi": 0.713,
-   "roas_target": 2.0,
-   "be_roas": null,
-   "pause_below_roas": null,
-   "margin_ad_pct": null,
-   "cm3_after_ads": null,
-   "status": "ENABLE",
-   "flag": "Pause",
-   "action": "ROAS is under 1.0x, so the spend exceeds the revenue it returns before any product cost. Pause it now, or raise the target above 1.0x at minimum. P&L row for CloudFur (TikTok exclusive) has no COGS/MCF yet, so the true break-even cannot be set; fix that row and re-run.",
-   "target_is_below_break_even": null
-  },
-  {
    "campaign": "Holiday Haul_Elevate_12-01-2026",
    "campaign_id": "1883303012592753",
    "product": "\u3010Holiday Deal\u3011Everlasting Comfort Elevate Memory Foam Seat Cushion & Lumbar Support, Contoured Design, Non-Slip, for Office, Car & Gaming Chairs",
@@ -325,22 +258,89 @@
      "why": "no cost row in the cost model"
     }
    ],
-   "spend": 289.82,
+   "spend": 278.11,
    "revenue": 187.97,
    "orders": 3,
-   "roi": 0.649,
+   "roi": 0.676,
    "roas_target": 3.0,
    "be_roas": 2.0,
    "pause_below_roas": 1.7,
    "margin_ad_pct": 50.0,
-   "cm3_after_ads": -195.83,
+   "cm3_after_ads": -184.12,
    "status": "ENABLE",
    "flag": "Pause",
    "action": "Raise the return target to at least 2.0x (break-even), or pause and move the budget to a campaign above break-even.",
    "target_is_below_break_even": false
+  },
+  {
+   "campaign": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
+   "campaign_id": "1884040869610658",
+   "product": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
+   "matched": true,
+   "be_basis": "unpriced SKUs: no SKU under this product has a break-even row yet",
+   "product_ids": [
+    "1732777280888475867"
+   ],
+   "sku_coverage": {
+    "skus_total": 5,
+    "skus_mapped": 0,
+    "units_total": 34,
+    "units_covered": 0,
+    "pct_units_covered": 0.0
+   },
+   "unmapped_skus": [
+    {
+     "sku_id": "1732777321793818843",
+     "name": "Starlight",
+     "units": 6,
+     "price": 69.0,
+     "why": "no cost row in the cost model"
+    },
+    {
+     "sku_id": "1732777295697252571",
+     "name": "Saddle Sun",
+     "units": 7,
+     "price": 69.0,
+     "why": "no cost row in the cost model"
+    },
+    {
+     "sku_id": "1732777295697055963",
+     "name": "Moon Dust",
+     "units": 3,
+     "price": 69.0,
+     "why": "no cost row in the cost model"
+    },
+    {
+     "sku_id": "1732777295697187035",
+     "name": "Mesa Rose",
+     "units": 8,
+     "price": 69.0,
+     "why": "no cost row in the cost model"
+    },
+    {
+     "sku_id": "1732777295697121499",
+     "name": "Canyon Blue",
+     "units": 10,
+     "price": 69.0,
+     "why": "no cost row in the cost model"
+    }
+   ],
+   "spend": 1469.5,
+   "revenue": 1599.0,
+   "orders": 29,
+   "roi": 1.088,
+   "roas_target": 2.0,
+   "be_roas": null,
+   "pause_below_roas": null,
+   "margin_ad_pct": null,
+   "cm3_after_ads": null,
+   "status": "ENABLE",
+   "flag": "No break-even",
+   "action": "Needs a break-even row before it can be judged: the P&L row for CloudFur (TikTok exclusive) has no COGS/MCF yet.",
+   "target_is_below_break_even": null
   }
  ],
- "live_window": "2026-12-08 to 2026-12-14",
+ "live_window": "2026-12-09 to 2026-12-15",
  "products": [
   {
    "product": "Clear Rear Bidet",
@@ -495,9 +495,9 @@
   "products_missing_inputs": 2,
   "week_cm3_total": -31.38,
   "live_campaigns_judged": 2,
-  "live_pause": 2,
-  "live_cm3_after_ads_total": -195.83,
-  "live_spend_total": 1369.12
+  "live_pause": 1,
+  "live_cm3_after_ads_total": -184.12,
+  "live_spend_total": 1747.61
  },
  "privacy_note": "Per-product COGS, MCF and storage are withheld from this file: it is published on a public URL. The full cost stack stays in breakeven_flags_full.json."
 }
