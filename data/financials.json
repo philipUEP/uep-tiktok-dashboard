@@ -1,7 +1,7 @@
 {
   "_provenance": {
     "source": "Cruva REST API /shop/stats, /ads/campaigns, /timeseries/products, /shop/skus",
-    "pulled_on": "2026-12-15",
+    "pulled_on": "2026-12-16",
     "note": "Operational P&L view. COGS is not populated in Cruva, so no gross-profit line is computed; the net line excludes COGS."
   },
   "cogs": {
@@ -81,7 +81,7 @@
         },
         {
           "product_id": "1730129060140454107",
-          "product_name": "Convection Boot Dryer for Work Boots, Silent Boot Warmer, Energy-Efficient Shoe Dryer with Fanless Feature to Reduce Odor",
+          "product_name": "Convection Boot Dryer for Work Boots Fanless Feature to Reduce Odor Silent Boot Warmer, Energy-Efficient Shoe Dryer",
           "price": 49.99,
           "total_gmv": 249.95,
           "share_pct": 5.5,
@@ -125,7 +125,7 @@
         },
         {
           "product_id": "1729391862019821787",
-          "product_name": "Heavy-Duty Boot and Glove Dryer - Powerful Fast Drying Machine, 4 Extendable Removable Tubes, Fanless Quiet Operation, Automatic Drying Mode, 180-Min Auto Timer, 23.62\" D x 13.58\" W x 16.34\" H, 120V 250W Home Shoe Dryer Appliance for Sneakers",
+          "product_name": "Heavy-Duty Boot and Glove Dryer Powerful Fast Drying Machine with 4 Extendable Removable Tubes, Fanless Quiet Operation, Automatic Drying Mode, 180-Min Auto Timer, 23.62\" D x 13.58\" W x 16.34\" H, 120V 250W Home Shoe Dryer for Sneakers",
           "price": 89.99,
           "total_gmv": 157.73,
           "share_pct": 3.5,
@@ -257,7 +257,7 @@
         },
         {
           "product_id": "1729449384565117147",
-          "product_name": "Rain-Mate Fully Automatic Rainproof Lightweight Folding Travel Umbrella - Pocket-Portable, 9-Rib Reinforced Canopy, Auto-Open-Close Button, Fail-Safe Flip, Auto-Eject Function, Lifetime Replacement Guarantee (Umbrellas for Rain), Rainproof Umbrella",
+          "product_name": "Rain-Mate Fully Automatic Rainproof Lightweight Folding Travel Umbrella - Ultra-Portable Waterproof, 9-Rib Reinforced Canopy, Auto Open Close Button, Fail-Safe Flip, Auto Eject Function, Water Repellency, Lifetime Replacement Guarantee, Umbrellas for Rain",
           "price": 15.99,
           "total_gmv": 11.75,
           "share_pct": 0.3,
@@ -504,7 +504,7 @@
         },
         {
           "product_id": "1730129060140454107",
-          "product_name": "Convection Boot Dryer for Work Boots, Silent Boot Warmer, Energy-Efficient Shoe Dryer with Fanless Feature to Reduce Odor",
+          "product_name": "Convection Boot Dryer for Work Boots Fanless Feature to Reduce Odor Silent Boot Warmer, Energy-Efficient Shoe Dryer",
           "price": 49.99,
           "total_gmv": 494.14,
           "share_pct": 6.8,
@@ -515,7 +515,7 @@
         },
         {
           "product_id": "1729391862019821787",
-          "product_name": "Heavy-Duty Boot and Glove Dryer - Powerful Fast Drying Machine, 4 Extendable Removable Tubes, Fanless Quiet Operation, Automatic Drying Mode, 180-Min Auto Timer, 23.62\" D x 13.58\" W x 16.34\" H, 120V 250W Home Shoe Dryer Appliance for Sneakers",
+          "product_name": "Heavy-Duty Boot and Glove Dryer Powerful Fast Drying Machine with 4 Extendable Removable Tubes, Fanless Quiet Operation, Automatic Drying Mode, 180-Min Auto Timer, 23.62\" D x 13.58\" W x 16.34\" H, 120V 250W Home Shoe Dryer for Sneakers",
           "price": 89.99,
           "total_gmv": 294.07,
           "share_pct": 4.0,
@@ -680,7 +680,7 @@
         },
         {
           "product_id": "1729449384565117147",
-          "product_name": "Rain-Mate Fully Automatic Rainproof Lightweight Folding Travel Umbrella - Pocket-Portable, 9-Rib Reinforced Canopy, Auto-Open-Close Button, Fail-Safe Flip, Auto-Eject Function, Lifetime Replacement Guarantee (Umbrellas for Rain), Rainproof Umbrella",
+          "product_name": "Rain-Mate Fully Automatic Rainproof Lightweight Folding Travel Umbrella - Ultra-Portable Waterproof, 9-Rib Reinforced Canopy, Auto Open Close Button, Fail-Safe Flip, Auto Eject Function, Water Repellency, Lifetime Replacement Guarantee, Umbrellas for Rain",
           "price": 15.99,
           "total_gmv": 13.56,
           "share_pct": 0.2,
@@ -894,7 +894,7 @@
         },
         {
           "product_id": "1729391862019821787",
-          "product_name": "Heavy-Duty Boot and Glove Dryer - Powerful Fast Drying Machine, 4 Extendable Removable Tubes, Fanless Quiet Operation, Automatic Drying Mode, 180-Min Auto Timer, 23.62\" D x 13.58\" W x 16.34\" H, 120V 250W Home Shoe Dryer Appliance for Sneakers",
+          "product_name": "Heavy-Duty Boot and Glove Dryer Powerful Fast Drying Machine with 4 Extendable Removable Tubes, Fanless Quiet Operation, Automatic Drying Mode, 180-Min Auto Timer, 23.62\" D x 13.58\" W x 16.34\" H, 120V 250W Home Shoe Dryer for Sneakers",
           "price": 89.99,
           "total_gmv": 744.02,
           "share_pct": 5.7,
@@ -916,7 +916,7 @@
         },
         {
           "product_id": "1730129060140454107",
-          "product_name": "Convection Boot Dryer for Work Boots, Silent Boot Warmer, Energy-Efficient Shoe Dryer with Fanless Feature to Reduce Odor",
+          "product_name": "Convection Boot Dryer for Work Boots Fanless Feature to Reduce Odor Silent Boot Warmer, Energy-Efficient Shoe Dryer",
           "price": 49.99,
           "total_gmv": 644.12,
           "share_pct": 5.0,
@@ -1070,7 +1070,7 @@
         },
         {
           "product_id": "1729449384565117147",
-          "product_name": "Rain-Mate Fully Automatic Rainproof Lightweight Folding Travel Umbrella - Pocket-Portable, 9-Rib Reinforced Canopy, Auto-Open-Close Button, Fail-Safe Flip, Auto-Eject Function, Lifetime Replacement Guarantee (Umbrellas for Rain), Rainproof Umbrella",
+          "product_name": "Rain-Mate Fully Automatic Rainproof Lightweight Folding Travel Umbrella - Ultra-Portable Waterproof, 9-Rib Reinforced Canopy, Auto Open Close Button, Fail-Safe Flip, Auto Eject Function, Water Repellency, Lifetime Replacement Guarantee, Umbrellas for Rain",
           "price": 15.99,
           "total_gmv": 36.16,
           "share_pct": 0.3,
@@ -1295,7 +1295,7 @@
         },
         {
           "product_id": "1730129060140454107",
-          "product_name": "Convection Boot Dryer for Work Boots, Silent Boot Warmer, Energy-Efficient Shoe Dryer with Fanless Feature to Reduce Odor",
+          "product_name": "Convection Boot Dryer for Work Boots Fanless Feature to Reduce Odor Silent Boot Warmer, Energy-Efficient Shoe Dryer",
           "price": 49.99,
           "total_gmv": 1091.74,
           "share_pct": 5.0,
@@ -1328,7 +1328,7 @@
         },
         {
           "product_id": "1729391862019821787",
-          "product_name": "Heavy-Duty Boot and Glove Dryer - Powerful Fast Drying Machine, 4 Extendable Removable Tubes, Fanless Quiet Operation, Automatic Drying Mode, 180-Min Auto Timer, 23.62\" D x 13.58\" W x 16.34\" H, 120V 250W Home Shoe Dryer Appliance for Sneakers",
+          "product_name": "Heavy-Duty Boot and Glove Dryer Powerful Fast Drying Machine with 4 Extendable Removable Tubes, Fanless Quiet Operation, Automatic Drying Mode, 180-Min Auto Timer, 23.62\" D x 13.58\" W x 16.34\" H, 120V 250W Home Shoe Dryer for Sneakers",
           "price": 89.99,
           "total_gmv": 804.01,
           "share_pct": 3.7,
@@ -1537,7 +1537,7 @@
         },
         {
           "product_id": "1729449384565117147",
-          "product_name": "Rain-Mate Fully Automatic Rainproof Lightweight Folding Travel Umbrella - Pocket-Portable, 9-Rib Reinforced Canopy, Auto-Open-Close Button, Fail-Safe Flip, Auto-Eject Function, Lifetime Replacement Guarantee (Umbrellas for Rain), Rainproof Umbrella",
+          "product_name": "Rain-Mate Fully Automatic Rainproof Lightweight Folding Travel Umbrella - Ultra-Portable Waterproof, 9-Rib Reinforced Canopy, Auto Open Close Button, Fail-Safe Flip, Auto Eject Function, Water Repellency, Lifetime Replacement Guarantee, Umbrellas for Rain",
           "price": 15.99,
           "total_gmv": 36.16,
           "share_pct": 0.2,
@@ -1729,7 +1729,7 @@
         },
         {
           "product_id": "1730129060140454107",
-          "product_name": "Convection Boot Dryer for Work Boots, Silent Boot Warmer, Energy-Efficient Shoe Dryer with Fanless Feature to Reduce Odor",
+          "product_name": "Convection Boot Dryer for Work Boots Fanless Feature to Reduce Odor Silent Boot Warmer, Energy-Efficient Shoe Dryer",
           "price": 49.99,
           "total_gmv": 1161.72,
           "share_pct": 2.3,
@@ -1773,7 +1773,7 @@
         },
         {
           "product_id": "1729391862019821787",
-          "product_name": "Heavy-Duty Boot and Glove Dryer - Powerful Fast Drying Machine, 4 Extendable Removable Tubes, Fanless Quiet Operation, Automatic Drying Mode, 180-Min Auto Timer, 23.62\" D x 13.58\" W x 16.34\" H, 120V 250W Home Shoe Dryer Appliance for Sneakers",
+          "product_name": "Heavy-Duty Boot and Glove Dryer Powerful Fast Drying Machine with 4 Extendable Removable Tubes, Fanless Quiet Operation, Automatic Drying Mode, 180-Min Auto Timer, 23.62\" D x 13.58\" W x 16.34\" H, 120V 250W Home Shoe Dryer for Sneakers",
           "price": 89.99,
           "total_gmv": 804.01,
           "share_pct": 1.6,
@@ -1982,7 +1982,7 @@
         },
         {
           "product_id": "1729449384565117147",
-          "product_name": "Rain-Mate Fully Automatic Rainproof Lightweight Folding Travel Umbrella - Pocket-Portable, 9-Rib Reinforced Canopy, Auto-Open-Close Button, Fail-Safe Flip, Auto-Eject Function, Lifetime Replacement Guarantee (Umbrellas for Rain), Rainproof Umbrella",
+          "product_name": "Rain-Mate Fully Automatic Rainproof Lightweight Folding Travel Umbrella - Ultra-Portable Waterproof, 9-Rib Reinforced Canopy, Auto Open Close Button, Fail-Safe Flip, Auto Eject Function, Water Repellency, Lifetime Replacement Guarantee, Umbrellas for Rain",
           "price": 15.99,
           "total_gmv": 36.16,
           "share_pct": 0.1,
