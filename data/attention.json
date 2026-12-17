@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:20:00+00:00",
+  "updated_at": "2026-12-17T07:20:00+00:00",
   "items": [
     {
       "metric": "GMV per sample shipped",
@@ -20,31 +20,31 @@
       "action": "Audit the 214 delivered samples for content follow-up and require a post within 21 days before approving new shipments."
     },
     {
-      "metric": "GMV per DM",
-      "current": 8.09,
-      "prior": 35.57,
-      "pct": -77.2,
-      "direction": "down",
-      "effect": "DMs sent rose 627.3 percent to 560 while replies reached only 37, so send volume is scaling faster than response quality.",
-      "action": "Pause lists replying under 10 percent and rebuild the send list from the top CloudFur buyer profiles."
-    },
-    {
       "metric": "GMV Max ROAS",
       "current": 0.649,
       "prior": 1.549,
       "pct": -58.1,
       "direction": "down",
       "effect": "Ad spend of 1,554.55 returned 1,008.76 for a 545.79 deficit, with the CloudFur autopilot campaign holding 66.7 percent of spend at 0.694 ROAS against a 2.0 target.",
-      "action": "Pause or cap the CloudFur autopilot campaign and move its budget to BFCM Screendoor at 2.369 ROAS and BFCM Repel at 1.777, both enabled with zero spend this week."
+      "action": "Cap the CloudFur autopilot campaign until it clears 1.2 ROAS for five days and move that budget to BFCM Screendoor at 2.369 and BFCM Repel at 1.777, both enabled with zero spend this week."
+    },
+    {
+      "metric": "HolidayHaul CloudFur campaign ROAS",
+      "current": 0.306,
+      "prior": 0.388,
+      "pct": -21.1,
+      "direction": "down",
+      "effect": "The CloudFur Holiday Haul campaign returns 0.306 on 199.12 spend against a 2.0 target and sits disabled, leaving CloudFur demand to the 0.694 autopilot campaign.",
+      "action": "Keep it disabled until creative and offer change, then relaunch at a 500 or lower daily cap only if a test clears 1.0 ROAS."
     },
     {
       "metric": "Samples awaiting review",
-      "current": 199,
-      "prior": 148,
-      "pct": 34.5,
+      "current": 213,
+      "prior": 199,
+      "pct": 7.0,
       "direction": "up",
-      "effect": "199 of 300 open requests now sit in To Review, 66.3 percent of the pipeline, pushing the next content wave further into January.",
-      "action": "Clear the 199 To Review queue in daily review slots against a 14 day ship window and reject requests below the GPM threshold."
+      "effect": "213 of 300 open requests now sit in To Review, 71.0 percent of the pipeline, pushing the next content wave further into January.",
+      "action": "Clear the 213 To Review queue in daily review slots against a 14 day ship window and reject requests below the GPM threshold."
     },
     {
       "metric": "Collab invites",
