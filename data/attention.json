@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:20:00+00:00",
+  "updated_at": "2026-12-19T07:20:00+00:00",
   "items": [
     {
       "metric": "GMV per sample shipped",
@@ -7,17 +7,8 @@
       "prior": 91.29,
       "pct": -86.9,
       "direction": "down",
-      "effect": "Sample shipments grew 12.6x to 379 while GMV grew 65.5 percent, so each shipped sample returns about an eighth of its prior week value.",
-      "action": "Gate sample approvals on GPM of 15 or more and post rate of 85 percent or more, and cap weekly shipments until GMV per shipped sample recovers above 30."
-    },
-    {
-      "metric": "GMV per sample delivered",
-      "current": 21.18,
-      "prior": 114.12,
-      "pct": -81.4,
-      "direction": "down",
-      "effect": "Delivered samples rose from 24 to 214 while GMV grew 65.5 percent, so delivered inventory is converting at under a fifth of its prior week rate.",
-      "action": "Audit the 214 delivered samples for content follow-up and require a post within 21 days before approving new shipments."
+      "effect": "Samples shipped grew 12.6x to 379 while GMV grew 65.5%, so each shipped sample returns about an eighth of its prior week value.",
+      "action": "Approve only requests with post_rate 85% or more and GPM 15 or more, and hold weekly shipments near 150 until GMV per shipped sample clears 30."
     },
     {
       "metric": "GMV Max ROAS",
@@ -25,26 +16,26 @@
       "prior": 1.549,
       "pct": -58.1,
       "direction": "down",
-      "effect": "Weekly ad spend of 1,554.55 returned 1,008.76 for a 545.79 deficit, with CloudFur autopilot at 0.694 on 66.7 percent of spend and HolidayHaul_CloudFur disabled at 0.306, while the Dec 12 to 18 window reads 1.357.",
-      "action": "Hold the CloudFur autopilot budget until it clears 1.2 ROAS for five more days and move budget to BFCM Screendoor at 2.369 and BFCM Repel at 1.777, both enabled with zero spend this week."
+      "effect": "Ad spend of 1,554.55 returned 1,008.76 for a 545.79 loss, with the Cloudfur autopilot at 0.694 on 66.7% of spend, while the partial Dec 13 to Dec 19 window reads 1.479.",
+      "action": "Cut the Cloudfur autopilot budget from its 3,880 cap to the level that produced 1.574 in the Dec 13 to Dec 19 window and pause Holiday Haul_Elevate until it clears its 3.0 target."
     },
     {
-      "metric": "GMV per DM",
-      "current": 8.09,
-      "prior": 35.57,
-      "pct": -77.2,
+      "metric": "Blended ROAS",
+      "current": 2.92,
+      "prior": 4.62,
+      "pct": -36.9,
       "direction": "down",
-      "effect": "DMs sent rose from 77 to 560 while replies rose only from 9 to 37, a 6.61 percent reply rate against 11.69 percent prior.",
-      "action": "Pause sends to lists replying under 10 percent and rebuild the send list from top CloudFur buyer profiles."
+      "effect": "Ad spend rose 162.1% against 9.8% ad revenue growth, pulling blended ROAS from 4.62 to 2.92 even though GMV grew 65.5%.",
+      "action": "Move the freed spend to BFCM Screendoor (2.369 14-day ROI) and BFCM Repel (1.777), both enabled with zero spend this week."
     },
     {
       "metric": "Samples in To Review",
-      "current": 231,
-      "prior": 213,
-      "pct": 8.5,
+      "current": 248,
+      "prior": 231,
+      "pct": 7.4,
       "direction": "up",
-      "effect": "231 of 300 open requests sit in To Review, 77.0 percent of the pipeline, pushing the next content wave deeper into January.",
-      "action": "Clear the 231 To Review queue in daily review slots against a 14 day ship window and reject requests below the GPM threshold."
+      "effect": "248 of 300 open requests sit in To Review, 82.7% of the pipeline, and pending expiry dates near 2026-12-26 mean unapproved requests expire before shipping.",
+      "action": "Clear the 248 queue in one batch against the pending file post_rate and GPM fields and reject requests below post_rate 85% or GPM 15."
     },
     {
       "metric": "Collab invites",
@@ -52,8 +43,17 @@
       "prior": 0,
       "pct": 0.0,
       "direction": "down",
-      "effect": "No collab invites have been sent in three straight weeks, so affiliate growth rests on DMs alone while affiliate share of GMV sits at 38.5 percent.",
-      "action": "Restart Target Collaboration invites under the 250 A-List Creators task due 2026-12-31 with a named owner this week."
+      "effect": "No collab invites for a third straight week leaves affiliate at 38.5% of GMV dependent on DM outbound with a 6.61% reply rate.",
+      "action": "Restart Target Collaboration invites under the 250 A-List Creators task due 2026-12-31, starting with the 37 creators who replied this week."
+    },
+    {
+      "metric": "HolidayHaul_CloudFur ROAS",
+      "current": 0.306,
+      "prior": 0.388,
+      "pct": -21.2,
+      "direction": "down",
+      "effect": "The campaign is disabled after 199.12 spend returned 61.00 on 1 order, a 199.12 cost per order against a 2.0 target.",
+      "action": "Keep it disabled and move any CloudFur budget to the Cloudfur autopilot only once that campaign holds above 1.2 ROAS."
     }
   ]
 }
