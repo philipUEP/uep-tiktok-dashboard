@@ -1,7 +1,7 @@
 {
   "_provenance": {
     "source": "Cruva REST API /affiliate/videos/list (AI analysis fields)",
-    "pulled_on": "2026-12-18",
+    "pulled_on": "2026-12-19",
     "sort": "gmv desc"
   },
   "periods": {
@@ -10,16 +10,54 @@
       "videos": [
         {
           "rank": 1,
+          "title": "I always overthink what to get, and this faux fur blanket feels like such a cozy little surprise. It",
+          "handle": "aanaundercover",
+          "video_url": "https://tiktok.com/@aanaundercover/video/7717499449005657357",
+          "product_id": "1732777280888475867",
+          "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
+          "view_count": 2988,
+          "like_count": 11,
+          "gmv": 85.88,
+          "units_sold": 2,
+          "gmv_per_view": 0.0287,
+          "hooks": [
+            {
+              "hook": "Need a last minute gift idea for that person you still have no idea what to",
+              "score": 8,
+              "explanation": "Relatable gift-shopping problem opens the video directly."
+            }
+          ],
+          "selling_points": [
+            {
+              "selling_point": "This fox fur blanket has the perfect amount of fluff and bounce and it is so incredibly soft.",
+              "score": 8,
+              "explanation": "Soft, fluffy texture is the main selling point shown and described."
+            },
+            {
+              "selling_point": "Plus it's one of those gifts they'll actually use over and over again.",
+              "score": 6,
+              "explanation": "Positioned as a gift the recipient will use repeatedly."
+            }
+          ],
+          "content_overview": "The creator presents a cream faux fur throw blanket as a last-minute holiday gift. Close-up shots show its textured fluff and softness near a decorated Christmas tree. The video ends with a call to check the deal, with the link tagged.",
+          "on_screen_text": "",
+          "product_visible_3s": true,
+          "product_screen_time_seconds": 17,
+          "tone": "casual",
+          "target_audience": "Shoppers looking for affordable holiday gift ideas for friends or family."
+        },
+        {
+          "rank": 2,
           "title": "#cozygifts #softblankets #throwblanket #cloudfur ",
           "handle": "juliacvlogs",
           "video_url": "https://tiktok.com/@juliacvlogs/video/7716352558138199310",
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-          "view_count": 1609,
+          "view_count": 1625,
           "like_count": 2,
           "gmv": 82.25,
           "units_sold": 3,
-          "gmv_per_view": 0.0511,
+          "gmv_per_view": 0.0506,
           "hooks": [
             {
               "hook": "If you're looking for the perfect gift this year for the cozy girl in your life",
@@ -52,17 +90,17 @@
           "target_audience": "Shoppers looking for affordable, cozy holiday gifts for women and home decor buyers."
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "#cloudfur #cozygifts #giftsforher #softblanket ",
           "handle": "juliacvlogs",
           "video_url": "https://tiktok.com/@juliacvlogs/video/7716564345756470541",
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-          "view_count": 1033,
+          "view_count": 1054,
           "like_count": 0,
           "gmv": 67.36,
           "units_sold": 2,
-          "gmv_per_view": 0.0652,
+          "gmv_per_view": 0.0639,
           "hooks": [
             {
               "hook": "Every book girl needs a designated reading spot and this is mine.",
@@ -90,17 +128,17 @@
           "target_audience": "Shoppers looking for cozy home decor and blankets, especially readers and couch lounging enthusiasts."
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "Warning: Once you get under this blanket, your plans for the rest of the day may be canceled! \ud83d\ude02\u2601\ufe0f Th",
           "handle": "np.shelleyfinds",
           "video_url": "https://tiktok.com/@np.shelleyfinds/video/7718555221424721183",
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-          "view_count": 106,
+          "view_count": 116,
           "like_count": 8,
           "gmv": 66.6,
           "units_sold": 2,
-          "gmv_per_view": 0.6283,
+          "gmv_per_view": 0.5741,
           "hooks": [],
           "selling_points": [],
           "content_overview": "A creator shows the CloudFur faux fur throw blanket with its packaging, draping it on a leather sofa and bed, and shows a person wrapped in it. Text overlays highlight luxury and cozy comfort, ending with color options and a cream throw in 50 by 60 inches. The video plays a holiday song in the background.",
@@ -111,17 +149,17 @@
           "target_audience": "Shoppers looking for cozy holiday gifts and home decor for couches and beds."
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "Gahhh who doesn\u2019t love blankets this time of year! \ud83d\udc40\ud83d\udc40 #cloudfur #blanket #blanketgirl #tiktokmademeb",
           "handle": "itslalasturn",
           "video_url": "https://tiktok.com/@itslalasturn/video/7716978825652915486",
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-          "view_count": 710,
+          "view_count": 727,
           "like_count": 5,
           "gmv": 38.2,
           "units_sold": 1,
-          "gmv_per_view": 0.0538,
+          "gmv_per_view": 0.0525,
           "hooks": [
             {
               "hook": "I am a blanket girly through and through and I will never understand the concept of",
@@ -154,7 +192,7 @@
           "target_audience": "Cozy home decor shoppers and blanket lovers looking for soft, aesthetic throws, especially as holiday gifts."
         },
         {
-          "rank": 5,
+          "rank": 6,
           "title": "Grab the offer on a practical pick that makes sense.",
           "handle": "upperechelonproducts_",
           "video_url": "https://tiktok.com/@upperechelonproducts_/video/7717476909394808095",
@@ -175,7 +213,45 @@
           "target_audience": null
         },
         {
-          "rank": 6,
+          "rank": 7,
+          "title": "The faux fur throw has that soft bubble texture that looks so cute as living room decor. Plus, it\u2019s ",
+          "handle": "aanaundercover",
+          "video_url": "https://tiktok.com/@aanaundercover/video/7718272048237202718",
+          "product_id": "1732777280888475867",
+          "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
+          "view_count": 1373,
+          "like_count": 10,
+          "gmv": 22.6,
+          "units_sold": 1,
+          "gmv_per_view": 0.0165,
+          "hooks": [
+            {
+              "hook": "Okay so you buy gifts for everyone else but you never get yourself anything so this",
+              "score": 8,
+              "explanation": "Relatable curiosity hook about never treating yourself."
+            }
+          ],
+          "selling_points": [
+            {
+              "selling_point": "One is for you it's fox fur on both sides and the bubble texture makes it look kind of fancy on the better couch it's also a really good size for one",
+              "score": 7,
+              "explanation": "Faux fur on both sides with bubble texture looks fancy."
+            },
+            {
+              "selling_point": "Person and it's machine washable which is a must if you've been waiting for a sign",
+              "score": 6,
+              "explanation": "Machine washable, a practical reason to buy."
+            }
+          ],
+          "content_overview": "A creator shows a cream faux fur throw blanket draped over a bed and couch, touching its plush bubble texture. The video frames the blanket as a self-treat gift and points viewers to the link below.",
+          "on_screen_text": "",
+          "product_visible_3s": true,
+          "product_screen_time_seconds": 15,
+          "tone": "casual",
+          "target_audience": "Shoppers looking for cozy home decor or a gift for themselves or others."
+        },
+        {
+          "rank": 8,
           "title": "\"REPEL Umbrella \u2014 NOW ON SALE! \ud83d\udea8\u2602\ufe0f\u2728\" One-touch auto open in under a second, vented windproof double ",
           "handle": "repel_umbrella",
           "video_url": "https://tiktok.com/@repel_umbrella/video/7714054420006227213",
@@ -196,13 +272,13 @@
           "target_audience": null
         },
         {
-          "rank": 7,
+          "rank": 9,
           "title": "\"REPEL Umbrella \u2014 Stay dry. SHOP NOW! \ud83d\ude97\u2602\ufe0f\u2728\" One-touch auto close in under a second so you can hop in",
           "handle": "upperechelonproducts_",
           "video_url": "https://tiktok.com/@upperechelonproducts_/video/7715136675541749022",
           "product_id": "1732530504119718107",
           "product_name": "\u3010Holiday Deal\u3011Repel Travel Umbrella, 100MPH Windproof Tested, 9-Rib Fiberglass, Auto Open/Close, Lightweight for Commute & Travel",
-          "view_count": 6,
+          "view_count": 9,
           "like_count": 0,
           "gmv": 0.0,
           "units_sold": 0,
@@ -217,7 +293,7 @@
           "target_audience": null
         },
         {
-          "rank": 8,
+          "rank": 10,
           "title": "\"MORE COMFORTABLE THAN A COUCH! \ud83d\udecb\ufe0f\ud83e\ude91\u2728\" High-density responsive memory foam + ergonomic U-shaped tailb",
           "handle": "everlasting_comfort",
           "video_url": "https://tiktok.com/@everlasting_comfort/video/7715138181154229518",
@@ -238,7 +314,7 @@
           "target_audience": null
         },
         {
-          "rank": 9,
+          "rank": 11,
           "title": "\"Not home? No worries \u2014 Everlasting got you! \ud83c\udf7d\ufe0f\ud83e\ude91\u2728\" High-density memory foam + ergonomic U-shaped tai",
           "handle": "everlasting_comfort",
           "video_url": "https://tiktok.com/@everlasting_comfort/video/7715138385081322765",
@@ -259,56 +335,14 @@
           "target_audience": null
         },
         {
-          "rank": 10,
+          "rank": 12,
           "title": "\"\u2602\ufe0f + \u26c8\ufe0f = \ud83d\ude0d\u2728\" The ultimate stormy-day equation! Vented windproof double canopy, 9 reinforced carbon",
           "handle": "upperechelonproducts_",
           "video_url": "https://tiktok.com/@upperechelonproducts_/video/7715142473386888462",
           "product_id": "1732530504119718107",
           "product_name": "\u3010Holiday Deal\u3011Repel Travel Umbrella, 100MPH Windproof Tested, 9-Rib Fiberglass, Auto Open/Close, Lightweight for Commute & Travel",
-          "view_count": 119,
+          "view_count": 120,
           "like_count": 0,
-          "gmv": 0.0,
-          "units_sold": 0,
-          "gmv_per_view": 0.0,
-          "hooks": [],
-          "selling_points": [],
-          "content_overview": null,
-          "on_screen_text": null,
-          "product_visible_3s": null,
-          "product_screen_time_seconds": null,
-          "tone": null,
-          "target_audience": null
-        },
-        {
-          "rank": 11,
-          "title": "",
-          "handle": "nicolecalub_",
-          "video_url": "https://tiktok.com/@nicolecalub_/video/7716353155658681630",
-          "product_id": "1732777280888475867",
-          "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-          "view_count": 454,
-          "like_count": 1,
-          "gmv": 0.0,
-          "units_sold": 0,
-          "gmv_per_view": 0.0,
-          "hooks": [],
-          "selling_points": [],
-          "content_overview": null,
-          "on_screen_text": null,
-          "product_visible_3s": null,
-          "product_screen_time_seconds": null,
-          "tone": null,
-          "target_audience": null
-        },
-        {
-          "rank": 12,
-          "title": "One of the best things I\u2019ve added to my apt and Leo agrees! #fyp #tiktokshop #buynow #gamechanger ",
-          "handle": "cynthiahh1974",
-          "video_url": "https://tiktok.com/@cynthiahh1974/video/7716383981242944798",
-          "product_id": "1729391862339113179",
-          "product_name": "\u3010Holiday Deal\u3011Flux Phenom Magnetic Screen Door (38x82 in), Hands-Free Automatic Self-Closing, 52 Magnets, No-Drill Install, for Patios & Porches, Apartments, RVs",
-          "view_count": 336,
-          "like_count": 5,
           "gmv": 0.0,
           "units_sold": 0,
           "gmv_per_view": 0.0,
@@ -323,13 +357,13 @@
         },
         {
           "rank": 13,
-          "title": "Upgrade your bathroom routine with this ultra-slim bidet attachment. It features dual retractable se",
-          "handle": "boymom1519",
-          "video_url": "https://tiktok.com/@boymom1519/video/7716386884112436493",
-          "product_id": "1729385884864975067",
-          "product_name": "Clear Rear Ultra-Slim Bidet Attachment for Toilet - Non-Electric Dual Retractable Self-Cleaning Nozzles, Fresh Water Sprayer, Adjustable Water Pressure, Front & Rear Wash, No-Tool 15 Minute Install, Fits Most Toilets",
-          "view_count": 52,
-          "like_count": 0,
+          "title": "",
+          "handle": "nicolecalub_",
+          "video_url": "https://tiktok.com/@nicolecalub_/video/7716353155658681630",
+          "product_id": "1732777280888475867",
+          "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
+          "view_count": 458,
+          "like_count": 1,
           "gmv": 0.0,
           "units_sold": 0,
           "gmv_per_view": 0.0,
@@ -344,13 +378,13 @@
         },
         {
           "rank": 14,
-          "title": "Replying to @StacyMadeMeBuyIt\ud83c\udf0a More than a summer screen! \ud83d\ude4c Works like a dog door, snaps shut automa",
-          "handle": "courtney_gonzales19",
-          "video_url": "https://tiktok.com/@courtney_gonzales19/video/7716416589683346702",
+          "title": "One of the best things I\u2019ve added to my apt and Leo agrees! #fyp #tiktokshop #buynow #gamechanger ",
+          "handle": "cynthiahh1974",
+          "video_url": "https://tiktok.com/@cynthiahh1974/video/7716383981242944798",
           "product_id": "1729391862339113179",
           "product_name": "\u3010Holiday Deal\u3011Flux Phenom Magnetic Screen Door (38x82 in), Hands-Free Automatic Self-Closing, 52 Magnets, No-Drill Install, for Patios & Porches, Apartments, RVs",
-          "view_count": 216,
-          "like_count": 12,
+          "view_count": 337,
+          "like_count": 5,
           "gmv": 0.0,
           "units_sold": 0,
           "gmv_per_view": 0.0,
@@ -365,13 +399,13 @@
         },
         {
           "rank": 15,
-          "title": "#habeshatiktok #viralvideo ",
-          "handle": "mekdebest",
-          "video_url": "https://tiktok.com/@mekdebest/video/7716630010546752799",
-          "product_id": "1732777280888475867",
-          "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-          "view_count": 93,
-          "like_count": 3,
+          "title": "Upgrade your bathroom routine with this ultra-slim bidet attachment. It features dual retractable se",
+          "handle": "boymom1519",
+          "video_url": "https://tiktok.com/@boymom1519/video/7716386884112436493",
+          "product_id": "1729385884864975067",
+          "product_name": "Clear Rear Ultra-Slim Bidet Attachment for Toilet - Non-Electric Dual Retractable Self-Cleaning Nozzles, Fresh Water Sprayer, Adjustable Water Pressure, Front & Rear Wash, No-Tool 15 Minute Install, Fits Most Toilets",
+          "view_count": 52,
+          "like_count": 0,
           "gmv": 0.0,
           "units_sold": 0,
           "gmv_per_view": 0.0,
@@ -414,16 +448,54 @@
         },
         {
           "rank": 2,
+          "title": "I always overthink what to get, and this faux fur blanket feels like such a cozy little surprise. It",
+          "handle": "aanaundercover",
+          "video_url": "https://tiktok.com/@aanaundercover/video/7717499449005657357",
+          "product_id": "1732777280888475867",
+          "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
+          "view_count": 2988,
+          "like_count": 11,
+          "gmv": 85.88,
+          "units_sold": 2,
+          "gmv_per_view": 0.0287,
+          "hooks": [
+            {
+              "hook": "Need a last minute gift idea for that person you still have no idea what to",
+              "score": 8,
+              "explanation": "Relatable gift-shopping problem opens the video directly."
+            }
+          ],
+          "selling_points": [
+            {
+              "selling_point": "This fox fur blanket has the perfect amount of fluff and bounce and it is so incredibly soft.",
+              "score": 8,
+              "explanation": "Soft, fluffy texture is the main selling point shown and described."
+            },
+            {
+              "selling_point": "Plus it's one of those gifts they'll actually use over and over again.",
+              "score": 6,
+              "explanation": "Positioned as a gift the recipient will use repeatedly."
+            }
+          ],
+          "content_overview": "The creator presents a cream faux fur throw blanket as a last-minute holiday gift. Close-up shots show its textured fluff and softness near a decorated Christmas tree. The video ends with a call to check the deal, with the link tagged.",
+          "on_screen_text": "",
+          "product_visible_3s": true,
+          "product_screen_time_seconds": 17,
+          "tone": "casual",
+          "target_audience": "Shoppers looking for affordable holiday gift ideas for friends or family."
+        },
+        {
+          "rank": 3,
           "title": "#cozygifts #softblankets #throwblanket #cloudfur ",
           "handle": "juliacvlogs",
           "video_url": "https://tiktok.com/@juliacvlogs/video/7716352558138199310",
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-          "view_count": 1609,
+          "view_count": 1625,
           "like_count": 2,
           "gmv": 82.25,
           "units_sold": 3,
-          "gmv_per_view": 0.0511,
+          "gmv_per_view": 0.0506,
           "hooks": [
             {
               "hook": "If you're looking for the perfect gift this year for the cozy girl in your life",
@@ -456,17 +528,17 @@
           "target_audience": "Shoppers looking for affordable, cozy holiday gifts for women and home decor buyers."
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "#cloudfur #cozygifts #giftsforher #softblanket ",
           "handle": "juliacvlogs",
           "video_url": "https://tiktok.com/@juliacvlogs/video/7716564345756470541",
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-          "view_count": 1033,
+          "view_count": 1054,
           "like_count": 0,
           "gmv": 67.36,
           "units_sold": 2,
-          "gmv_per_view": 0.0652,
+          "gmv_per_view": 0.0639,
           "hooks": [
             {
               "hook": "Every book girl needs a designated reading spot and this is mine.",
@@ -494,17 +566,17 @@
           "target_audience": "Shoppers looking for cozy home decor and blankets, especially readers and couch lounging enthusiasts."
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "Warning: Once you get under this blanket, your plans for the rest of the day may be canceled! \ud83d\ude02\u2601\ufe0f Th",
           "handle": "np.shelleyfinds",
           "video_url": "https://tiktok.com/@np.shelleyfinds/video/7718555221424721183",
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-          "view_count": 106,
+          "view_count": 116,
           "like_count": 8,
           "gmv": 66.6,
           "units_sold": 2,
-          "gmv_per_view": 0.6283,
+          "gmv_per_view": 0.5741,
           "hooks": [],
           "selling_points": [],
           "content_overview": "A creator shows the CloudFur faux fur throw blanket with its packaging, draping it on a leather sofa and bed, and shows a person wrapped in it. Text overlays highlight luxury and cozy comfort, ending with color options and a cream throw in 50 by 60 inches. The video plays a holiday song in the background.",
@@ -515,7 +587,7 @@
           "target_audience": "Shoppers looking for cozy holiday gifts and home decor for couches and beds."
         },
         {
-          "rank": 5,
+          "rank": 6,
           "title": "\"MOST COMFORTABLE SEAT CUSHION! \ud83e\ude91\u2728\" Thick, high-density responsive memory foam, ergonomic U-shaped t",
           "handle": "everlasting_comfort",
           "video_url": "https://tiktok.com/@everlasting_comfort/video/7714047032234757390",
@@ -536,17 +608,17 @@
           "target_audience": "Shoppers looking for a seat cushion for office, car, or gaming chairs."
         },
         {
-          "rank": 6,
+          "rank": 7,
           "title": "Gahhh who doesn\u2019t love blankets this time of year! \ud83d\udc40\ud83d\udc40 #cloudfur #blanket #blanketgirl #tiktokmademeb",
           "handle": "itslalasturn",
           "video_url": "https://tiktok.com/@itslalasturn/video/7716978825652915486",
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-          "view_count": 710,
+          "view_count": 727,
           "like_count": 5,
           "gmv": 38.2,
           "units_sold": 1,
-          "gmv_per_view": 0.0538,
+          "gmv_per_view": 0.0525,
           "hooks": [
             {
               "hook": "I am a blanket girly through and through and I will never understand the concept of",
@@ -579,7 +651,7 @@
           "target_audience": "Cozy home decor shoppers and blanket lovers looking for soft, aesthetic throws, especially as holiday gifts."
         },
         {
-          "rank": 7,
+          "rank": 8,
           "title": "Grab the offer on a practical pick that makes sense.",
           "handle": "upperechelonproducts_",
           "video_url": "https://tiktok.com/@upperechelonproducts_/video/7717476909394808095",
@@ -600,17 +672,55 @@
           "target_audience": null
         },
         {
-          "rank": 8,
+          "rank": 9,
+          "title": "The faux fur throw has that soft bubble texture that looks so cute as living room decor. Plus, it\u2019s ",
+          "handle": "aanaundercover",
+          "video_url": "https://tiktok.com/@aanaundercover/video/7718272048237202718",
+          "product_id": "1732777280888475867",
+          "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
+          "view_count": 1373,
+          "like_count": 10,
+          "gmv": 22.6,
+          "units_sold": 1,
+          "gmv_per_view": 0.0165,
+          "hooks": [
+            {
+              "hook": "Okay so you buy gifts for everyone else but you never get yourself anything so this",
+              "score": 8,
+              "explanation": "Relatable curiosity hook about never treating yourself."
+            }
+          ],
+          "selling_points": [
+            {
+              "selling_point": "One is for you it's fox fur on both sides and the bubble texture makes it look kind of fancy on the better couch it's also a really good size for one",
+              "score": 7,
+              "explanation": "Faux fur on both sides with bubble texture looks fancy."
+            },
+            {
+              "selling_point": "Person and it's machine washable which is a must if you've been waiting for a sign",
+              "score": 6,
+              "explanation": "Machine washable, a practical reason to buy."
+            }
+          ],
+          "content_overview": "A creator shows a cream faux fur throw blanket draped over a bed and couch, touching its plush bubble texture. The video frames the blanket as a self-treat gift and points viewers to the link below.",
+          "on_screen_text": "",
+          "product_visible_3s": true,
+          "product_screen_time_seconds": 15,
+          "tone": "casual",
+          "target_audience": "Shoppers looking for cozy home decor or a gift for themselves or others."
+        },
+        {
+          "rank": 10,
           "title": "I am never leaving my couch again \u2601\ufe0f\ud83e\udd0d This Everlasting Comfort CloudFur throw is double-sided, ridic",
           "handle": "jenni.kayy",
           "video_url": "https://tiktok.com/@jenni.kayy/video/7716038590941236494",
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-          "view_count": 862,
+          "view_count": 876,
           "like_count": 0,
           "gmv": 21.92,
           "units_sold": 1,
-          "gmv_per_view": 0.0254,
+          "gmv_per_view": 0.025,
           "hooks": [],
           "selling_points": [],
           "content_overview": "A creator unboxes a CloudFur faux fur throw blanket, showing its soft white fur texture against a hand and the packaging. Text overlays describe it as a holiday gift. The video ends with care instructions and a support card.",
@@ -621,7 +731,7 @@
           "target_audience": "Shoppers looking for cozy holiday gifts or home decor for couches and sofas."
         },
         {
-          "rank": 9,
+          "rank": 11,
           "title": "\"Lower back aching halfway through your shift? \ud83d\ude23\ud83d\udcbb\ud83d\udcba\" Upgrade your office chair in seconds with thick ",
           "handle": "everlasting_comfort",
           "video_url": "https://tiktok.com/@everlasting_comfort/video/7710290674062593294",
@@ -642,7 +752,7 @@
           "target_audience": null
         },
         {
-          "rank": 10,
+          "rank": 12,
           "title": "\"\ud83e\uddf6 + \ud83d\ude34 = \ud83d\ude0d\" Ultra-plush, sculpted Rose faux fur, and 100% shed-free\u2014pull CloudFur up around your sho",
           "handle": "cloudfur_uep",
           "video_url": "https://tiktok.com/@cloudfur_uep/video/7712105900026236191",
@@ -663,7 +773,7 @@
           "target_audience": null
         },
         {
-          "rank": 11,
+          "rank": 13,
           "title": "\"POV: You and your bestie are about to have the happiest sleepover ever, thanks to CloudFur! \ud83d\udc6f\u200d\u2640\ufe0f\u2601\ufe0f\u2728",
           "handle": "cloudfurclub",
           "video_url": "https://tiktok.com/@cloudfurclub/video/7712107199119609119",
@@ -684,7 +794,7 @@
           "target_audience": null
         },
         {
-          "rank": 12,
+          "rank": 14,
           "title": "\"POV: A sunny day feels even better with the right umbrella! \u2600\ufe0f\ud83d\udc5c\u2602\ufe0f\u2728\" Compact enough to slip right ou",
           "handle": "repel_umbrella",
           "video_url": "https://tiktok.com/@repel_umbrella/video/7712126116458253582",
@@ -705,7 +815,7 @@
           "target_audience": null
         },
         {
-          "rank": 13,
+          "rank": 15,
           "title": "Me encant\u00f3 este humidificador. Tiene un dise\u00f1o bonito, minimalista y elegante que combina perfectame",
           "handle": "neylintorresmarketing",
           "video_url": "https://tiktok.com/@neylintorresmarketing/video/7713798426072304909",
@@ -713,54 +823,6 @@
           "product_name": "Everlasting Comfort 2.5L Top Fill Cooling Mist Humidifier - Low Noise Ultrasonic, Easy to Fill & Clean, Auto Shut-Off, 20hr Run Time, Corrosion-Resistant, 24V Plug-In, 24W Energy-Saving, High-Low Settings, Cleaning Kit Included, Humidifier for Bedroom",
           "view_count": 110,
           "like_count": 4,
-          "gmv": 0.0,
-          "units_sold": 0,
-          "gmv_per_view": 0.0,
-          "hooks": [],
-          "selling_points": [],
-          "content_overview": null,
-          "on_screen_text": null,
-          "product_visible_3s": null,
-          "product_screen_time_seconds": null,
-          "tone": null,
-          "target_audience": null
-        },
-        {
-          "rank": 14,
-          "title": "best security system I\u2019ve ever invested in \ud83d\ude0c #funnydog #dogsoftiktok #germanshepherd #husky #foryoup",
-          "handle": "leopapeotheshepsky",
-          "video_url": "https://tiktok.com/@leopapeotheshepsky/video/7713816770708000031",
-          "product_id": "1729391862339113179",
-          "product_name": "\u3010Holiday Deal\u3011Flux Phenom Magnetic Screen Door (38x82 in), Hands-Free Automatic Self-Closing, 52 Magnets, No-Drill Install, for Patios & Porches, Apartments, RVs",
-          "view_count": 7064,
-          "like_count": 679,
-          "gmv": 0.0,
-          "units_sold": 0,
-          "gmv_per_view": 0.0,
-          "hooks": [
-            {
-              "hook": "What if your security system could detect threats that don't even exist yet?",
-              "score": 8,
-              "explanation": "Mock question about threats creates a curiosity gap and humor."
-            }
-          ],
-          "selling_points": [],
-          "content_overview": "A German Shepherd-type dog is shown in various home settings while on-screen text and a voiceover joke about a satirical 'BARC 365' home security system that detects squirrels and delivery drivers and produces unlimited false alarms.",
-          "on_screen_text": "",
-          "product_visible_3s": false,
-          "product_screen_time_seconds": 0,
-          "tone": "humorous",
-          "target_audience": "Pet owners and viewers who enjoy humorous pet content and comedic product parodies."
-        },
-        {
-          "rank": 15,
-          "title": "",
-          "handle": "melisa_celisa",
-          "video_url": "https://tiktok.com/@melisa_celisa/video/7713818046854434079",
-          "product_id": "1732530411400171739",
-          "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Elevate Memory Foam Seat Cushion & Lumbar Support, Contoured Design, Non-Slip, for Office, Car & Gaming Chairs",
-          "view_count": 4,
-          "like_count": 1,
           "gmv": 0.0,
           "units_sold": 0,
           "gmv_per_view": 0.0,
@@ -803,16 +865,54 @@
         },
         {
           "rank": 2,
+          "title": "I always overthink what to get, and this faux fur blanket feels like such a cozy little surprise. It",
+          "handle": "aanaundercover",
+          "video_url": "https://tiktok.com/@aanaundercover/video/7717499449005657357",
+          "product_id": "1732777280888475867",
+          "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
+          "view_count": 2988,
+          "like_count": 11,
+          "gmv": 85.88,
+          "units_sold": 2,
+          "gmv_per_view": 0.0287,
+          "hooks": [
+            {
+              "hook": "Need a last minute gift idea for that person you still have no idea what to",
+              "score": 8,
+              "explanation": "Relatable gift-shopping problem opens the video directly."
+            }
+          ],
+          "selling_points": [
+            {
+              "selling_point": "This fox fur blanket has the perfect amount of fluff and bounce and it is so incredibly soft.",
+              "score": 8,
+              "explanation": "Soft, fluffy texture is the main selling point shown and described."
+            },
+            {
+              "selling_point": "Plus it's one of those gifts they'll actually use over and over again.",
+              "score": 6,
+              "explanation": "Positioned as a gift the recipient will use repeatedly."
+            }
+          ],
+          "content_overview": "The creator presents a cream faux fur throw blanket as a last-minute holiday gift. Close-up shots show its textured fluff and softness near a decorated Christmas tree. The video ends with a call to check the deal, with the link tagged.",
+          "on_screen_text": "",
+          "product_visible_3s": true,
+          "product_screen_time_seconds": 17,
+          "tone": "casual",
+          "target_audience": "Shoppers looking for affordable holiday gift ideas for friends or family."
+        },
+        {
+          "rank": 3,
           "title": "#cozygifts #softblankets #throwblanket #cloudfur ",
           "handle": "juliacvlogs",
           "video_url": "https://tiktok.com/@juliacvlogs/video/7716352558138199310",
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-          "view_count": 1609,
+          "view_count": 1625,
           "like_count": 2,
           "gmv": 82.25,
           "units_sold": 3,
-          "gmv_per_view": 0.0511,
+          "gmv_per_view": 0.0506,
           "hooks": [
             {
               "hook": "If you're looking for the perfect gift this year for the cozy girl in your life",
@@ -845,17 +945,17 @@
           "target_audience": "Shoppers looking for affordable, cozy holiday gifts for women and home decor buyers."
         },
         {
-          "rank": 3,
+          "rank": 4,
           "title": "#cloudfur #cozygifts #giftsforher #softblanket ",
           "handle": "juliacvlogs",
           "video_url": "https://tiktok.com/@juliacvlogs/video/7716564345756470541",
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-          "view_count": 1033,
+          "view_count": 1054,
           "like_count": 0,
           "gmv": 67.36,
           "units_sold": 2,
-          "gmv_per_view": 0.0652,
+          "gmv_per_view": 0.0639,
           "hooks": [
             {
               "hook": "Every book girl needs a designated reading spot and this is mine.",
@@ -883,17 +983,17 @@
           "target_audience": "Shoppers looking for cozy home decor and blankets, especially readers and couch lounging enthusiasts."
         },
         {
-          "rank": 4,
+          "rank": 5,
           "title": "Warning: Once you get under this blanket, your plans for the rest of the day may be canceled! \ud83d\ude02\u2601\ufe0f Th",
           "handle": "np.shelleyfinds",
           "video_url": "https://tiktok.com/@np.shelleyfinds/video/7718555221424721183",
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-          "view_count": 106,
+          "view_count": 116,
           "like_count": 8,
           "gmv": 66.6,
           "units_sold": 2,
-          "gmv_per_view": 0.6283,
+          "gmv_per_view": 0.5741,
           "hooks": [],
           "selling_points": [],
           "content_overview": "A creator shows the CloudFur faux fur throw blanket with its packaging, draping it on a leather sofa and bed, and shows a person wrapped in it. Text overlays highlight luxury and cozy comfort, ending with color options and a cream throw in 50 by 60 inches. The video plays a holiday song in the background.",
@@ -904,7 +1004,7 @@
           "target_audience": "Shoppers looking for cozy holiday gifts and home decor for couches and beds."
         },
         {
-          "rank": 5,
+          "rank": 6,
           "title": "\"MOST COMFORTABLE SEAT CUSHION! \ud83e\ude91\u2728\" Thick, high-density responsive memory foam, ergonomic U-shaped t",
           "handle": "everlasting_comfort",
           "video_url": "https://tiktok.com/@everlasting_comfort/video/7714047032234757390",
@@ -925,17 +1025,17 @@
           "target_audience": "Shoppers looking for a seat cushion for office, car, or gaming chairs."
         },
         {
-          "rank": 6,
+          "rank": 7,
           "title": "#tiktokshopblackfriday #tiktokshopcybermonday #discoveryourgift #discoveryourgift #umbrella",
           "handle": "sylviaapproved",
           "video_url": "https://tiktok.com/@sylviaapproved/video/7713092701649947934",
           "product_id": "1732530504119718107",
           "product_name": "\u3010Holiday Deal\u3011Repel Travel Umbrella, 100MPH Windproof Tested, 9-Rib Fiberglass, Auto Open/Close, Lightweight for Commute & Travel",
-          "view_count": 200,
+          "view_count": 202,
           "like_count": 5,
           "gmv": 46.74,
           "units_sold": 2,
-          "gmv_per_view": 0.2337,
+          "gmv_per_view": 0.2314,
           "hooks": [
             {
               "hook": "In 2026 i think it's time to start buying people things they're actually gonna use like",
@@ -963,17 +1063,17 @@
           "target_audience": "Shoppers looking for practical travel gifts or everyday umbrellas."
         },
         {
-          "rank": 7,
+          "rank": 8,
           "title": "Gahhh who doesn\u2019t love blankets this time of year! \ud83d\udc40\ud83d\udc40 #cloudfur #blanket #blanketgirl #tiktokmademeb",
           "handle": "itslalasturn",
           "video_url": "https://tiktok.com/@itslalasturn/video/7716978825652915486",
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-          "view_count": 710,
+          "view_count": 727,
           "like_count": 5,
           "gmv": 38.2,
           "units_sold": 1,
-          "gmv_per_view": 0.0538,
+          "gmv_per_view": 0.0525,
           "hooks": [
             {
               "hook": "I am a blanket girly through and through and I will never understand the concept of",
@@ -1006,13 +1106,13 @@
           "target_audience": "Cozy home decor shoppers and blanket lovers looking for soft, aesthetic throws, especially as holiday gifts."
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "Por si pasas mucho tiempo en el camino.. #tiktokshopcybermonday #tiktokshopblackfriday #discoveryourgift #seatcushion #comodidad",
           "handle": "sylviaapproved",
           "video_url": "https://tiktok.com/@sylviaapproved/video/7710801229374360863",
           "product_id": "1729394250782118107",
           "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Memory Foam Seat Cushion, U-Shaped Cutout, Non-Slip, for Office, Car & Airplane Seats",
-          "view_count": 2400,
+          "view_count": 2402,
           "like_count": 9,
           "gmv": 37.23,
           "units_sold": 1,
@@ -1027,7 +1127,7 @@
           "target_audience": "Drivers or office workers looking for back and seat comfort solutions."
         },
         {
-          "rank": 9,
+          "rank": 10,
           "title": "Mucho m\u00e1s c\u00f3modo. #cojindeasiento #tiktokshopcybermonday #tiktokshopblackfriday #discoveryourgift #dolordeespalda",
           "handle": "sylviaapproved",
           "video_url": "https://tiktok.com/@sylviaapproved/video/7710318985358658847",
@@ -1070,7 +1170,7 @@
           "target_audience": "People who experience back or tailbone pain from sitting for long periods at work or home."
         },
         {
-          "rank": 10,
+          "rank": 11,
           "title": "Grab the offer on a practical pick that makes sense.",
           "handle": "upperechelonproducts_",
           "video_url": "https://tiktok.com/@upperechelonproducts_/video/7717476909394808095",
@@ -1091,7 +1191,7 @@
           "target_audience": null
         },
         {
-          "rank": 11,
+          "rank": 12,
           "title": "Una opci\u00f3n pr\u00e1ctica para tu hogar y espacios al aire libre. Esta puerta de malla magn\u00e9tica mide 38x8",
           "handle": "laurapaniagua59",
           "video_url": "https://tiktok.com/@laurapaniagua59/video/7708367072929058079",
@@ -1134,7 +1234,7 @@
           "target_audience": "Homeowners or renters looking for a screen door solution to let fresh air in while keeping bugs out."
         },
         {
-          "rank": 12,
+          "rank": 13,
           "title": "Para los gamers! #seatcushion #gamers #tiktokshopcybermonday #tiktokshopblackfriday #discoveryourgift",
           "handle": "sylviaapproved",
           "video_url": "https://tiktok.com/@sylviaapproved/video/7710316018207313183",
@@ -1182,7 +1282,7 @@
           "target_audience": "Gamers, office workers, and anyone who sits for long hours and experiences back or tailbone pain."
         },
         {
-          "rank": 13,
+          "rank": 14,
           "title": "#tiktokshopblackfriday #tiktokshopcybermonday #discoveryourgift #christmasgiftidea ",
           "handle": "mamabearteacher84",
           "video_url": "https://tiktok.com/@mamabearteacher84/video/7712466822221614367",
@@ -1225,17 +1325,17 @@
           "target_audience": "Shoppers and commuters looking for a durable, affordable, and windproof travel umbrella."
         },
         {
-          "rank": 14,
+          "rank": 15,
           "title": "One for the car, one for the house, and one for your bag! \u2614 Check out the 2-pack and 3-pack bundle d",
           "handle": "courtney_gonzales19",
           "video_url": "https://tiktok.com/@courtney_gonzales19/video/7713102108223884575",
           "product_id": "1732530504119718107",
           "product_name": "\u3010Holiday Deal\u3011Repel Travel Umbrella, 100MPH Windproof Tested, 9-Rib Fiberglass, Auto Open/Close, Lightweight for Commute & Travel",
-          "view_count": 204,
+          "view_count": 206,
           "like_count": 9,
           "gmv": 22.79,
           "units_sold": 1,
-          "gmv_per_view": 0.1117,
+          "gmv_per_view": 0.1106,
           "hooks": [
             {
               "hook": "There is nothing worse than getting into your car with a soggy umbrella.",
@@ -1266,27 +1366,6 @@
           "product_screen_time_seconds": 27,
           "tone": "casual",
           "target_audience": "Commuters and travelers who want a compact, wind-resistant umbrella for everyday carry."
-        },
-        {
-          "rank": 15,
-          "title": "I am never leaving my couch again \u2601\ufe0f\ud83e\udd0d This Everlasting Comfort CloudFur throw is double-sided, ridic",
-          "handle": "jenni.kayy",
-          "video_url": "https://tiktok.com/@jenni.kayy/video/7716038590941236494",
-          "product_id": "1732777280888475867",
-          "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-          "view_count": 862,
-          "like_count": 0,
-          "gmv": 21.92,
-          "units_sold": 1,
-          "gmv_per_view": 0.0254,
-          "hooks": [],
-          "selling_points": [],
-          "content_overview": "A creator unboxes a CloudFur faux fur throw blanket, showing its soft white fur texture against a hand and the packaging. Text overlays describe it as a holiday gift. The video ends with care instructions and a support card.",
-          "on_screen_text": "The #1 gift for literally anyone on your list\u2014cozy fur that feels like a hug. Ideal gift for everyone on your list, they won't forget it.",
-          "product_visible_3s": true,
-          "product_screen_time_seconds": 14,
-          "tone": "casual",
-          "target_audience": "Shoppers looking for cozy holiday gifts or home decor for couches and sofas."
         }
       ],
       "total_found": 564,
@@ -1302,11 +1381,11 @@
           "video_url": "https://tiktok.com/@christianjohnson2022/video/7706213352762051871",
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-          "view_count": 12825,
+          "view_count": 14297,
           "like_count": 30,
-          "gmv": 592.0,
-          "units_sold": 22,
-          "gmv_per_view": 0.0462,
+          "gmv": 715.0,
+          "units_sold": 25,
+          "gmv_per_view": 0.05,
           "hooks": [
             {
               "hook": "This is exactly what the girlies want for Christmas.",
@@ -1392,11 +1471,11 @@
           "video_url": "https://tiktok.com/@helinaye4/video/7704320208403451149",
           "product_id": "1730105130585657563",
           "product_name": "Everlasting Comfort 2.5L Top Fill Cooling Mist Humidifier - Low Noise Ultrasonic, Easy to Fill & Clean, Auto Shut-Off, 20hr Run Time, Corrosion-Resistant, 24V Plug-In, 24W Energy-Saving, High-Low Settings, Cleaning Kit Included, Humidifier for Bedroom",
-          "view_count": 501,
+          "view_count": 505,
           "like_count": 27,
           "gmv": 91.97,
           "units_sold": 3,
-          "gmv_per_view": 0.1836,
+          "gmv_per_view": 0.1821,
           "hooks": [
             {
               "hook": "\u12a8\u12da\u1205 \u1260\u134a\u1275 \u12a5\u1295\u12f0\u12f4\u1275 \u121e\u12ed\u1235\u1278\u122b\u12ed\u12dd\u12f5 \u12a0\u134d\u1295\u132b \u12a5\u1295\u12f0\u121a\u12eb\u12f0\u122d\u130d \u1208\u120d\u1306\u127d \u12a5\u1295\u12f4\u1275 \u12a5\u1295\u12f0\u121a\u1320\u1245\u121d \u1218\u1208\u12eb \u12a0\u134d\u1295\u132b\u127d\u1295 \u12e8\u121a\u12f0\u122d\u1245 \u12a8\u1206\u1290 \u12a5\u1295\u12f4\u1275 \u12a5\u1295\u12f0\u121a\u1320\u1245\u121d \u1290\u12cd \u12e8\u1290\u1308\u122d\u12b3\u127d\u1201\u1362",
@@ -1425,16 +1504,54 @@
         },
         {
           "rank": 5,
+          "title": "I always overthink what to get, and this faux fur blanket feels like such a cozy little surprise. It",
+          "handle": "aanaundercover",
+          "video_url": "https://tiktok.com/@aanaundercover/video/7717499449005657357",
+          "product_id": "1732777280888475867",
+          "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
+          "view_count": 2988,
+          "like_count": 11,
+          "gmv": 85.88,
+          "units_sold": 2,
+          "gmv_per_view": 0.0287,
+          "hooks": [
+            {
+              "hook": "Need a last minute gift idea for that person you still have no idea what to",
+              "score": 8,
+              "explanation": "Relatable gift-shopping problem opens the video directly."
+            }
+          ],
+          "selling_points": [
+            {
+              "selling_point": "This fox fur blanket has the perfect amount of fluff and bounce and it is so incredibly soft.",
+              "score": 8,
+              "explanation": "Soft, fluffy texture is the main selling point shown and described."
+            },
+            {
+              "selling_point": "Plus it's one of those gifts they'll actually use over and over again.",
+              "score": 6,
+              "explanation": "Positioned as a gift the recipient will use repeatedly."
+            }
+          ],
+          "content_overview": "The creator presents a cream faux fur throw blanket as a last-minute holiday gift. Close-up shots show its textured fluff and softness near a decorated Christmas tree. The video ends with a call to check the deal, with the link tagged.",
+          "on_screen_text": "",
+          "product_visible_3s": true,
+          "product_screen_time_seconds": 17,
+          "tone": "casual",
+          "target_audience": "Shoppers looking for affordable holiday gift ideas for friends or family."
+        },
+        {
+          "rank": 6,
           "title": "#cozygifts #softblankets #throwblanket #cloudfur ",
           "handle": "juliacvlogs",
           "video_url": "https://tiktok.com/@juliacvlogs/video/7716352558138199310",
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-          "view_count": 1609,
+          "view_count": 1625,
           "like_count": 2,
           "gmv": 82.25,
           "units_sold": 3,
-          "gmv_per_view": 0.0511,
+          "gmv_per_view": 0.0506,
           "hooks": [
             {
               "hook": "If you're looking for the perfect gift this year for the cozy girl in your life",
@@ -1467,17 +1584,17 @@
           "target_audience": "Shoppers looking for affordable, cozy holiday gifts for women and home decor buyers."
         },
         {
-          "rank": 6,
+          "rank": 7,
           "title": "#cloudfur #cozygifts #giftsforher #softblanket ",
           "handle": "juliacvlogs",
           "video_url": "https://tiktok.com/@juliacvlogs/video/7716564345756470541",
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-          "view_count": 1033,
+          "view_count": 1054,
           "like_count": 0,
           "gmv": 67.36,
           "units_sold": 2,
-          "gmv_per_view": 0.0652,
+          "gmv_per_view": 0.0639,
           "hooks": [
             {
               "hook": "Every book girl needs a designated reading spot and this is mine.",
@@ -1505,17 +1622,17 @@
           "target_audience": "Shoppers looking for cozy home decor and blankets, especially readers and couch lounging enthusiasts."
         },
         {
-          "rank": 7,
+          "rank": 8,
           "title": "Warning: Once you get under this blanket, your plans for the rest of the day may be canceled! \ud83d\ude02\u2601\ufe0f Th",
           "handle": "np.shelleyfinds",
           "video_url": "https://tiktok.com/@np.shelleyfinds/video/7718555221424721183",
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-          "view_count": 106,
+          "view_count": 116,
           "like_count": 8,
           "gmv": 66.6,
           "units_sold": 2,
-          "gmv_per_view": 0.6283,
+          "gmv_per_view": 0.5741,
           "hooks": [],
           "selling_points": [],
           "content_overview": "A creator shows the CloudFur faux fur throw blanket with its packaging, draping it on a leather sofa and bed, and shows a person wrapped in it. Text overlays highlight luxury and cozy comfort, ending with color options and a cream throw in 50 by 60 inches. The video plays a holiday song in the background.",
@@ -1526,13 +1643,13 @@
           "target_audience": "Shoppers looking for cozy holiday gifts and home decor for couches and beds."
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "Disfruta del aire fresco en tu casa sin preocuparte por los insectos que entren. \ud83e\ude9f Esta puerta panta",
           "handle": "josedv43",
           "video_url": "https://tiktok.com/@josedv43/video/7705522571839687949",
           "product_id": "1729391862339113179",
           "product_name": "\u3010Holiday Deal\u3011Flux Phenom Magnetic Screen Door (38x82 in), Hands-Free Automatic Self-Closing, 52 Magnets, No-Drill Install, for Patios & Porches, Apartments, RVs",
-          "view_count": 3505,
+          "view_count": 3506,
           "like_count": 9,
           "gmv": 65.39,
           "units_sold": 3,
@@ -1564,17 +1681,17 @@
           "target_audience": "Homeowners and renters looking for an easy, drill-free way to keep insects out through patio or entry doors."
         },
         {
-          "rank": 9,
+          "rank": 10,
           "title": "#falldealsforyou #tiktokmademebuyit #bidettoilet #blackfriday ",
           "handle": "maritzaportilloal",
           "video_url": "https://tiktok.com/@maritzaportilloal/video/7700602830247202062",
           "product_id": "1729385884864975067",
           "product_name": "Clear Rear Ultra-Slim Bidet Attachment for Toilet - Non-Electric Dual Retractable Self-Cleaning Nozzles, Fresh Water Sprayer, Adjustable Water Pressure, Front & Rear Wash, No-Tool 15 Minute Install, Fits Most Toilets",
-          "view_count": 435,
+          "view_count": 441,
           "like_count": 15,
           "gmv": 49.99,
           "units_sold": 1,
-          "gmv_per_view": 0.1149,
+          "gmv_per_view": 0.1134,
           "hooks": [
             {
               "hook": "Ahora s\u00ed, amigos, les voy a ense\u00f1ar c\u00f3mo usar su bidet.",
@@ -1597,7 +1714,7 @@
           "target_audience": "Homeowners or shoppers interested in bathroom upgrades, bidet attachments, and personal hygiene products."
         },
         {
-          "rank": 10,
+          "rank": 11,
           "title": "Boot Dryer Set #bootdryer #bootdryerwithheat ",
           "handle": "alexvlogs87",
           "video_url": "https://tiktok.com/@alexvlogs87/video/7706700322516765965",
@@ -1640,7 +1757,7 @@
           "target_audience": "People living in cold or wet climates who need a practical way to dry their work boots or shoes during winter."
         },
         {
-          "rank": 11,
+          "rank": 12,
           "title": "\"MOST COMFORTABLE SEAT CUSHION! \ud83e\ude91\u2728\" Thick, high-density responsive memory foam, ergonomic U-shaped t",
           "handle": "everlasting_comfort",
           "video_url": "https://tiktok.com/@everlasting_comfort/video/7714047032234757390",
@@ -1661,17 +1778,17 @@
           "target_audience": "Shoppers looking for a seat cushion for office, car, or gaming chairs."
         },
         {
-          "rank": 12,
+          "rank": 13,
           "title": "#tiktokshopblackfriday #tiktokshopcybermonday #discoveryourgift #discoveryourgift #umbrella",
           "handle": "sylviaapproved",
           "video_url": "https://tiktok.com/@sylviaapproved/video/7713092701649947934",
           "product_id": "1732530504119718107",
           "product_name": "\u3010Holiday Deal\u3011Repel Travel Umbrella, 100MPH Windproof Tested, 9-Rib Fiberglass, Auto Open/Close, Lightweight for Commute & Travel",
-          "view_count": 200,
+          "view_count": 202,
           "like_count": 5,
           "gmv": 46.74,
           "units_sold": 2,
-          "gmv_per_view": 0.2337,
+          "gmv_per_view": 0.2314,
           "hooks": [
             {
               "hook": "In 2026 i think it's time to start buying people things they're actually gonna use like",
@@ -1699,17 +1816,17 @@
           "target_audience": "Shoppers looking for practical travel gifts or everyday umbrellas."
         },
         {
-          "rank": 13,
+          "rank": 14,
           "title": "Gahhh who doesn\u2019t love blankets this time of year! \ud83d\udc40\ud83d\udc40 #cloudfur #blanket #blanketgirl #tiktokmademeb",
           "handle": "itslalasturn",
           "video_url": "https://tiktok.com/@itslalasturn/video/7716978825652915486",
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-          "view_count": 710,
+          "view_count": 727,
           "like_count": 5,
           "gmv": 38.2,
           "units_sold": 1,
-          "gmv_per_view": 0.0538,
+          "gmv_per_view": 0.0525,
           "hooks": [
             {
               "hook": "I am a blanket girly through and through and I will never understand the concept of",
@@ -1742,13 +1859,13 @@
           "target_audience": "Cozy home decor shoppers and blanket lovers looking for soft, aesthetic throws, especially as holiday gifts."
         },
         {
-          "rank": 14,
+          "rank": 15,
           "title": "Por si pasas mucho tiempo en el camino.. #tiktokshopcybermonday #tiktokshopblackfriday #discoveryourgift #seatcushion #comodidad",
           "handle": "sylviaapproved",
           "video_url": "https://tiktok.com/@sylviaapproved/video/7710801229374360863",
           "product_id": "1729394250782118107",
           "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Memory Foam Seat Cushion, U-Shaped Cutout, Non-Slip, for Office, Car & Airplane Seats",
-          "view_count": 2400,
+          "view_count": 2402,
           "like_count": 9,
           "gmv": 37.23,
           "units_sold": 1,
@@ -1761,49 +1878,6 @@
           "product_screen_time_seconds": 18,
           "tone": "casual",
           "target_audience": "Drivers or office workers looking for back and seat comfort solutions."
-        },
-        {
-          "rank": 15,
-          "title": "Mucho m\u00e1s c\u00f3modo. #cojindeasiento #tiktokshopcybermonday #tiktokshopblackfriday #discoveryourgift #dolordeespalda",
-          "handle": "sylviaapproved",
-          "video_url": "https://tiktok.com/@sylviaapproved/video/7710318985358658847",
-          "product_id": "1729394250782118107",
-          "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Memory Foam Seat Cushion, U-Shaped Cutout, Non-Slip, for Office, Car & Airplane Seats",
-          "view_count": 852,
-          "like_count": 4,
-          "gmv": 36.09,
-          "units_sold": 1,
-          "gmv_per_view": 0.0424,
-          "hooks": [
-            {
-              "hook": "Si en ninguna silla te puedes acomodar, esta es porque ocupas un coj\u00edn de asiento.",
-              "score": 8,
-              "explanation": "Addresses a common physical discomfort right away and offers a direct solution."
-            }
-          ],
-          "selling_points": [
-            {
-              "selling_point": "Esta parte va a ayudar a reducir esa presi\u00f3n que sientes al momento de sentarte en tu coxis",
-              "score": 9,
-              "explanation": "Highlights the ergonomic design feature that directly relieves tailbone pressure."
-            },
-            {
-              "selling_point": "Si se llega a ensuciar, se lo puedes quitar y lo puedes lavar",
-              "score": 8,
-              "explanation": "Emphasizes ease of cleaning with a removable, washable cover."
-            },
-            {
-              "selling_point": "Cuando sientes el coj\u00edn de asiento, no se te va a estar resbalando de un lado para otro",
-              "score": 8,
-              "explanation": "Mentions the anti-slip bottom feature for stability."
-            }
-          ],
-          "content_overview": "A person demonstrates a memory foam seat cushion with a cutout, explaining its benefits for tailbone and back pain, showing its removable cover and non-slip backing, and recommending it for any chair.",
-          "on_screen_text": "dolor en la coxis o la espalda al momento de estar sentada mucho tiempo?",
-          "product_visible_3s": true,
-          "product_screen_time_seconds": 34,
-          "tone": "educational",
-          "target_audience": "People who experience back or tailbone pain from sitting for long periods at work or home."
         }
       ],
       "total_found": 1102,
@@ -1819,11 +1893,11 @@
           "video_url": "https://tiktok.com/@christianjohnson2022/video/7706213352762051871",
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-          "view_count": 12825,
+          "view_count": 14297,
           "like_count": 30,
-          "gmv": 592.0,
-          "units_sold": 22,
-          "gmv_per_view": 0.0462,
+          "gmv": 715.0,
+          "units_sold": 25,
+          "gmv_per_view": 0.05,
           "hooks": [
             {
               "hook": "This is exactly what the girlies want for Christmas.",
@@ -2134,11 +2208,11 @@
           "video_url": "https://tiktok.com/@helinaye4/video/7704320208403451149",
           "product_id": "1730105130585657563",
           "product_name": "Everlasting Comfort 2.5L Top Fill Cooling Mist Humidifier - Low Noise Ultrasonic, Easy to Fill & Clean, Auto Shut-Off, 20hr Run Time, Corrosion-Resistant, 24V Plug-In, 24W Energy-Saving, High-Low Settings, Cleaning Kit Included, Humidifier for Bedroom",
-          "view_count": 501,
+          "view_count": 505,
           "like_count": 27,
           "gmv": 91.97,
           "units_sold": 3,
-          "gmv_per_view": 0.1836,
+          "gmv_per_view": 0.1821,
           "hooks": [
             {
               "hook": "\u12a8\u12da\u1205 \u1260\u134a\u1275 \u12a5\u1295\u12f0\u12f4\u1275 \u121e\u12ed\u1235\u1278\u122b\u12ed\u12dd\u12f5 \u12a0\u134d\u1295\u132b \u12a5\u1295\u12f0\u121a\u12eb\u12f0\u122d\u130d \u1208\u120d\u1306\u127d \u12a5\u1295\u12f4\u1275 \u12a5\u1295\u12f0\u121a\u1320\u1245\u121d \u1218\u1208\u12eb \u12a0\u134d\u1295\u132b\u127d\u1295 \u12e8\u121a\u12f0\u122d\u1245 \u12a8\u1206\u1290 \u12a5\u1295\u12f4\u1275 \u12a5\u1295\u12f0\u121a\u1320\u1245\u121d \u1290\u12cd \u12e8\u1290\u1308\u122d\u12b3\u127d\u1201\u1362",
@@ -2167,6 +2241,44 @@
         },
         {
           "rank": 10,
+          "title": "I always overthink what to get, and this faux fur blanket feels like such a cozy little surprise. It",
+          "handle": "aanaundercover",
+          "video_url": "https://tiktok.com/@aanaundercover/video/7717499449005657357",
+          "product_id": "1732777280888475867",
+          "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
+          "view_count": 2988,
+          "like_count": 11,
+          "gmv": 85.88,
+          "units_sold": 2,
+          "gmv_per_view": 0.0287,
+          "hooks": [
+            {
+              "hook": "Need a last minute gift idea for that person you still have no idea what to",
+              "score": 8,
+              "explanation": "Relatable gift-shopping problem opens the video directly."
+            }
+          ],
+          "selling_points": [
+            {
+              "selling_point": "This fox fur blanket has the perfect amount of fluff and bounce and it is so incredibly soft.",
+              "score": 8,
+              "explanation": "Soft, fluffy texture is the main selling point shown and described."
+            },
+            {
+              "selling_point": "Plus it's one of those gifts they'll actually use over and over again.",
+              "score": 6,
+              "explanation": "Positioned as a gift the recipient will use repeatedly."
+            }
+          ],
+          "content_overview": "The creator presents a cream faux fur throw blanket as a last-minute holiday gift. Close-up shots show its textured fluff and softness near a decorated Christmas tree. The video ends with a call to check the deal, with the link tagged.",
+          "on_screen_text": "",
+          "product_visible_3s": true,
+          "product_screen_time_seconds": 17,
+          "tone": "casual",
+          "target_audience": "Shoppers looking for affordable holiday gift ideas for friends or family."
+        },
+        {
+          "rank": 11,
           "title": "#ad Sombrilla multifuncional..#sombr\u00eda#umbrella #casa#home @UPPER ECHELON PRODUCTS ",
           "handle": "marielos_granados",
           "video_url": "https://tiktok.com/@marielos_granados/video/7693700292164046093",
@@ -2209,17 +2321,17 @@
           "target_audience": "Shoppers looking for a reliable, compact, and easy-to-use umbrella for rainy days."
         },
         {
-          "rank": 11,
+          "rank": 12,
           "title": "#cozygifts #softblankets #throwblanket #cloudfur ",
           "handle": "juliacvlogs",
           "video_url": "https://tiktok.com/@juliacvlogs/video/7716352558138199310",
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-          "view_count": 1609,
+          "view_count": 1625,
           "like_count": 2,
           "gmv": 82.25,
           "units_sold": 3,
-          "gmv_per_view": 0.0511,
+          "gmv_per_view": 0.0506,
           "hooks": [
             {
               "hook": "If you're looking for the perfect gift this year for the cozy girl in your life",
@@ -2252,7 +2364,7 @@
           "target_audience": "Shoppers looking for affordable, cozy holiday gifts for women and home decor buyers."
         },
         {
-          "rank": 12,
+          "rank": 13,
           "title": "#umbrella #tiktokshopfalldealsforyou #rainyday #rain #shopwithconfidence ",
           "handle": "sylviaapproved",
           "video_url": "https://tiktok.com/@sylviaapproved/video/7692131608479943967",
@@ -2295,7 +2407,7 @@
           "target_audience": "Commuters, drivers, and everyday shoppers looking for a durable, wind-resistant, and easy-to-use umbrella for rainy days."
         },
         {
-          "rank": 13,
+          "rank": 14,
           "title": "S\u00faper buena calidad \ud83d\udcaf\ud83e\udd0c\ud83c\udffb",
           "handle": "its.massielll",
           "video_url": "https://tiktok.com/@its.massielll/video/7693018427660733710",
@@ -2338,17 +2450,17 @@
           "target_audience": "Students, parents, and everyday shoppers looking for a compact, portable, and easy-to-use umbrella."
         },
         {
-          "rank": 14,
+          "rank": 15,
           "title": "#cloudfur #cozygifts #giftsforher #softblanket ",
           "handle": "juliacvlogs",
           "video_url": "https://tiktok.com/@juliacvlogs/video/7716564345756470541",
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-          "view_count": 1033,
+          "view_count": 1054,
           "like_count": 0,
           "gmv": 67.36,
           "units_sold": 2,
-          "gmv_per_view": 0.0652,
+          "gmv_per_view": 0.0639,
           "hooks": [
             {
               "hook": "Every book girl needs a designated reading spot and this is mine.",
@@ -2374,27 +2486,6 @@
           "product_screen_time_seconds": 16,
           "tone": "casual",
           "target_audience": "Shoppers looking for cozy home decor and blankets, especially readers and couch lounging enthusiasts."
-        },
-        {
-          "rank": 15,
-          "title": "Warning: Once you get under this blanket, your plans for the rest of the day may be canceled! \ud83d\ude02\u2601\ufe0f Th",
-          "handle": "np.shelleyfinds",
-          "video_url": "https://tiktok.com/@np.shelleyfinds/video/7718555221424721183",
-          "product_id": "1732777280888475867",
-          "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-          "view_count": 106,
-          "like_count": 8,
-          "gmv": 66.6,
-          "units_sold": 2,
-          "gmv_per_view": 0.6283,
-          "hooks": [],
-          "selling_points": [],
-          "content_overview": "A creator shows the CloudFur faux fur throw blanket with its packaging, draping it on a leather sofa and bed, and shows a person wrapped in it. Text overlays highlight luxury and cozy comfort, ending with color options and a cream throw in 50 by 60 inches. The video plays a holiday song in the background.",
-          "on_screen_text": "Cloud Fur Luxury Blanket Cozy in a blanket Pick your color Cream Stay warm, made for every... comfort, drape it over sofa, layer it on your bed, or keep it close for quiet moments at home",
-          "product_visible_3s": true,
-          "product_screen_time_seconds": 18,
-          "tone": "playful",
-          "target_audience": "Shoppers looking for cozy holiday gifts and home decor for couches and beds."
         }
       ],
       "total_found": 1704,

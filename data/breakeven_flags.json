@@ -1,8 +1,8 @@
 {
- "generated_on": "2026-12-18T07:02:51Z",
+ "generated_on": "2026-12-19T07:01:41Z",
  "window": "2026-12-07 to 2026-12-13",
  "source": "Google Sheets 1XozV2gPcRuSCECMa7FIF9ELmOH4icawplxL-FFH3dcI tab 'Break-even by Product'",
- "assumptions_generated_on": "2026-12-18T07:02:47Z",
+ "assumptions_generated_on": "2026-12-19T07:01:39Z",
  "assumptions": {
   "watch_band_pct": 15.0,
   "min_ad_spend": 200.0,
@@ -258,15 +258,15 @@
      "why": "no cost row in the cost model"
     }
    ],
-   "spend": 275.45,
+   "spend": 267.82,
    "revenue": 206.97,
    "orders": 3,
-   "roi": 0.751,
+   "roi": 0.773,
    "roas_target": 3.0,
    "be_roas": 2.0,
    "pause_below_roas": 1.7,
    "margin_ad_pct": 50.0,
-   "cm3_after_ads": -171.96,
+   "cm3_after_ads": -164.33,
    "status": "ENABLE",
    "flag": "Pause",
    "action": "Raise the return target to at least 2.0x (break-even), or pause and move the budget to a campaign above break-even.",
@@ -284,7 +284,7 @@
    "sku_coverage": {
     "skus_total": 5,
     "skus_mapped": 0,
-    "units_total": 54,
+    "units_total": 61,
     "units_covered": 0,
     "pct_units_covered": 0.0
    },
@@ -292,43 +292,43 @@
     {
      "sku_id": "1732777295697252571",
      "name": "Saddle Sun",
-     "units": 8,
+     "units": 5,
      "price": 69.0,
      "why": "no cost row in the cost model"
     },
     {
      "sku_id": "1732777321793818843",
      "name": "Starlight",
-     "units": 12,
+     "units": 15,
      "price": 69.0,
      "why": "no cost row in the cost model"
     },
     {
      "sku_id": "1732777295697055963",
      "name": "Moon Dust",
-     "units": 8,
+     "units": 11,
      "price": 69.0,
      "why": "no cost row in the cost model"
     },
     {
      "sku_id": "1732777295697187035",
      "name": "Mesa Rose",
-     "units": 12,
+     "units": 15,
      "price": 69.0,
      "why": "no cost row in the cost model"
     },
     {
      "sku_id": "1732777295697121499",
      "name": "Canyon Blue",
-     "units": 14,
+     "units": 15,
      "price": 69.0,
      "why": "no cost row in the cost model"
     }
    ],
-   "spend": 1793.01,
-   "revenue": 2600.0,
-   "orders": 48,
-   "roi": 1.45,
+   "spend": 2001.97,
+   "revenue": 3150.2,
+   "orders": 60,
+   "roi": 1.574,
    "roas_target": 2.0,
    "be_roas": null,
    "pause_below_roas": null,
@@ -340,7 +340,7 @@
    "target_is_below_break_even": null
   }
  ],
- "live_window": "2026-12-12 to 2026-12-18",
+ "live_window": "2026-12-13 to 2026-12-19",
  "products": [
   {
    "product": "Clear Rear Bidet",
@@ -496,8 +496,8 @@
   "week_cm3_total": -31.38,
   "live_campaigns_judged": 2,
   "live_pause": 1,
-  "live_cm3_after_ads_total": -171.96,
-  "live_spend_total": 2068.46
+  "live_cm3_after_ads_total": -164.33,
+  "live_spend_total": 2269.79
  },
  "privacy_note": "Per-product COGS, MCF and storage are withheld from this file: it is published on a public URL. The full cost stack stays in breakeven_flags_full.json."
 }
