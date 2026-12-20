@@ -1,7 +1,7 @@
 {
   "_provenance": {
     "source": "Cruva REST /shop/stats + /ads/campaigns (in-progress week, live read)",
-    "pulled_at": "2026-12-20T07:01:27.785909+00:00"
+    "pulled_at": "2026-12-20T07:25:27.844641+00:00"
   },
   "week_range": "2026-12-14 to 2026-12-20",
   "values": {
@@ -14,13 +14,13 @@
     "distinct_creators": 293,
     "video_views": 172843,
     "live_gmv": 0.0,
-    "dms_sent": 190,
+    "dms_sent": 191,
     "sample_requests": 353,
     "samples_approved": 54,
-    "lives_posted": 190,
-    "gmv_max_revenue": 3936.7499999999995,
-    "gmv_max_spend": 2450.9,
-    "gmv_max_roas": 1.606
+    "lives_posted": 197,
+    "gmv_max_revenue": 4555.26,
+    "gmv_max_spend": 2684.1299999999997,
+    "gmv_max_roas": 1.697
   },
   "stale": false,
   "last_error": null
