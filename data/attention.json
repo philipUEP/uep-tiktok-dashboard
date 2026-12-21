@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-20T07:20:00+00:00",
+  "updated_at": "2026-12-21T07:20:00+00:00",
   "items": [
     {
-      "metric": "LIVE GMV",
-      "current": 0.0,
-      "prior": 158.58,
-      "pct": -100.0,
-      "direction": "down",
-      "effect": "In progress Dec 14 to Dec 20 produced zero live GMV from 197 streams against 158.58 from 59 streams last week.",
-      "action": "Book 3 to 5 scheduled CloudFur live streams before Dec 25 and review why 197 organic streams converted nothing."
-    },
-    {
       "metric": "DMs sent",
-      "current": 190,
+      "current": 212,
       "prior": 560,
-      "pct": -66.1,
+      "pct": -62.1,
       "direction": "down",
-      "effect": "Reply rate rose to 24.74% from 6.61% on 66.1% fewer sends, so outbound reach is now the limit on new sample requests.",
-      "action": "Raise DM volume back to at least 400 per week while holding the targeting that produced the 24.74% reply rate."
+      "effect": "Replies rose to 54 (25.47% reply rate) on 62.1% fewer sends, so outbound reach is now the limit on new sample requests.",
+      "action": "Restore DM volume to at least 500 per week and reconcile the send count against the sending tool."
     },
     {
-      "metric": "Sample requests",
-      "current": 353,
-      "prior": 742,
-      "pct": -52.4,
+      "metric": "LIVE GMV",
+      "current": 70.04,
+      "prior": 158.58,
+      "pct": -55.8,
       "direction": "down",
-      "effect": "Requests fell with DM volume, so samples delivered should drop after the 349 already delivered work through.",
-      "action": "Lift DM volume and clear the 268 To Review queue before the Dec 26 expiry so approved requests ship."
+      "effect": "Live delivered 0.9% of GMV for the week and lives.json records 0.00 across 187 streams, so live is negligible and unowned.",
+      "action": "Schedule 3 to 5 hosted CloudFur live streams before Dec 25 with a named host."
+    },
+    {
+      "metric": "Samples shipped",
+      "current": 184,
+      "prior": 379,
+      "pct": -51.5,
+      "direction": "down",
+      "effect": "Shipped samples feed video output 2 to 3 weeks out, so affiliate GMV softens around Jan 3 to Jan 10 unless shipments recover now.",
+      "action": "Clear the To Review queue in one batch today so approved requests ship before the Dec 27 and Dec 28 expiry."
     },
     {
       "metric": "Collab invites",
@@ -34,26 +34,26 @@
       "prior": 0,
       "pct": 0.0,
       "direction": "down",
-      "effect": "No collab invites for a third straight week leaves affiliate, 38.6% of GMV, dependent on DM outbound alone.",
-      "action": "Restart Target Collaboration invites under the 250 A-List Creators task due 2026-12-31, starting with the 47 creators who replied this week."
+      "effect": "Four consecutive weeks at zero leaves affiliate, 42.0% of GMV, dependent on DM outbound alone.",
+      "action": "Restart Target Collaboration invites under the 250 A-List Creators task due 2026-12-31, starting with the 54 creators who replied this week."
     },
     {
       "metric": "Holiday Haul_Elevate ROAS",
-      "current": 0.716,
-      "prior": 1.148,
-      "pct": -37.6,
+      "current": 0.525,
+      "prior": 0.716,
+      "pct": -26.7,
       "direction": "down",
-      "effect": "The campaign returned 227.96 on 318.30 spend, 0.716 against a 3.0 target, and reads 0.781 in the in-progress week.",
-      "action": "Pause Holiday Haul_Elevate until it clears 1.5 ROAS and leave the budget with the Cloudfur autopilot at 1.706."
+      "effect": "The campaign returned 206.97 on 394.03 spend, an ad loss of 187.06, under breakeven and below its 0.716 prior week.",
+      "action": "Pause Holiday Haul_Elevate and move its 394.03 weekly spend to the Cloudfur autopilot at 2.016 ROAS."
     },
     {
       "metric": "Samples in To Review",
-      "current": 268,
-      "prior": 248,
-      "pct": 8.1,
+      "current": 274,
+      "prior": 268,
+      "pct": 2.2,
       "direction": "up",
-      "effect": "268 of 300 open requests sit in To Review with expiry on Dec 25 to Dec 27, so unapproved requests expire unshipped.",
-      "action": "Approve in one batch starting with the 50 sampled requests, where 29 clear post_rate 85% or more and gpm 15 or more, and reject the rest before Dec 26."
+      "effect": "274 of 300 open requests sit 91.3% unapproved, with expiry on Dec 27 and Dec 28, so most will expire unshipped.",
+      "action": "Approve today at post_rate 90% or more and gpm 20 or more (sampled medians 90.3% and 22.92) and reject the rest."
     }
   ]
 }
