@@ -1,8 +1,8 @@
 {
- "generated_on": "2026-12-20T07:01:46Z",
- "window": "2026-12-07 to 2026-12-13",
+ "generated_on": "2026-12-21T07:02:43Z",
+ "window": "2026-12-14 to 2026-12-20",
  "source": "Google Sheets 1XozV2gPcRuSCECMa7FIF9ELmOH4icawplxL-FFH3dcI tab 'Break-even by Product'",
- "assumptions_generated_on": "2026-12-20T07:01:44Z",
+ "assumptions_generated_on": "2026-12-21T07:02:37Z",
  "assumptions": {
   "watch_band_pct": 15.0,
   "min_ad_spend": 200.0,
@@ -11,74 +11,6 @@
   "smart_promo_fee_pct": 3.0
  },
  "campaigns": [
-  {
-   "campaign": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
-   "campaign_id": "1884040869610658",
-   "product": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-   "matched": true,
-   "be_basis": "unpriced SKUs: no SKU under this product has a break-even row yet",
-   "product_ids": [
-    "1732777280888475867"
-   ],
-   "sku_coverage": {
-    "skus_total": 5,
-    "skus_mapped": 0,
-    "units_total": 18,
-    "units_covered": 0,
-    "pct_units_covered": 0.0
-   },
-   "unmapped_skus": [
-    {
-     "sku_id": "1732777295697252571",
-     "name": "Saddle Sun",
-     "units": 5,
-     "price": 69.0,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732777321793818843",
-     "name": "Starlight",
-     "units": 0,
-     "price": 69.0,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732777295697055963",
-     "name": "Moon Dust",
-     "units": 2,
-     "price": 69.0,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732777295697187035",
-     "name": "Mesa Rose",
-     "units": 4,
-     "price": 69.0,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732777295697121499",
-     "name": "Canyon Blue",
-     "units": 7,
-     "price": 69.0,
-     "why": "no cost row in the cost model"
-    }
-   ],
-   "spend": 1037.13,
-   "revenue": 719.8,
-   "orders": 13,
-   "roi": 0.694,
-   "roas_target": 2.0,
-   "be_roas": null,
-   "pause_below_roas": null,
-   "margin_ad_pct": null,
-   "cm3_after_ads": null,
-   "status": "ENABLE",
-   "flag": "Pause",
-   "action": "ROAS is under 1.0x, so the spend exceeds the revenue it returns before any product cost. Pause it now, or raise the target above 1.0x at minimum. P&L row for CloudFur (TikTok exclusive) has no COGS/MCF yet, so the true break-even cannot be set; fix that row and re-run.",
-   "target_is_below_break_even": null,
-   "product_margin_ad_pct": null
-  },
   {
    "campaign": "Holiday Haul_Elevate_12-01-2026",
    "campaign_id": "1883303012592753",
@@ -91,7 +23,7 @@
    "sku_coverage": {
     "skus_total": 9,
     "skus_mapped": 0,
-    "units_total": 4,
+    "units_total": 3,
     "units_covered": 0,
     "pct_units_covered": 0.0
    },
@@ -106,14 +38,14 @@
     {
      "sku_id": "1732604751738278107",
      "name": "Seat \u00b7 Closed-U",
-     "units": 1,
+     "units": 0,
      "price": 49.99,
      "why": "no cost row in the cost model"
     },
     {
      "sku_id": "1732604751738409179",
      "name": "Back \u00b7 Winged",
-     "units": 1,
+     "units": 0,
      "price": 49.99,
      "why": "no cost row in the cost model"
     },
@@ -134,7 +66,7 @@
     {
      "sku_id": "1732843324499595483",
      "name": "Set \u00b7 Closed-U+Bubble",
-     "units": 1,
+     "units": 2,
      "price": 89.99,
      "why": "no cost row in the cost model"
     },
@@ -160,20 +92,88 @@
      "why": "no cost row in the cost model"
     }
    ],
-   "spend": 318.3,
-   "revenue": 227.96,
-   "orders": 4,
-   "roi": 0.716,
+   "spend": 394.03,
+   "revenue": 206.97,
+   "orders": 3,
+   "roi": 0.525,
    "roas_target": 3.0,
    "be_roas": 2.0,
    "pause_below_roas": 1.7,
    "margin_ad_pct": 50.0,
-   "cm3_after_ads": -204.32,
+   "cm3_after_ads": -290.54,
    "status": "ENABLE",
    "flag": "Pause",
    "action": "Raise the return target to at least 2.0x (break-even), or pause and move the budget to a campaign above break-even.",
    "target_is_below_break_even": false,
    "product_margin_ad_pct": 50.0
+  },
+  {
+   "campaign": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
+   "campaign_id": "1884040869610658",
+   "product": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
+   "matched": true,
+   "be_basis": "unpriced SKUs: no SKU under this product has a break-even row yet",
+   "product_ids": [
+    "1732777280888475867"
+   ],
+   "sku_coverage": {
+    "skus_total": 5,
+    "skus_mapped": 0,
+    "units_total": 140,
+    "units_covered": 0,
+    "pct_units_covered": 0.0
+   },
+   "unmapped_skus": [
+    {
+     "sku_id": "1732777295697252571",
+     "name": "Saddle Sun",
+     "units": 10,
+     "price": 69.0,
+     "why": "no cost row in the cost model"
+    },
+    {
+     "sku_id": "1732777321793818843",
+     "name": "Starlight",
+     "units": 39,
+     "price": 69.0,
+     "why": "no cost row in the cost model"
+    },
+    {
+     "sku_id": "1732777295697055963",
+     "name": "Moon Dust",
+     "units": 28,
+     "price": 69.0,
+     "why": "no cost row in the cost model"
+    },
+    {
+     "sku_id": "1732777295697187035",
+     "name": "Mesa Rose",
+     "units": 25,
+     "price": 69.0,
+     "why": "no cost row in the cost model"
+    },
+    {
+     "sku_id": "1732777295697121499",
+     "name": "Canyon Blue",
+     "units": 38,
+     "price": 69.0,
+     "why": "no cost row in the cost model"
+    }
+   ],
+   "spend": 3518.66,
+   "revenue": 7094.69,
+   "orders": 136,
+   "roi": 2.016,
+   "roas_target": 2.0,
+   "be_roas": null,
+   "pause_below_roas": null,
+   "margin_ad_pct": null,
+   "cm3_after_ads": null,
+   "status": "ENABLE",
+   "flag": "No break-even",
+   "action": "Needs a break-even row before it can be judged: the P&L row for CloudFur (TikTok exclusive) has no COGS/MCF yet.",
+   "target_is_below_break_even": null,
+   "product_margin_ad_pct": null
   }
  ],
  "live_campaigns": [
@@ -258,15 +258,15 @@
      "why": "no cost row in the cost model"
     }
    ],
-   "spend": 265.02,
+   "spend": 353.13,
    "revenue": 206.97,
    "orders": 3,
-   "roi": 0.781,
+   "roi": 0.586,
    "roas_target": 3.0,
    "be_roas": 2.0,
    "pause_below_roas": 1.7,
    "margin_ad_pct": 50.0,
-   "cm3_after_ads": -161.53,
+   "cm3_after_ads": -249.64,
    "status": "ENABLE",
    "flag": "Pause",
    "action": "Raise the return target to at least 2.0x (break-even), or pause and move the budget to a campaign above break-even.",
@@ -284,7 +284,7 @@
    "sku_coverage": {
     "skus_total": 5,
     "skus_mapped": 0,
-    "units_total": 85,
+    "units_total": 121,
     "units_covered": 0,
     "pct_units_covered": 0.0
    },
@@ -292,43 +292,43 @@
     {
      "sku_id": "1732777295697252571",
      "name": "Saddle Sun",
-     "units": 5,
+     "units": 8,
      "price": 69.0,
      "why": "no cost row in the cost model"
     },
     {
      "sku_id": "1732777321793818843",
      "name": "Starlight",
-     "units": 26,
+     "units": 31,
      "price": 69.0,
      "why": "no cost row in the cost model"
     },
     {
      "sku_id": "1732777295697055963",
      "name": "Moon Dust",
-     "units": 15,
+     "units": 27,
      "price": 69.0,
      "why": "no cost row in the cost model"
     },
     {
      "sku_id": "1732777295697187035",
      "name": "Mesa Rose",
-     "units": 16,
+     "units": 21,
      "price": 69.0,
      "why": "no cost row in the cost model"
     },
     {
      "sku_id": "1732777295697121499",
      "name": "Canyon Blue",
-     "units": 23,
+     "units": 34,
      "price": 69.0,
      "why": "no cost row in the cost model"
     }
    ],
-   "spend": 2185.88,
-   "revenue": 3729.78,
-   "orders": 71,
-   "roi": 1.706,
+   "spend": 2826.06,
+   "revenue": 6165.29,
+   "orders": 119,
+   "roi": 2.182,
    "roas_target": 2.0,
    "be_roas": null,
    "pause_below_roas": null,
@@ -340,7 +340,7 @@
    "target_is_below_break_even": null
   }
  ],
- "live_window": "2026-12-14 to 2026-12-20",
+ "live_window": "2026-12-15 to 2026-12-21",
  "products": [
   {
    "product": "Clear Rear Bidet",
@@ -349,11 +349,11 @@
    "variants": 3,
    "price": 34.99,
    "units": 9,
-   "gmv": 444.31,
+   "gmv": 433.53,
    "units_ad": 0,
    "ads_spend": 0,
    "ads_revenue": 0,
-   "organic_revenue": 444.31,
+   "organic_revenue": 433.53,
    "cm3": 6.12,
    "cm3_per_unit": 0.68,
    "margin_ad_pct": 17.0,
@@ -369,13 +369,13 @@
    "input_needed": false,
    "variants": 2,
    "price": 21.99,
-   "units": 8,
-   "gmv": 190.83,
+   "units": 7,
+   "gmv": 165.53,
    "units_ad": 0,
    "ads_spend": 0,
    "ads_revenue": 0,
-   "organic_revenue": 190.83,
-   "cm3": 38.4,
+   "organic_revenue": 165.53,
+   "cm3": 33.6,
    "cm3_per_unit": 4.8,
    "margin_ad_pct": 26.8,
    "be_roas_ad": 3.7,
@@ -390,13 +390,13 @@
    "input_needed": false,
    "variants": 3,
    "price": 51.99,
-   "units": 4,
-   "gmv": 111.12,
+   "units": 5,
+   "gmv": 163.63,
    "units_ad": 0,
    "ads_spend": 0,
    "ads_revenue": 0,
-   "organic_revenue": 111.12,
-   "cm3": 86.12,
+   "organic_revenue": 163.63,
+   "cm3": 107.65,
    "cm3_per_unit": 21.53,
    "margin_ad_pct": 45.4,
    "be_roas_ad": 2.2,
@@ -411,14 +411,14 @@
    "input_needed": false,
    "variants": 1,
    "price": 59.99,
-   "units": 4,
-   "gmv": 194.4,
-   "units_ad": 4,
-   "ads_spend": 318.3,
-   "ads_revenue": 227.96,
+   "units": 3,
+   "gmv": 180.13,
+   "units_ad": 3,
+   "ads_spend": 394.03,
+   "ads_revenue": 206.97,
    "organic_revenue": 0.0,
-   "cm3": -198.26,
-   "cm3_per_unit": -49.56,
+   "cm3": -304.0,
+   "cm3_per_unit": -101.33,
    "margin_ad_pct": 50.0,
    "be_roas_ad": 2.0,
    "pause_below_roas": 1.7,
@@ -432,13 +432,13 @@
    "input_needed": false,
    "variants": 1,
    "price": 39.99,
-   "units": 3,
-   "gmv": 120.74,
+   "units": 2,
+   "gmv": 127.77,
    "units_ad": 0,
    "ads_spend": 0,
    "ads_revenue": 0,
-   "organic_revenue": 120.74,
-   "cm3": 36.24,
+   "organic_revenue": 127.77,
+   "cm3": 24.16,
    "cm3_per_unit": 12.08,
    "margin_ad_pct": 40.2,
    "be_roas_ad": 2.5,
@@ -452,11 +452,11 @@
    "seller_sku": "TBD",
    "input_needed": true,
    "variants": 1,
-   "gmv": 639.3,
-   "units": 18,
-   "ads_spend": 1037.13,
-   "ads_revenue": 719.8,
-   "units_ad": 13,
+   "gmv": 4099.99,
+   "units": 140,
+   "ads_spend": 3518.66,
+   "ads_revenue": 7094.69,
+   "units_ad": 136,
    "cm3": null,
    "cm3_per_unit": null,
    "margin_ad_pct": null,
@@ -470,8 +470,8 @@
    "seller_sku": "TBD",
    "input_needed": true,
    "variants": 1,
-   "gmv": 11.75,
-   "units": 1,
+   "gmv": 0.0,
+   "units": 0,
    "ads_spend": 0,
    "ads_revenue": 0,
    "units_ad": 0,
@@ -486,18 +486,18 @@
  ],
  "summary": {
   "campaigns_judged": 2,
-  "pause": 2,
+  "pause": 1,
   "watch": 0,
   "keep": 0,
-  "no_break_even": 0,
-  "cm3_after_ads_total": -204.32,
+  "no_break_even": 1,
+  "cm3_after_ads_total": -290.54,
   "target_below_break_even": 0,
   "products_missing_inputs": 2,
-  "week_cm3_total": -31.38,
+  "week_cm3_total": -132.47,
   "live_campaigns_judged": 2,
   "live_pause": 1,
-  "live_cm3_after_ads_total": -161.53,
-  "live_spend_total": 2450.9
+  "live_cm3_after_ads_total": -249.64,
+  "live_spend_total": 3179.19
  },
  "privacy_note": "Per-product COGS, MCF and storage are withheld from this file: it is published on a public URL. The full cost stack stays in breakeven_flags_full.json."
 }

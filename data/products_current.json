@@ -1,234 +1,179 @@
 {
   "_provenance": {
     "source": "Cruva REST API /timeseries/products",
-    "pulled_on": "2026-12-20"
+    "pulled_on": "2026-12-21"
   },
   "periods": {
     "week": {
       "products": [
         {
-          "product_id": "1729385798535319771",
-          "product_name": "Everlasting Comfort Luxury Memory Foam Tub Bath Pillow for Adults - 14.56\"l x 15.35\"w, Cover Included, 4-Cup Secure Suction Cups, Airflow Encouragement Mesh, Advanced Upper Body Support, Quick-Dry, Durable Selfcare Bathroom Gadget",
-          "price": 29.99,
-          "total_gmv": 1643.72,
-          "affiliate_gmv": 193.03,
-          "video_gmv": 163.11,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 1494.6,
-          "units_sold": 58
-        },
-        {
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
           "price": 69.0,
-          "total_gmv": 639.3,
-          "affiliate_gmv": 531.24,
-          "video_gmv": 372.66,
-          "live_gmv": 158.58,
-          "shop_tab_gmv": 83.84,
-          "units_sold": 18
+          "total_gmv": 4099.99,
+          "affiliate_gmv": 3601.86,
+          "video_gmv": 3436.94,
+          "live_gmv": 70.04,
+          "shop_tab_gmv": 951.39,
+          "units_sold": 140
+        },
+        {
+          "product_id": "1729385798535319771",
+          "product_name": "Everlasting Comfort Luxury Memory Foam Tub Bath Pillow for Adults - 14.56\"l x 15.35\"w, Cover Included, 4-Cup Secure Suction Cups, Airflow Encouragement Mesh, Advanced Upper Body Support, Quick-Dry, Durable Selfcare Bathroom Gadget",
+          "price": 29.99,
+          "total_gmv": 1906.08,
+          "affiliate_gmv": 149.95,
+          "video_gmv": 59.98,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 1705.15,
+          "units_sold": 65
         },
         {
           "product_id": "1729385884864975067",
           "product_name": "Clear Rear Ultra-Slim Bidet Attachment for Toilet - Non-Electric Dual Retractable Self-Cleaning Nozzles, Fresh Water Sprayer, Adjustable Water Pressure, Front & Rear Wash, No-Tool 15 Minute Install, Fits Most Toilets",
           "price": 79.99,
-          "total_gmv": 444.31,
-          "affiliate_gmv": 99.98,
-          "video_gmv": 49.99,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 444.31,
+          "total_gmv": 433.53,
+          "affiliate_gmv": 383.54,
+          "video_gmv": 238.57,
+          "live_gmv": 144.97,
+          "shop_tab_gmv": 142.47,
           "units_sold": 9
-        },
-        {
-          "product_id": "1730129060140454107",
-          "product_name": "Convection Boot Dryer for Work Boots Fanless Feature to Reduce Odor Silent Boot Warmer, Energy-Efficient Shoe Dryer",
-          "price": 49.99,
-          "total_gmv": 249.95,
-          "affiliate_gmv": 99.98,
-          "video_gmv": 99.98,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 249.95,
-          "units_sold": 5
-        },
-        {
-          "product_id": "1732530411400171739",
-          "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Elevate Memory Foam Seat Cushion & Lumbar Support, Contoured Design, Non-Slip, for Office, Car & Gaming Chairs",
-          "price": 109.99,
-          "total_gmv": 194.4,
-          "affiliate_gmv": 0.0,
-          "video_gmv": 0.0,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 194.4,
-          "units_sold": 4
-        },
-        {
-          "product_id": "1730105130585657563",
-          "product_name": "Everlasting Comfort 2.5L Top Fill Cooling Mist Humidifier - Low Noise Ultrasonic, Easy to Fill & Clean, Auto Shut-Off, 20hr Run Time, Corrosion-Resistant, 24V Plug-In, 24W Energy-Saving, High-Low Settings, Cleaning Kit Included, Humidifier for Bedroom",
-          "price": 33.99,
-          "total_gmv": 191.54,
-          "affiliate_gmv": 191.54,
-          "video_gmv": 191.54,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 65.58,
-          "units_sold": 6
-        },
-        {
-          "product_id": "1729391862339113179",
-          "product_name": "\u3010Holiday Deal\u3011Flux Phenom Magnetic Screen Door (38x82 in), Hands-Free Automatic Self-Closing, 52 Magnets, No-Drill Install, for Patios & Porches, Apartments, RVs",
-          "price": 27.99,
-          "total_gmv": 190.83,
-          "affiliate_gmv": 166.84,
-          "video_gmv": 143.67,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 71.15,
-          "units_sold": 8
         },
         {
           "product_id": "1729391862019821787",
           "product_name": "Heavy-Duty Boot and Glove Dryer Powerful Fast Drying Machine with 4 Extendable Removable Tubes, Fanless Quiet Operation, Automatic Drying Mode, 180-Min Auto Timer, 23.62\" D x 13.58\" W x 16.34\" H, 120V 250W Home Shoe Dryer for Sneakers",
           "price": 89.99,
-          "total_gmv": 157.73,
-          "affiliate_gmv": 77.74,
-          "video_gmv": 77.74,
+          "total_gmv": 322.28,
+          "affiliate_gmv": 156.3,
+          "video_gmv": 156.3,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 157.73,
-          "units_sold": 2
+          "shop_tab_gmv": 245.97,
+          "units_sold": 4
         },
         {
-          "product_id": "1732604928188453083",
-          "product_name": "Everlasting Comfort Travel Neck Pillow - Neck Support Pillow for Travel Rest Needs",
-          "price": 53.99,
-          "total_gmv": 130.92,
-          "affiliate_gmv": 90.43,
-          "video_gmv": 90.43,
+          "product_id": "1732530411400171739",
+          "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Elevate Memory Foam Seat Cushion & Lumbar Support, Contoured Design, Non-Slip, for Office, Car & Gaming Chairs",
+          "price": 109.99,
+          "total_gmv": 180.13,
+          "affiliate_gmv": 0.0,
+          "video_gmv": 0.0,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 36.44,
+          "shop_tab_gmv": 119.42,
           "units_sold": 3
         },
         {
-          "product_id": "1729394250782118107",
-          "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Memory Foam Seat Cushion, U-Shaped Cutout, Non-Slip, for Office, Car & Airplane Seats",
-          "price": 79.99,
-          "total_gmv": 120.74,
-          "affiliate_gmv": 39.99,
-          "video_gmv": 39.99,
+          "product_id": "1729391862339113179",
+          "product_name": "\u3010Holiday Deal\u3011Flux Phenom Magnetic Screen Door (38x82 in), Hands-Free Automatic Self-Closing, 52 Magnets, No-Drill Install, for Patios & Porches, Apartments, RVs",
+          "price": 27.99,
+          "total_gmv": 165.53,
+          "affiliate_gmv": 93.56,
+          "video_gmv": 93.56,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 80.75,
-          "units_sold": 3
-        },
-        {
-          "product_id": "1729388475149750491",
-          "product_name": "Everlasting Comfort Queen US Standard Knitted Cooling Blanket (60x80in) - Breathable Cold Blanket, Japanese Ice Fabric Bamboo Blend, Wash-Safe Softness, Double-Sided Reversible with Icy-Cool Side, Lightweight Solid Bedding for Hot Sleepers",
-          "price": 39.99,
-          "total_gmv": 118.06,
-          "affiliate_gmv": 118.06,
-          "video_gmv": 118.06,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 118.06,
-          "units_sold": 3
+          "shop_tab_gmv": 45.58,
+          "units_sold": 7
         },
         {
           "product_id": "1732530504119718107",
           "product_name": "\u3010Holiday Deal\u3011Repel Travel Umbrella, 100MPH Windproof Tested, 9-Rib Fiberglass, Auto Open/Close, Lightweight for Commute & Travel",
           "price": 69.99,
-          "total_gmv": 111.12,
-          "affiliate_gmv": 57.14,
-          "video_gmv": 57.14,
+          "total_gmv": 163.63,
+          "affiliate_gmv": 45.66,
+          "video_gmv": 45.66,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 53.64,
-          "units_sold": 4
-        },
-        {
-          "product_id": "1730130752085856475",
-          "product_name": "Everlasting Comfort Contour Support Lumbar Pillow - Durable Memory Foam, Breathable Airy Mesh Cover, Adjustable Back Rest Straps, Removable Machine Wash Cover, Posture Aid, Body Alignment, Low Back Pain Relief, Back Health Solution for Office, Car",
-          "price": 43.99,
-          "total_gmv": 108.15,
-          "affiliate_gmv": 0.0,
-          "video_gmv": 0.0,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 68.16,
-          "units_sold": 3
+          "shop_tab_gmv": 47.98,
+          "units_sold": 5
         },
         {
           "product_id": "1730129811577671899",
           "product_name": "Household Shoe Dryer - New Freestanding Shoe Dryer, 4-Tube 120V Heavy-Duty Vented Boot Warmer, 0 to 180 Min Timer Control, 2-Pair Capacity, Express 2-Hour Fast Drying, Quiet Operation, Safe for Rubber Fleece Leather, 14.57\"d x 6.89\"w x 11.81\"h",
           "price": 74.99,
-          "total_gmv": 66.41,
+          "total_gmv": 134.52,
           "affiliate_gmv": 0.0,
           "video_gmv": 0.0,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 66.41,
-          "units_sold": 1
+          "shop_tab_gmv": 69.74,
+          "units_sold": 2
+        },
+        {
+          "product_id": "1729394250782118107",
+          "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Memory Foam Seat Cushion, U-Shaped Cutout, Non-Slip, for Office, Car & Airplane Seats",
+          "price": 79.99,
+          "total_gmv": 127.77,
+          "affiliate_gmv": 0.0,
+          "video_gmv": 0.0,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 47.78,
+          "units_sold": 2
+        },
+        {
+          "product_id": "1729391868219986139",
+          "product_name": "Everlasting Comfort Orthopedic Memory Foam Knee Pillow - Sleep Support Leg Positioner Pillow, Ergonomic Curved Contour, Pure Foam Support, Adjustable Strap, Side Sleepers Pain Relief, Hip & Spine Alignment, 33db Ear Plugs, Lifetime Replacement Guarantee,",
+          "price": 43.99,
+          "total_gmv": 72.28,
+          "affiliate_gmv": 0.0,
+          "video_gmv": 0.0,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 72.28,
+          "units_sold": 2
         },
         {
           "product_id": "1729385798632640731",
           "product_name": "Under Door Draft Stopper - Blocks Sound, Light, Drafts, and Odors, Year Round Energy Cost Saver",
           "price": 29.99,
-          "total_gmv": 49.97,
-          "affiliate_gmv": 19.99,
-          "video_gmv": 19.99,
+          "total_gmv": 69.96,
+          "affiliate_gmv": 59.97,
+          "video_gmv": 59.97,
           "live_gmv": 0.0,
           "shop_tab_gmv": 39.98,
-          "units_sold": 3
+          "units_sold": 6
         },
         {
-          "product_id": "1729385884834369755",
-          "product_name": "Lead-Free Crystal Glass Wine Decanter - Le Chateau Hand Blown, 2.2 lbs, 10 in, Easy-Pour Slanted Spout, Wide Body for Aroma Opening, Fits 750ml Standard Bottles, Home Bar Accessories, Elegant Table Accent, Perfect Gift for Dads for All Occasions",
-          "price": 59.99,
-          "total_gmv": 40.49,
-          "affiliate_gmv": 40.49,
-          "video_gmv": 40.49,
+          "product_id": "1730105130585657563",
+          "product_name": "Everlasting Comfort 2.5L Top Fill Cooling Mist Humidifier - Low Noise Ultrasonic, Easy to Fill & Clean, Auto Shut-Off, 20hr Run Time, Corrosion-Resistant, 24V Plug-In, 24W Energy-Saving, High-Low Settings, Cleaning Kit Included, Humidifier for Bedroom",
+          "price": 33.99,
+          "total_gmv": 62.88,
+          "affiliate_gmv": 28.89,
+          "video_gmv": 28.89,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 33.99,
+          "units_sold": 2
+        },
+        {
+          "product_id": "1730129060140454107",
+          "product_name": "Convection Boot Dryer for Work Boots Fanless Feature to Reduce Odor Silent Boot Warmer, Energy-Efficient Shoe Dryer",
+          "price": 49.99,
+          "total_gmv": 49.99,
+          "affiliate_gmv": 49.99,
+          "video_gmv": 49.99,
           "live_gmv": 0.0,
           "shop_tab_gmv": 0.0,
           "units_sold": 1
         },
         {
-          "product_id": "1729385810739499227",
-          "product_name": "Everlasting Comfort Cozy Throw Blanket - 50\" x 65\" Double-Sided Animal Print & Solid, Fluffy Blankets with Long Thick Plush Warmth, Durable, Machine Washable, Dryer Safe, Fade-Stain Resistant, Aesthetic Room Plush Home Decor",
+          "product_id": "1729385798566514907",
+          "product_name": "Everlasting Comfort Maternity Half Moon Supportive Bolster Pillow - 100% Pure Foam with Memory Foam Cushioning - Ergonomic Orthopedic Curved Design - 21in L x 7.9in W x 4.5in H - Soft Breathable Air Layer Cover - Backrest - Lifetime Replacement Guarantee",
           "price": 29.99,
           "total_gmv": 29.99,
           "affiliate_gmv": 0.0,
           "video_gmv": 0.0,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 29.99,
+          "shop_tab_gmv": 0.0,
           "units_sold": 1
         },
         {
-          "product_id": "1729388554561294555",
-          "product_name": "Everlasting Comfort Sturdy Outdoor Picnic Blanket - 97\"x85\" Extra Large (5-8 People), Portable, Washable, Quick-Dry, Waterproof, Sandproof, Fast Pack-Go, Reusable - W/Carrying Bag, Travel Clip, 4 Stakes - For Beach,Camping - Sports & Outdoor Picnicware, E",
+          "product_id": "1729385809950380251",
+          "product_name": "Everlasting Comfort Chair Arm Pad Cover - Premium Memory Foam-Cooling Gel, Contoured, Machine Washable Breathable Mesh, Double-Sided Fasteners, 9.5x3x1.5in, All Seasons, Desk/Gaming Universal Fit, Improves Posture, Eliminates Fatigue, Modern Solid",
           "price": 23.99,
-          "total_gmv": 17.99,
-          "affiliate_gmv": 17.99,
-          "video_gmv": 17.99,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 17.99,
-          "units_sold": 1
-        },
-        {
-          "product_id": "1729387976535412955",
-          "product_name": "Everlasting Comfort 100% Waterproof Polyester Mattress Protector - Zippered Smooth Cover, Bed Bug Shield, 360\u00b0 Hold, Blocks Dust, Hypoallergenic, Cooling Soft Breathable Dual-Layer Fabric, Ideal for Dorm Rooms, Enables Smooth Sleep",
-          "price": 29.99,
-          "total_gmv": 15.52,
+          "total_gmv": 0.0,
           "affiliate_gmv": 0.0,
           "video_gmv": 0.0,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 15.52,
-          "units_sold": 1
+          "shop_tab_gmv": 0.0,
+          "units_sold": 0
         },
         {
-          "product_id": "1729449384565117147",
-          "product_name": "Rain-Mate Fully Automatic Rainproof Lightweight Folding Travel Umbrella - Ultra-Portable Waterproof, 9-Rib Reinforced Canopy, Auto Open Close Button, Fail-Safe Flip, Auto Eject Function, Water Repellency, Lifetime Replacement Guarantee, Umbrellas for Rain",
-          "price": 15.99,
-          "total_gmv": 11.75,
-          "affiliate_gmv": 0.0,
-          "video_gmv": 0.0,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 11.75,
-          "units_sold": 1
-        },
-        {
-          "product_id": "1729385798566514907",
-          "product_name": "Everlasting Comfort Maternity Half Moon Supportive Bolster Pillow - 100% Pure Foam with Memory Foam Cushioning - Ergonomic Orthopedic Curved Design - 21in L x 7.9in W x 4.5in H - Soft Breathable Air Layer Cover - Backrest - Lifetime Replacement Guarantee",
+          "product_id": "1729385810739499227",
+          "product_name": "Everlasting Comfort Cozy Throw Blanket - 50\" x 65\" Double-Sided Animal Print & Solid, Fluffy Blankets with Long Thick Plush Warmth, Durable, Machine Washable, Dryer Safe, Fade-Stain Resistant, Aesthetic Room Plush Home Decor",
           "price": 29.99,
           "total_gmv": 0.0,
           "affiliate_gmv": 0.0,
@@ -238,9 +183,9 @@
           "units_sold": 0
         },
         {
-          "product_id": "1729385809950380251",
-          "product_name": "Everlasting Comfort Chair Arm Pad Cover - Premium Memory Foam-Cooling Gel, Contoured, Machine Washable Breathable Mesh, Double-Sided Fasteners, 9.5x3x1.5in, All Seasons, Desk/Gaming Universal Fit, Improves Posture, Eliminates Fatigue, Modern Solid",
-          "price": 23.99,
+          "product_id": "1729385884834369755",
+          "product_name": "Lead-Free Crystal Glass Wine Decanter - Le Chateau Hand Blown, 2.2 lbs, 10 in, Easy-Pour Slanted Spout, Wide Body for Aroma Opening, Fits 750ml Standard Bottles, Home Bar Accessories, Elegant Table Accent, Perfect Gift for Dads for All Occasions",
+          "price": 59.99,
           "total_gmv": 0.0,
           "affiliate_gmv": 0.0,
           "video_gmv": 0.0,
@@ -271,6 +216,39 @@
           "units_sold": 0
         },
         {
+          "product_id": "1729387976535412955",
+          "product_name": "Everlasting Comfort 100% Waterproof Polyester Mattress Protector - Zippered Smooth Cover, Bed Bug Shield, 360\u00b0 Hold, Blocks Dust, Hypoallergenic, Cooling Soft Breathable Dual-Layer Fabric, Ideal for Dorm Rooms, Enables Smooth Sleep",
+          "price": 29.99,
+          "total_gmv": 0.0,
+          "affiliate_gmv": 0.0,
+          "video_gmv": 0.0,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 0.0,
+          "units_sold": 0
+        },
+        {
+          "product_id": "1729388475149750491",
+          "product_name": "Everlasting Comfort Queen US Standard Knitted Cooling Blanket (60x80in) - Breathable Cold Blanket, Japanese Ice Fabric Bamboo Blend, Wash-Safe Softness, Double-Sided Reversible with Icy-Cool Side, Lightweight Solid Bedding for Hot Sleepers",
+          "price": 39.99,
+          "total_gmv": 0.0,
+          "affiliate_gmv": 0.0,
+          "video_gmv": 0.0,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 0.0,
+          "units_sold": 0
+        },
+        {
+          "product_id": "1729388554561294555",
+          "product_name": "Everlasting Comfort Sturdy Outdoor Picnic Blanket - 97\"x85\" Extra Large (5-8 People), Portable, Washable, Quick-Dry, Waterproof, Sandproof, Fast Pack-Go, Reusable - W/Carrying Bag, Travel Clip, 4 Stakes - For Beach,Camping - Sports & Outdoor Picnicware, E",
+          "price": 23.99,
+          "total_gmv": 0.0,
+          "affiliate_gmv": 0.0,
+          "video_gmv": 0.0,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 0.0,
+          "units_sold": 0
+        },
+        {
           "product_id": "1729391860653920475",
           "product_name": "Everlasting Comfort 6L Filterless Humidifier - 22W, 50 Hr Run Time, 400 Sq. Ft Large Room Bedroom Humidifier, Built-In Essential Oil Diffuser, Easy Clean, for Baby Dry Skin Relief",
           "price": 59.99,
@@ -282,9 +260,9 @@
           "units_sold": 0
         },
         {
-          "product_id": "1729391868219986139",
-          "product_name": "Everlasting Comfort Orthopedic Memory Foam Knee Pillow - Sleep Support Leg Positioner Pillow, Ergonomic Curved Contour, Pure Foam Support, Adjustable Strap, Side Sleepers Pain Relief, Hip & Spine Alignment, 33db Ear Plugs, Lifetime Replacement Guarantee,",
-          "price": 43.99,
+          "product_id": "1729449384565117147",
+          "product_name": "Rain-Mate Fully Automatic Rainproof Lightweight Folding Travel Umbrella - Ultra-Portable Waterproof, 9-Rib Reinforced Canopy, Auto Open Close Button, Fail-Safe Flip, Auto Eject Function, Water Repellency, Lifetime Replacement Guarantee, Umbrellas for Rain",
+          "price": 15.99,
           "total_gmv": 0.0,
           "affiliate_gmv": 0.0,
           "video_gmv": 0.0,
@@ -337,6 +315,17 @@
           "units_sold": 0
         },
         {
+          "product_id": "1730130752085856475",
+          "product_name": "Everlasting Comfort Contour Support Lumbar Pillow - Durable Memory Foam, Breathable Airy Mesh Cover, Adjustable Back Rest Straps, Removable Machine Wash Cover, Posture Aid, Body Alignment, Low Back Pain Relief, Back Health Solution for Office, Car",
+          "price": 43.99,
+          "total_gmv": 0.0,
+          "affiliate_gmv": 0.0,
+          "video_gmv": 0.0,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 0.0,
+          "units_sold": 0
+        },
+        {
           "product_id": "1730130928473313499",
           "product_name": "Everlasting Comfort Adjustable Rectangular Memory Foam Under Desk Foot Rest - 17.5x13x6\" Ergonomic High-Density Footrest, Breathable Washable Cover, Versatile for Office & Gaming Use, Improves Posture, Supports Circulation, Office Furniture Accessory",
           "price": 39.99,
@@ -368,6 +357,17 @@
           "live_gmv": 0.0,
           "shop_tab_gmv": 0.0,
           "units_sold": 0
+        },
+        {
+          "product_id": "1732604928188453083",
+          "product_name": "Everlasting Comfort Travel Neck Pillow - Neck Support Pillow for Travel Rest Needs",
+          "price": 53.99,
+          "total_gmv": 0.0,
+          "affiliate_gmv": 0.0,
+          "video_gmv": 0.0,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 0.0,
+          "units_sold": 0
         }
       ],
       "total_count": 33
@@ -375,136 +375,125 @@
     "14d": {
       "products": [
         {
-          "product_id": "1729385798535319771",
-          "product_name": "Everlasting Comfort Luxury Memory Foam Tub Bath Pillow for Adults - 14.56\"l x 15.35\"w, Cover Included, 4-Cup Secure Suction Cups, Airflow Encouragement Mesh, Advanced Upper Body Support, Quick-Dry, Durable Selfcare Bathroom Gadget",
-          "price": 29.99,
-          "total_gmv": 2232.51,
-          "affiliate_gmv": 339.29,
-          "video_gmv": 309.37,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 1963.43,
-          "units_sold": 78
-        },
-        {
-          "product_id": "1729391862339113179",
-          "product_name": "\u3010Holiday Deal\u3011Flux Phenom Magnetic Screen Door (38x82 in), Hands-Free Automatic Self-Closing, 52 Magnets, No-Drill Install, for Patios & Porches, Apartments, RVs",
-          "price": 27.99,
-          "total_gmv": 795.13,
-          "affiliate_gmv": 665.84,
-          "video_gmv": 642.67,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 268.61,
-          "units_sold": 39
-        },
-        {
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
           "price": 69.0,
-          "total_gmv": 689.5,
-          "affiliate_gmv": 531.24,
-          "video_gmv": 372.66,
-          "live_gmv": 158.58,
-          "shop_tab_gmv": 134.04,
-          "units_sold": 19
+          "total_gmv": 4739.29,
+          "affiliate_gmv": 4133.1,
+          "video_gmv": 3809.6,
+          "live_gmv": 228.62,
+          "shop_tab_gmv": 1035.23,
+          "units_sold": 158
+        },
+        {
+          "product_id": "1729385798535319771",
+          "product_name": "Everlasting Comfort Luxury Memory Foam Tub Bath Pillow for Adults - 14.56\"l x 15.35\"w, Cover Included, 4-Cup Secure Suction Cups, Airflow Encouragement Mesh, Advanced Upper Body Support, Quick-Dry, Durable Selfcare Bathroom Gadget",
+          "price": 29.99,
+          "total_gmv": 3549.8,
+          "affiliate_gmv": 342.98,
+          "video_gmv": 223.09,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 3199.75,
+          "units_sold": 123
         },
         {
           "product_id": "1729385884864975067",
           "product_name": "Clear Rear Ultra-Slim Bidet Attachment for Toilet - Non-Electric Dual Retractable Self-Cleaning Nozzles, Fresh Water Sprayer, Adjustable Water Pressure, Front & Rear Wash, No-Tool 15 Minute Install, Fits Most Toilets",
           "price": 79.99,
-          "total_gmv": 634.8,
-          "affiliate_gmv": 249.95,
-          "video_gmv": 149.97,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 534.82,
-          "units_sold": 13
-        },
-        {
-          "product_id": "1732530411400171739",
-          "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Elevate Memory Foam Seat Cushion & Lumbar Support, Contoured Design, Non-Slip, for Office, Car & Gaming Chairs",
-          "price": 109.99,
-          "total_gmv": 514.52,
-          "affiliate_gmv": 89.99,
-          "video_gmv": 89.99,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 424.53,
-          "units_sold": 9
-        },
-        {
-          "product_id": "1730129060140454107",
-          "product_name": "Convection Boot Dryer for Work Boots Fanless Feature to Reduce Odor Silent Boot Warmer, Energy-Efficient Shoe Dryer",
-          "price": 49.99,
-          "total_gmv": 494.14,
-          "affiliate_gmv": 143.97,
-          "video_gmv": 143.97,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 494.14,
-          "units_sold": 11
+          "total_gmv": 877.84,
+          "affiliate_gmv": 483.52,
+          "video_gmv": 288.56,
+          "live_gmv": 144.97,
+          "shop_tab_gmv": 586.78,
+          "units_sold": 18
         },
         {
           "product_id": "1729391862019821787",
           "product_name": "Heavy-Duty Boot and Glove Dryer Powerful Fast Drying Machine with 4 Extendable Removable Tubes, Fanless Quiet Operation, Automatic Drying Mode, 180-Min Auto Timer, 23.62\" D x 13.58\" W x 16.34\" H, 120V 250W Home Shoe Dryer for Sneakers",
           "price": 89.99,
-          "total_gmv": 294.07,
-          "affiliate_gmv": 146.59,
-          "video_gmv": 146.59,
+          "total_gmv": 480.01,
+          "affiliate_gmv": 234.04,
+          "video_gmv": 234.04,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 225.22,
-          "units_sold": 4
+          "shop_tab_gmv": 403.7,
+          "units_sold": 6
+        },
+        {
+          "product_id": "1732530411400171739",
+          "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Elevate Memory Foam Seat Cushion & Lumbar Support, Contoured Design, Non-Slip, for Office, Car & Gaming Chairs",
+          "price": 109.99,
+          "total_gmv": 374.53,
+          "affiliate_gmv": 0.0,
+          "video_gmv": 0.0,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 313.82,
+          "units_sold": 7
+        },
+        {
+          "product_id": "1729391862339113179",
+          "product_name": "\u3010Holiday Deal\u3011Flux Phenom Magnetic Screen Door (38x82 in), Hands-Free Automatic Self-Closing, 52 Magnets, No-Drill Install, for Patios & Porches, Apartments, RVs",
+          "price": 27.99,
+          "total_gmv": 356.36,
+          "affiliate_gmv": 260.4,
+          "video_gmv": 237.23,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 116.73,
+          "units_sold": 15
+        },
+        {
+          "product_id": "1730129060140454107",
+          "product_name": "Convection Boot Dryer for Work Boots Fanless Feature to Reduce Odor Silent Boot Warmer, Energy-Efficient Shoe Dryer",
+          "price": 49.99,
+          "total_gmv": 299.94,
+          "affiliate_gmv": 149.97,
+          "video_gmv": 149.97,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 249.95,
+          "units_sold": 6
         },
         {
           "product_id": "1732530504119718107",
           "product_name": "\u3010Holiday Deal\u3011Repel Travel Umbrella, 100MPH Windproof Tested, 9-Rib Fiberglass, Auto Open/Close, Lightweight for Commute & Travel",
           "price": 69.99,
-          "total_gmv": 278.18,
-          "affiliate_gmv": 133.53,
-          "video_gmv": 133.53,
+          "total_gmv": 274.75,
+          "affiliate_gmv": 102.8,
+          "video_gmv": 102.8,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 161.4,
-          "units_sold": 14
-        },
-        {
-          "product_id": "1729394250782118107",
-          "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Memory Foam Seat Cushion, U-Shaped Cutout, Non-Slip, for Office, Car & Airplane Seats",
-          "price": 79.99,
-          "total_gmv": 251.22,
-          "affiliate_gmv": 39.99,
-          "video_gmv": 39.99,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 211.23,
-          "units_sold": 6
+          "shop_tab_gmv": 101.62,
+          "units_sold": 9
         },
         {
           "product_id": "1730105130585657563",
           "product_name": "Everlasting Comfort 2.5L Top Fill Cooling Mist Humidifier - Low Noise Ultrasonic, Easy to Fill & Clean, Auto Shut-Off, 20hr Run Time, Corrosion-Resistant, 24V Plug-In, 24W Energy-Saving, High-Low Settings, Cleaning Kit Included, Humidifier for Bedroom",
           "price": 33.99,
-          "total_gmv": 225.53,
-          "affiliate_gmv": 191.54,
-          "video_gmv": 191.54,
+          "total_gmv": 254.42,
+          "affiliate_gmv": 220.43,
+          "video_gmv": 220.43,
           "live_gmv": 0.0,
           "shop_tab_gmv": 99.57,
-          "units_sold": 7
+          "units_sold": 8
         },
         {
-          "product_id": "1729385798632640731",
-          "product_name": "Under Door Draft Stopper - Blocks Sound, Light, Drafts, and Odors, Year Round Energy Cost Saver",
-          "price": 29.99,
-          "total_gmv": 177.66,
-          "affiliate_gmv": 137.69,
-          "video_gmv": 137.69,
+          "product_id": "1729394250782118107",
+          "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Memory Foam Seat Cushion, U-Shaped Cutout, Non-Slip, for Office, Car & Airplane Seats",
+          "price": 79.99,
+          "total_gmv": 248.51,
+          "affiliate_gmv": 39.99,
+          "video_gmv": 39.99,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 127.7,
-          "units_sold": 9
+          "shop_tab_gmv": 128.53,
+          "units_sold": 5
         },
         {
-          "product_id": "1730130752085856475",
-          "product_name": "Everlasting Comfort Contour Support Lumbar Pillow - Durable Memory Foam, Breathable Airy Mesh Cover, Adjustable Back Rest Straps, Removable Machine Wash Cover, Posture Aid, Body Alignment, Low Back Pain Relief, Back Health Solution for Office, Car",
-          "price": 43.99,
-          "total_gmv": 148.14,
+          "product_id": "1730129811577671899",
+          "product_name": "Household Shoe Dryer - New Freestanding Shoe Dryer, 4-Tube 120V Heavy-Duty Vented Boot Warmer, 0 to 180 Min Timer Control, 2-Pair Capacity, Express 2-Hour Fast Drying, Quiet Operation, Safe for Rubber Fleece Leather, 14.57\"d x 6.89\"w x 11.81\"h",
+          "price": 74.99,
+          "total_gmv": 200.93,
           "affiliate_gmv": 0.0,
           "video_gmv": 0.0,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 108.15,
-          "units_sold": 4
+          "shop_tab_gmv": 136.15,
+          "units_sold": 3
         },
         {
           "product_id": "1732604928188453083",
@@ -518,6 +507,17 @@
           "units_sold": 3
         },
         {
+          "product_id": "1729385798632640731",
+          "product_name": "Under Door Draft Stopper - Blocks Sound, Light, Drafts, and Odors, Year Round Energy Cost Saver",
+          "price": 29.99,
+          "total_gmv": 119.93,
+          "affiliate_gmv": 79.96,
+          "video_gmv": 79.96,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 79.96,
+          "units_sold": 9
+        },
+        {
           "product_id": "1729388475149750491",
           "product_name": "Everlasting Comfort Queen US Standard Knitted Cooling Blanket (60x80in) - Breathable Cold Blanket, Japanese Ice Fabric Bamboo Blend, Wash-Safe Softness, Double-Sided Reversible with Icy-Cool Side, Lightweight Solid Bedding for Hot Sleepers",
           "price": 39.99,
@@ -529,26 +529,26 @@
           "units_sold": 3
         },
         {
-          "product_id": "1730129811577671899",
-          "product_name": "Household Shoe Dryer - New Freestanding Shoe Dryer, 4-Tube 120V Heavy-Duty Vented Boot Warmer, 0 to 180 Min Timer Control, 2-Pair Capacity, Express 2-Hour Fast Drying, Quiet Operation, Safe for Rubber Fleece Leather, 14.57\"d x 6.89\"w x 11.81\"h",
-          "price": 74.99,
-          "total_gmv": 66.41,
+          "product_id": "1730130752085856475",
+          "product_name": "Everlasting Comfort Contour Support Lumbar Pillow - Durable Memory Foam, Breathable Airy Mesh Cover, Adjustable Back Rest Straps, Removable Machine Wash Cover, Posture Aid, Body Alignment, Low Back Pain Relief, Back Health Solution for Office, Car",
+          "price": 43.99,
+          "total_gmv": 108.15,
           "affiliate_gmv": 0.0,
           "video_gmv": 0.0,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 66.41,
-          "units_sold": 1
+          "shop_tab_gmv": 68.16,
+          "units_sold": 3
         },
         {
-          "product_id": "1729388554561294555",
-          "product_name": "Everlasting Comfort Sturdy Outdoor Picnic Blanket - 97\"x85\" Extra Large (5-8 People), Portable, Washable, Quick-Dry, Waterproof, Sandproof, Fast Pack-Go, Reusable - W/Carrying Bag, Travel Clip, 4 Stakes - For Beach,Camping - Sports & Outdoor Picnicware, E",
-          "price": 23.99,
-          "total_gmv": 53.37,
-          "affiliate_gmv": 53.37,
-          "video_gmv": 53.37,
+          "product_id": "1729391868219986139",
+          "product_name": "Everlasting Comfort Orthopedic Memory Foam Knee Pillow - Sleep Support Leg Positioner Pillow, Ergonomic Curved Contour, Pure Foam Support, Adjustable Strap, Side Sleepers Pain Relief, Hip & Spine Alignment, 33db Ear Plugs, Lifetime Replacement Guarantee,",
+          "price": 43.99,
+          "total_gmv": 72.28,
+          "affiliate_gmv": 0.0,
+          "video_gmv": 0.0,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 17.99,
-          "units_sold": 3
+          "shop_tab_gmv": 72.28,
+          "units_sold": 2
         },
         {
           "product_id": "1729385884834369755",
@@ -559,17 +559,6 @@
           "video_gmv": 40.49,
           "live_gmv": 0.0,
           "shop_tab_gmv": 0.0,
-          "units_sold": 1
-        },
-        {
-          "product_id": "1729387931860635867",
-          "product_name": "Cafe Du Chateau 34oz French Press Coffee Maker, 304 Stainless Steel Body with Handle, BPA-Free, Thermal Lid, 4-Level Filtration System, Thick Heat-Resistant Glass Carafe, 1.75 lbs, Detailed Instructions, Lifetime Replacement Guarantee",
-          "price": 37.99,
-          "total_gmv": 37.99,
-          "affiliate_gmv": 0.0,
-          "video_gmv": 0.0,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 37.99,
           "units_sold": 1
         },
         {
@@ -595,6 +584,17 @@
           "units_sold": 1
         },
         {
+          "product_id": "1729388554561294555",
+          "product_name": "Everlasting Comfort Sturdy Outdoor Picnic Blanket - 97\"x85\" Extra Large (5-8 People), Portable, Washable, Quick-Dry, Waterproof, Sandproof, Fast Pack-Go, Reusable - W/Carrying Bag, Travel Clip, 4 Stakes - For Beach,Camping - Sports & Outdoor Picnicware, E",
+          "price": 23.99,
+          "total_gmv": 17.99,
+          "affiliate_gmv": 17.99,
+          "video_gmv": 17.99,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 17.99,
+          "units_sold": 1
+        },
+        {
           "product_id": "1729387976535412955",
           "product_name": "Everlasting Comfort 100% Waterproof Polyester Mattress Protector - Zippered Smooth Cover, Bed Bug Shield, 360\u00b0 Hold, Blocks Dust, Hypoallergenic, Cooling Soft Breathable Dual-Layer Fabric, Ideal for Dorm Rooms, Enables Smooth Sleep",
           "price": 29.99,
@@ -609,17 +609,28 @@
           "product_id": "1729449384565117147",
           "product_name": "Rain-Mate Fully Automatic Rainproof Lightweight Folding Travel Umbrella - Ultra-Portable Waterproof, 9-Rib Reinforced Canopy, Auto Open Close Button, Fail-Safe Flip, Auto Eject Function, Water Repellency, Lifetime Replacement Guarantee, Umbrellas for Rain",
           "price": 15.99,
-          "total_gmv": 13.56,
+          "total_gmv": 11.75,
           "affiliate_gmv": 0.0,
           "video_gmv": 0.0,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 13.56,
-          "units_sold": 2
+          "shop_tab_gmv": 11.75,
+          "units_sold": 1
         },
         {
           "product_id": "1729385809950380251",
           "product_name": "Everlasting Comfort Chair Arm Pad Cover - Premium Memory Foam-Cooling Gel, Contoured, Machine Washable Breathable Mesh, Double-Sided Fasteners, 9.5x3x1.5in, All Seasons, Desk/Gaming Universal Fit, Improves Posture, Eliminates Fatigue, Modern Solid",
           "price": 23.99,
+          "total_gmv": 0.0,
+          "affiliate_gmv": 0.0,
+          "video_gmv": 0.0,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 0.0,
+          "units_sold": 0
+        },
+        {
+          "product_id": "1729387931860635867",
+          "product_name": "Cafe Du Chateau 34oz French Press Coffee Maker, 304 Stainless Steel Body with Handle, BPA-Free, Thermal Lid, 4-Level Filtration System, Thick Heat-Resistant Glass Carafe, 1.75 lbs, Detailed Instructions, Lifetime Replacement Guarantee",
+          "price": 37.99,
           "total_gmv": 0.0,
           "affiliate_gmv": 0.0,
           "video_gmv": 0.0,
@@ -642,17 +653,6 @@
           "product_id": "1729391860653920475",
           "product_name": "Everlasting Comfort 6L Filterless Humidifier - 22W, 50 Hr Run Time, 400 Sq. Ft Large Room Bedroom Humidifier, Built-In Essential Oil Diffuser, Easy Clean, for Baby Dry Skin Relief",
           "price": 59.99,
-          "total_gmv": 0.0,
-          "affiliate_gmv": 0.0,
-          "video_gmv": 0.0,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 0.0,
-          "units_sold": 0
-        },
-        {
-          "product_id": "1729391868219986139",
-          "product_name": "Everlasting Comfort Orthopedic Memory Foam Knee Pillow - Sleep Support Leg Positioner Pillow, Ergonomic Curved Contour, Pure Foam Support, Adjustable Strap, Side Sleepers Pain Relief, Hip & Spine Alignment, 33db Ear Plugs, Lifetime Replacement Guarantee,",
-          "price": 43.99,
           "total_gmv": 0.0,
           "affiliate_gmv": 0.0,
           "video_gmv": 0.0,
@@ -743,114 +743,125 @@
     "month": {
       "products": [
         {
-          "product_id": "1729391862339113179",
-          "product_name": "\u3010Holiday Deal\u3011Flux Phenom Magnetic Screen Door (38x82 in), Hands-Free Automatic Self-Closing, 52 Magnets, No-Drill Install, for Patios & Porches, Apartments, RVs",
-          "price": 27.99,
-          "total_gmv": 3081.87,
-          "affiliate_gmv": 2754.8,
-          "video_gmv": 2686.25,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 708.97,
-          "units_sold": 162
+          "product_id": "1732777280888475867",
+          "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
+          "price": 69.0,
+          "total_gmv": 4789.49,
+          "affiliate_gmv": 4133.1,
+          "video_gmv": 3809.6,
+          "live_gmv": 228.62,
+          "shop_tab_gmv": 1085.43,
+          "units_sold": 159
         },
         {
           "product_id": "1729385798535319771",
           "product_name": "Everlasting Comfort Luxury Memory Foam Tub Bath Pillow for Adults - 14.56\"l x 15.35\"w, Cover Included, 4-Cup Secure Suction Cups, Airflow Encouragement Mesh, Advanced Upper Body Support, Quick-Dry, Durable Selfcare Bathroom Gadget",
           "price": 29.99,
-          "total_gmv": 2727.78,
-          "affiliate_gmv": 420.93,
-          "video_gmv": 361.02,
+          "total_gmv": 4490.48,
+          "affiliate_gmv": 570.88,
+          "video_gmv": 421.0,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 2406.19,
-          "units_sold": 96
+          "shop_tab_gmv": 3995.81,
+          "units_sold": 156
         },
         {
-          "product_id": "1732530504119718107",
-          "product_name": "\u3010Holiday Deal\u3011Repel Travel Umbrella, 100MPH Windproof Tested, 9-Rib Fiberglass, Auto Open/Close, Lightweight for Commute & Travel",
-          "price": 69.99,
-          "total_gmv": 1414.43,
-          "affiliate_gmv": 982.55,
-          "video_gmv": 982.55,
+          "product_id": "1729391862339113179",
+          "product_name": "\u3010Holiday Deal\u3011Flux Phenom Magnetic Screen Door (38x82 in), Hands-Free Automatic Self-Closing, 52 Magnets, No-Drill Install, for Patios & Porches, Apartments, RVs",
+          "price": 27.99,
+          "total_gmv": 2423.41,
+          "affiliate_gmv": 2133.4,
+          "video_gmv": 2095.27,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 675.38,
-          "units_sold": 77
+          "shop_tab_gmv": 503.73,
+          "units_sold": 126
         },
         {
           "product_id": "1729385884864975067",
           "product_name": "Clear Rear Ultra-Slim Bidet Attachment for Toilet - Non-Electric Dual Retractable Self-Cleaning Nozzles, Fresh Water Sprayer, Adjustable Water Pressure, Front & Rear Wash, No-Tool 15 Minute Install, Fits Most Toilets",
           "price": 79.99,
-          "total_gmv": 897.51,
-          "affiliate_gmv": 413.38,
-          "video_gmv": 249.95,
-          "live_gmv": 63.45,
-          "shop_tab_gmv": 634.11,
-          "units_sold": 19
+          "total_gmv": 1231.06,
+          "affiliate_gmv": 746.93,
+          "video_gmv": 438.53,
+          "live_gmv": 208.42,
+          "shop_tab_gmv": 726.59,
+          "units_sold": 26
+        },
+        {
+          "product_id": "1732530504119718107",
+          "product_name": "\u3010Holiday Deal\u3011Repel Travel Umbrella, 100MPH Windproof Tested, 9-Rib Fiberglass, Auto Open/Close, Lightweight for Commute & Travel",
+          "price": 69.99,
+          "total_gmv": 1029.04,
+          "affiliate_gmv": 536.39,
+          "video_gmv": 536.39,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 470.11,
+          "units_sold": 50
         },
         {
           "product_id": "1729391862019821787",
           "product_name": "Heavy-Duty Boot and Glove Dryer Powerful Fast Drying Machine with 4 Extendable Removable Tubes, Fanless Quiet Operation, Automatic Drying Mode, 180-Min Auto Timer, 23.62\" D x 13.58\" W x 16.34\" H, 120V 250W Home Shoe Dryer for Sneakers",
           "price": 89.99,
-          "total_gmv": 744.02,
-          "affiliate_gmv": 596.54,
-          "video_gmv": 506.55,
+          "total_gmv": 886.32,
+          "affiliate_gmv": 572.86,
+          "video_gmv": 482.87,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 495.19,
-          "units_sold": 9
-        },
-        {
-          "product_id": "1732777280888475867",
-          "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-          "price": 69.0,
-          "total_gmv": 689.5,
-          "affiliate_gmv": 531.24,
-          "video_gmv": 372.66,
-          "live_gmv": 158.58,
-          "shop_tab_gmv": 134.04,
-          "units_sold": 19
-        },
-        {
-          "product_id": "1730129060140454107",
-          "product_name": "Convection Boot Dryer for Work Boots Fanless Feature to Reduce Odor Silent Boot Warmer, Energy-Efficient Shoe Dryer",
-          "price": 49.99,
-          "total_gmv": 644.12,
-          "affiliate_gmv": 243.95,
-          "video_gmv": 243.95,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 544.14,
-          "units_sold": 15
-        },
-        {
-          "product_id": "1729394250782118107",
-          "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Memory Foam Seat Cushion, U-Shaped Cutout, Non-Slip, for Office, Car & Airplane Seats",
-          "price": 79.99,
-          "total_gmv": 559.95,
-          "affiliate_gmv": 189.33,
-          "video_gmv": 164.21,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 460.32,
-          "units_sold": 17
+          "shop_tab_gmv": 561.18,
+          "units_sold": 11
         },
         {
           "product_id": "1732530411400171739",
           "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Elevate Memory Foam Seat Cushion & Lumbar Support, Contoured Design, Non-Slip, for Office, Car & Gaming Chairs",
           "price": 109.99,
-          "total_gmv": 514.52,
+          "total_gmv": 694.65,
           "affiliate_gmv": 89.99,
           "video_gmv": 89.99,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 424.53,
-          "units_sold": 9
+          "shop_tab_gmv": 543.95,
+          "units_sold": 12
+        },
+        {
+          "product_id": "1729394250782118107",
+          "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Memory Foam Seat Cushion, U-Shaped Cutout, Non-Slip, for Office, Car & Airplane Seats",
+          "price": 79.99,
+          "total_gmv": 612.28,
+          "affiliate_gmv": 167.68,
+          "video_gmv": 142.56,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 454.31,
+          "units_sold": 16
+        },
+        {
+          "product_id": "1730129060140454107",
+          "product_name": "Convection Boot Dryer for Work Boots Fanless Feature to Reduce Odor Silent Boot Warmer, Energy-Efficient Shoe Dryer",
+          "price": 49.99,
+          "total_gmv": 544.14,
+          "affiliate_gmv": 193.96,
+          "video_gmv": 193.96,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 494.15,
+          "units_sold": 13
         },
         {
           "product_id": "1729385798632640731",
           "product_name": "Under Door Draft Stopper - Blocks Sound, Light, Drafts, and Odors, Year Round Energy Cost Saver",
           "price": 29.99,
-          "total_gmv": 400.35,
-          "affiliate_gmv": 205.85,
-          "video_gmv": 205.85,
+          "total_gmv": 410.31,
+          "affiliate_gmv": 235.83,
+          "video_gmv": 235.83,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 241.98,
-          "units_sold": 24
+          "shop_tab_gmv": 281.94,
+          "units_sold": 26
+        },
+        {
+          "product_id": "1730105130585657563",
+          "product_name": "Everlasting Comfort 2.5L Top Fill Cooling Mist Humidifier - Low Noise Ultrasonic, Easy to Fill & Clean, Auto Shut-Off, 20hr Run Time, Corrosion-Resistant, 24V Plug-In, 24W Energy-Saving, High-Low Settings, Cleaning Kit Included, Humidifier for Bedroom",
+          "price": 33.99,
+          "total_gmv": 314.22,
+          "affiliate_gmv": 246.24,
+          "video_gmv": 246.24,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 133.56,
+          "units_sold": 10
         },
         {
           "product_id": "1730130752085856475",
@@ -864,26 +875,26 @@
           "units_sold": 7
         },
         {
-          "product_id": "1730105130585657563",
-          "product_name": "Everlasting Comfort 2.5L Top Fill Cooling Mist Humidifier - Low Noise Ultrasonic, Easy to Fill & Clean, Auto Shut-Off, 20hr Run Time, Corrosion-Resistant, 24V Plug-In, 24W Energy-Saving, High-Low Settings, Cleaning Kit Included, Humidifier for Bedroom",
-          "price": 33.99,
-          "total_gmv": 251.34,
-          "affiliate_gmv": 217.35,
-          "video_gmv": 217.35,
+          "product_id": "1730129811577671899",
+          "product_name": "Household Shoe Dryer - New Freestanding Shoe Dryer, 4-Tube 120V Heavy-Duty Vented Boot Warmer, 0 to 180 Min Timer Control, 2-Pair Capacity, Express 2-Hour Fast Drying, Quiet Operation, Safe for Rubber Fleece Leather, 14.57\"d x 6.89\"w x 11.81\"h",
+          "price": 74.99,
+          "total_gmv": 200.93,
+          "affiliate_gmv": 0.0,
+          "video_gmv": 0.0,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 99.57,
-          "units_sold": 8
+          "shop_tab_gmv": 136.15,
+          "units_sold": 3
         },
         {
           "product_id": "1732604928188453083",
           "product_name": "Everlasting Comfort Travel Neck Pillow - Neck Support Pillow for Travel Rest Needs",
           "price": 53.99,
-          "total_gmv": 184.91,
+          "total_gmv": 130.92,
           "affiliate_gmv": 90.43,
           "video_gmv": 90.43,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 90.43,
-          "units_sold": 4
+          "shop_tab_gmv": 36.44,
+          "units_sold": 3
         },
         {
           "product_id": "1729388475149750491",
@@ -894,6 +905,17 @@
           "video_gmv": 118.06,
           "live_gmv": 0.0,
           "shop_tab_gmv": 118.06,
+          "units_sold": 3
+        },
+        {
+          "product_id": "1729385798566514907",
+          "product_name": "Everlasting Comfort Maternity Half Moon Supportive Bolster Pillow - 100% Pure Foam with Memory Foam Cushioning - Ergonomic Orthopedic Curved Design - 21in L x 7.9in W x 4.5in H - Soft Breathable Air Layer Cover - Backrest - Lifetime Replacement Guarantee",
+          "price": 29.99,
+          "total_gmv": 89.97,
+          "affiliate_gmv": 0.0,
+          "video_gmv": 0.0,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 0.0,
           "units_sold": 3
         },
         {
@@ -908,48 +930,26 @@
           "units_sold": 2
         },
         {
-          "product_id": "1729388554561294555",
-          "product_name": "Everlasting Comfort Sturdy Outdoor Picnic Blanket - 97\"x85\" Extra Large (5-8 People), Portable, Washable, Quick-Dry, Waterproof, Sandproof, Fast Pack-Go, Reusable - W/Carrying Bag, Travel Clip, 4 Stakes - For Beach,Camping - Sports & Outdoor Picnicware, E",
-          "price": 23.99,
-          "total_gmv": 71.36,
-          "affiliate_gmv": 71.36,
-          "video_gmv": 71.36,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 17.99,
-          "units_sold": 4
-        },
-        {
-          "product_id": "1730129811577671899",
-          "product_name": "Household Shoe Dryer - New Freestanding Shoe Dryer, 4-Tube 120V Heavy-Duty Vented Boot Warmer, 0 to 180 Min Timer Control, 2-Pair Capacity, Express 2-Hour Fast Drying, Quiet Operation, Safe for Rubber Fleece Leather, 14.57\"d x 6.89\"w x 11.81\"h",
-          "price": 74.99,
-          "total_gmv": 66.41,
+          "product_id": "1729391868219986139",
+          "product_name": "Everlasting Comfort Orthopedic Memory Foam Knee Pillow - Sleep Support Leg Positioner Pillow, Ergonomic Curved Contour, Pure Foam Support, Adjustable Strap, Side Sleepers Pain Relief, Hip & Spine Alignment, 33db Ear Plugs, Lifetime Replacement Guarantee,",
+          "price": 43.99,
+          "total_gmv": 72.28,
           "affiliate_gmv": 0.0,
           "video_gmv": 0.0,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 66.41,
-          "units_sold": 1
-        },
-        {
-          "product_id": "1729385798566514907",
-          "product_name": "Everlasting Comfort Maternity Half Moon Supportive Bolster Pillow - 100% Pure Foam with Memory Foam Cushioning - Ergonomic Orthopedic Curved Design - 21in L x 7.9in W x 4.5in H - Soft Breathable Air Layer Cover - Backrest - Lifetime Replacement Guarantee",
-          "price": 29.99,
-          "total_gmv": 59.98,
-          "affiliate_gmv": 0.0,
-          "video_gmv": 0.0,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 0.0,
+          "shop_tab_gmv": 72.28,
           "units_sold": 2
         },
         {
-          "product_id": "1730129570622640347",
-          "product_name": "Everlasting Comfort 6L Top-Fill Desktop Herbal Diffuser Humidifier - 38W, Low Noise Cool Mist, 60-Hour Run Time, 180ml/h & 500ml Capability, Standard Plug, Easy-Clean Kit, Adds Essential Oils, Corded Bedroom Breathing Therapy Device",
-          "price": 49.99,
-          "total_gmv": 49.99,
-          "affiliate_gmv": 49.99,
-          "video_gmv": 49.99,
+          "product_id": "1729388554561294555",
+          "product_name": "Everlasting Comfort Sturdy Outdoor Picnic Blanket - 97\"x85\" Extra Large (5-8 People), Portable, Washable, Quick-Dry, Waterproof, Sandproof, Fast Pack-Go, Reusable - W/Carrying Bag, Travel Clip, 4 Stakes - For Beach,Camping - Sports & Outdoor Picnicware, E",
+          "price": 23.99,
+          "total_gmv": 53.37,
+          "affiliate_gmv": 53.37,
+          "video_gmv": 53.37,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 49.99,
-          "units_sold": 1
+          "shop_tab_gmv": 17.99,
+          "units_sold": 3
         },
         {
           "product_id": "1729385884834369755",
@@ -999,12 +999,12 @@
           "product_id": "1729387976535412955",
           "product_name": "Everlasting Comfort 100% Waterproof Polyester Mattress Protector - Zippered Smooth Cover, Bed Bug Shield, 360\u00b0 Hold, Blocks Dust, Hypoallergenic, Cooling Soft Breathable Dual-Layer Fabric, Ideal for Dorm Rooms, Enables Smooth Sleep",
           "price": 29.99,
-          "total_gmv": 16.51,
+          "total_gmv": 15.52,
           "affiliate_gmv": 0.0,
           "video_gmv": 0.0,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 16.51,
-          "units_sold": 2
+          "shop_tab_gmv": 15.52,
+          "units_sold": 1
         },
         {
           "product_id": "1729387967841997019",
@@ -1029,17 +1029,6 @@
           "units_sold": 0
         },
         {
-          "product_id": "1729391868219986139",
-          "product_name": "Everlasting Comfort Orthopedic Memory Foam Knee Pillow - Sleep Support Leg Positioner Pillow, Ergonomic Curved Contour, Pure Foam Support, Adjustable Strap, Side Sleepers Pain Relief, Hip & Spine Alignment, 33db Ear Plugs, Lifetime Replacement Guarantee,",
-          "price": 43.99,
-          "total_gmv": 0.0,
-          "affiliate_gmv": 0.0,
-          "video_gmv": 0.0,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 0.0,
-          "units_sold": 0
-        },
-        {
           "product_id": "1729664580475916507",
           "product_name": "Pet Hair Remover w/ Fur Trapping Compartment - Easy to Use Pet Hair Removal Tool - Reusable Lint Roller, multi-surface",
           "price": 12.99,
@@ -1053,6 +1042,17 @@
         {
           "product_id": "1730129398592344283",
           "product_name": "Household Shoe Dryer Machine - 110V Compact Foldable Vented Boot Warmer, 2-Hour Fast Drying, Fanless Quiet Powerful Dryer, Timer Control (0-180 Minutes), 2-Tube Design, Gentle on Leather & Rubber, 12.2\" Diameter, Portable for Athletes' Fleece Shoes",
+          "price": 49.99,
+          "total_gmv": 0.0,
+          "affiliate_gmv": 0.0,
+          "video_gmv": 0.0,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 0.0,
+          "units_sold": 0
+        },
+        {
+          "product_id": "1730129570622640347",
+          "product_name": "Everlasting Comfort 6L Top-Fill Desktop Herbal Diffuser Humidifier - 38W, Low Noise Cool Mist, 60-Hour Run Time, 180ml/h & 500ml Capability, Standard Plug, Easy-Clean Kit, Adds Essential Oils, Corded Bedroom Breathing Therapy Device",
           "price": 49.99,
           "total_gmv": 0.0,
           "affiliate_gmv": 0.0,
@@ -1114,144 +1114,133 @@
           "product_id": "1729391862339113179",
           "product_name": "\u3010Holiday Deal\u3011Flux Phenom Magnetic Screen Door (38x82 in), Hands-Free Automatic Self-Closing, 52 Magnets, No-Drill Install, for Patios & Porches, Apartments, RVs",
           "price": 27.99,
-          "total_gmv": 6385.64,
-          "affiliate_gmv": 5549.36,
-          "video_gmv": 5387.41,
+          "total_gmv": 5240.21,
+          "affiliate_gmv": 4487.29,
+          "video_gmv": 4345.33,
           "live_gmv": 27.83,
-          "shop_tab_gmv": 1750.79,
-          "units_sold": 321
-        },
-        {
-          "product_id": "1729385798535319771",
-          "product_name": "Everlasting Comfort Luxury Memory Foam Tub Bath Pillow for Adults - 14.56\"l x 15.35\"w, Cover Included, 4-Cup Secure Suction Cups, Airflow Encouragement Mesh, Advanced Upper Body Support, Quick-Dry, Durable Selfcare Bathroom Gadget",
-          "price": 29.99,
-          "total_gmv": 2816.71,
-          "affiliate_gmv": 450.92,
-          "video_gmv": 391.01,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 2495.12,
-          "units_sold": 99
-        },
-        {
-          "product_id": "1732530504119718107",
-          "product_name": "\u3010Holiday Deal\u3011Repel Travel Umbrella, 100MPH Windproof Tested, 9-Rib Fiberglass, Auto Open/Close, Lightweight for Commute & Travel",
-          "price": 69.99,
-          "total_gmv": 2381.51,
-          "affiliate_gmv": 1446.54,
-          "video_gmv": 1376.64,
-          "live_gmv": 69.9,
-          "shop_tab_gmv": 907.04,
-          "units_sold": 138
-        },
-        {
-          "product_id": "1729385884864975067",
-          "product_name": "Clear Rear Ultra-Slim Bidet Attachment for Toilet - Non-Electric Dual Retractable Self-Cleaning Nozzles, Fresh Water Sprayer, Adjustable Water Pressure, Front & Rear Wash, No-Tool 15 Minute Install, Fits Most Toilets",
-          "price": 79.99,
-          "total_gmv": 2247.06,
-          "affiliate_gmv": 1310.52,
-          "video_gmv": 943.63,
-          "live_gmv": 266.91,
-          "shop_tab_gmv": 1378.05,
-          "units_sold": 50
-        },
-        {
-          "product_id": "1730129060140454107",
-          "product_name": "Convection Boot Dryer for Work Boots Fanless Feature to Reduce Odor Silent Boot Warmer, Energy-Efficient Shoe Dryer",
-          "price": 49.99,
-          "total_gmv": 1091.74,
-          "affiliate_gmv": 491.6,
-          "video_gmv": 491.6,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 792.73,
-          "units_sold": 25
+          "shop_tab_gmv": 1404.41,
+          "units_sold": 259
         },
         {
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
           "price": 69.0,
-          "total_gmv": 955.26,
-          "affiliate_gmv": 531.24,
-          "video_gmv": 372.66,
-          "live_gmv": 158.58,
-          "shop_tab_gmv": 240.8,
+          "total_gmv": 5055.25,
+          "affiliate_gmv": 4133.1,
+          "video_gmv": 3809.6,
+          "live_gmv": 228.62,
+          "shop_tab_gmv": 1192.19,
+          "units_sold": 164
+        },
+        {
+          "product_id": "1729385798535319771",
+          "product_name": "Everlasting Comfort Luxury Memory Foam Tub Bath Pillow for Adults - 14.56\"l x 15.35\"w, Cover Included, 4-Cup Secure Suction Cups, Airflow Encouragement Mesh, Advanced Upper Body Support, Quick-Dry, Durable Selfcare Bathroom Gadget",
+          "price": 29.99,
+          "total_gmv": 4692.8,
+          "affiliate_gmv": 600.87,
+          "video_gmv": 450.99,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 4170.28,
+          "units_sold": 163
+        },
+        {
+          "product_id": "1729385884864975067",
+          "product_name": "Clear Rear Ultra-Slim Bidet Attachment for Toilet - Non-Electric Dual Retractable Self-Cleaning Nozzles, Fresh Water Sprayer, Adjustable Water Pressure, Front & Rear Wash, No-Tool 15 Minute Install, Fits Most Toilets",
+          "price": 79.99,
+          "total_gmv": 2233.83,
+          "affiliate_gmv": 1324.32,
+          "video_gmv": 868.45,
+          "live_gmv": 355.89,
+          "shop_tab_gmv": 1359.93,
+          "units_sold": 48
+        },
+        {
+          "product_id": "1732530504119718107",
+          "product_name": "\u3010Holiday Deal\u3011Repel Travel Umbrella, 100MPH Windproof Tested, 9-Rib Fiberglass, Auto Open/Close, Lightweight for Commute & Travel",
+          "price": 69.99,
+          "total_gmv": 1943.78,
+          "affiliate_gmv": 1139.52,
+          "video_gmv": 1139.52,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 847.08,
+          "units_sold": 100
+        },
+        {
+          "product_id": "1729391862019821787",
+          "product_name": "Heavy-Duty Boot and Glove Dryer Powerful Fast Drying Machine with 4 Extendable Removable Tubes, Fanless Quiet Operation, Automatic Drying Mode, 180-Min Auto Timer, 23.62\" D x 13.58\" W x 16.34\" H, 120V 250W Home Shoe Dryer for Sneakers",
+          "price": 89.99,
+          "total_gmv": 1126.29,
+          "affiliate_gmv": 812.83,
+          "video_gmv": 662.85,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 741.16,
+          "units_sold": 14
+        },
+        {
+          "product_id": "1730129060140454107",
+          "product_name": "Convection Boot Dryer for Work Boots Fanless Feature to Reduce Odor Silent Boot Warmer, Energy-Efficient Shoe Dryer",
+          "price": 49.99,
+          "total_gmv": 1043.12,
+          "affiliate_gmv": 442.98,
+          "video_gmv": 442.98,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 744.11,
           "units_sold": 24
         },
         {
           "product_id": "1732530411400171739",
           "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Elevate Memory Foam Seat Cushion & Lumbar Support, Contoured Design, Non-Slip, for Office, Car & Gaming Chairs",
           "price": 109.99,
-          "total_gmv": 831.77,
+          "total_gmv": 864.61,
           "affiliate_gmv": 89.99,
           "video_gmv": 89.99,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 474.52,
+          "shop_tab_gmv": 593.94,
           "units_sold": 16
-        },
-        {
-          "product_id": "1729391862019821787",
-          "product_name": "Heavy-Duty Boot and Glove Dryer Powerful Fast Drying Machine with 4 Extendable Removable Tubes, Fanless Quiet Operation, Automatic Drying Mode, 180-Min Auto Timer, 23.62\" D x 13.58\" W x 16.34\" H, 120V 250W Home Shoe Dryer for Sneakers",
-          "price": 89.99,
-          "total_gmv": 804.01,
-          "affiliate_gmv": 656.53,
-          "video_gmv": 506.55,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 495.19,
-          "units_sold": 10
-        },
-        {
-          "product_id": "1730105130585657563",
-          "product_name": "Everlasting Comfort 2.5L Top Fill Cooling Mist Humidifier - Low Noise Ultrasonic, Easy to Fill & Clean, Auto Shut-Off, 20hr Run Time, Corrosion-Resistant, 24V Plug-In, 24W Energy-Saving, High-Low Settings, Cleaning Kit Included, Humidifier for Bedroom",
-          "price": 33.99,
-          "total_gmv": 798.15,
-          "affiliate_gmv": 620.26,
-          "video_gmv": 545.21,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 235.17,
-          "units_sold": 27
         },
         {
           "product_id": "1729394250782118107",
           "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Memory Foam Seat Cushion, U-Shaped Cutout, Non-Slip, for Office, Car & Airplane Seats",
           "price": 79.99,
-          "total_gmv": 776.63,
-          "affiliate_gmv": 255.31,
-          "video_gmv": 202.2,
+          "total_gmv": 732.44,
+          "affiliate_gmv": 189.33,
+          "video_gmv": 164.21,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 677.0,
-          "units_sold": 22
+          "shop_tab_gmv": 552.82,
+          "units_sold": 20
+        },
+        {
+          "product_id": "1730105130585657563",
+          "product_name": "Everlasting Comfort 2.5L Top Fill Cooling Mist Humidifier - Low Noise Ultrasonic, Easy to Fill & Clean, Auto Shut-Off, 20hr Run Time, Corrosion-Resistant, 24V Plug-In, 24W Energy-Saving, High-Low Settings, Cleaning Kit Included, Humidifier for Bedroom",
+          "price": 33.99,
+          "total_gmv": 732.17,
+          "affiliate_gmv": 600.27,
+          "video_gmv": 534.11,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 269.16,
+          "units_sold": 25
         },
         {
           "product_id": "1729385798632640731",
           "product_name": "Under Door Draft Stopper - Blocks Sound, Light, Drafts, and Odors, Year Round Energy Cost Saver",
           "price": 29.99,
-          "total_gmv": 530.07,
-          "affiliate_gmv": 306.03,
-          "video_gmv": 306.03,
+          "total_gmv": 580.13,
+          "affiliate_gmv": 346.1,
+          "video_gmv": 346.1,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 291.9,
-          "units_sold": 32
+          "shop_tab_gmv": 311.98,
+          "units_sold": 37
         },
         {
-          "product_id": "1732604928188453083",
-          "product_name": "Everlasting Comfort Travel Neck Pillow - Neck Support Pillow for Travel Rest Needs",
-          "price": 53.99,
-          "total_gmv": 383.7,
-          "affiliate_gmv": 189.92,
-          "video_gmv": 189.92,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 243.72,
-          "units_sold": 8
-        },
-        {
-          "product_id": "1732655825084190939",
-          "product_name": "Everlasting Comfort Faux Fur Throw Blanket - Double-Sided Animal Print & Solid Design, Plush Chunky Fluffy, Durable, Machine Washable & Dryer Safe, Animal Accent Patterned Blanket for Cozy Home Snuggles, Animal Accent Blankets, Durable Blankets",
-          "price": 29.99,
-          "total_gmv": 324.0,
-          "affiliate_gmv": 299.0,
+          "product_id": "1730129811577671899",
+          "product_name": "Household Shoe Dryer - New Freestanding Shoe Dryer, 4-Tube 120V Heavy-Duty Vented Boot Warmer, 0 to 180 Min Timer Control, 2-Pair Capacity, Express 2-Hour Fast Drying, Quiet Operation, Safe for Rubber Fleece Leather, 14.57\"d x 6.89\"w x 11.81\"h",
+          "price": 74.99,
+          "total_gmv": 361.41,
+          "affiliate_gmv": 0.0,
           "video_gmv": 0.0,
-          "live_gmv": 299.0,
-          "shop_tab_gmv": 12.0,
-          "units_sold": 30
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 231.64,
+          "units_sold": 6
         },
         {
           "product_id": "1730130752085856475",
@@ -1265,26 +1254,26 @@
           "units_sold": 8
         },
         {
-          "product_id": "1730129811577671899",
-          "product_name": "Household Shoe Dryer - New Freestanding Shoe Dryer, 4-Tube 120V Heavy-Duty Vented Boot Warmer, 0 to 180 Min Timer Control, 2-Pair Capacity, Express 2-Hour Fast Drying, Quiet Operation, Safe for Rubber Fleece Leather, 14.57\"d x 6.89\"w x 11.81\"h",
-          "price": 74.99,
-          "total_gmv": 226.89,
+          "product_id": "1732604928188453083",
+          "product_name": "Everlasting Comfort Travel Neck Pillow - Neck Support Pillow for Travel Rest Needs",
+          "price": 53.99,
+          "total_gmv": 230.22,
+          "affiliate_gmv": 90.43,
+          "video_gmv": 90.43,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 135.74,
+          "units_sold": 5
+        },
+        {
+          "product_id": "1729391868219986139",
+          "product_name": "Everlasting Comfort Orthopedic Memory Foam Knee Pillow - Sleep Support Leg Positioner Pillow, Ergonomic Curved Contour, Pure Foam Support, Adjustable Strap, Side Sleepers Pain Relief, Hip & Spine Alignment, 33db Ear Plugs, Lifetime Replacement Guarantee,",
+          "price": 43.99,
+          "total_gmv": 132.26,
           "affiliate_gmv": 0.0,
           "video_gmv": 0.0,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 161.9,
+          "shop_tab_gmv": 132.26,
           "units_sold": 4
-        },
-        {
-          "product_id": "1729388554561294555",
-          "product_name": "Everlasting Comfort Sturdy Outdoor Picnic Blanket - 97\"x85\" Extra Large (5-8 People), Portable, Washable, Quick-Dry, Waterproof, Sandproof, Fast Pack-Go, Reusable - W/Carrying Bag, Travel Clip, 4 Stakes - For Beach,Camping - Sports & Outdoor Picnicware, E",
-          "price": 23.99,
-          "total_gmv": 128.63,
-          "affiliate_gmv": 128.63,
-          "video_gmv": 128.63,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 41.98,
-          "units_sold": 7
         },
         {
           "product_id": "1729385810739499227",
@@ -1309,14 +1298,14 @@
           "units_sold": 3
         },
         {
-          "product_id": "1730130703186235611",
-          "product_name": "Everlasting Comfort Ergonomic Memory Foam Footrest - OEKO-TEX Certified Car Interior Mount, Adjustable Straps, Shape-Hold Base, Dual Foot Rest Areas, Superior Leg Support, Portable for Under 6 ft Users, Use for Desk, Airplane",
+          "product_id": "1729388554561294555",
+          "product_name": "Everlasting Comfort Sturdy Outdoor Picnic Blanket - 97\"x85\" Extra Large (5-8 People), Portable, Washable, Quick-Dry, Waterproof, Sandproof, Fast Pack-Go, Reusable - W/Carrying Bag, Travel Clip, 4 Stakes - For Beach,Camping - Sports & Outdoor Picnicware, E",
           "price": 23.99,
-          "total_gmv": 113.38,
-          "affiliate_gmv": 0.0,
-          "video_gmv": 0.0,
+          "total_gmv": 95.35,
+          "affiliate_gmv": 95.35,
+          "video_gmv": 95.35,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 90.08,
+          "shop_tab_gmv": 41.98,
           "units_sold": 5
         },
         {
@@ -1327,7 +1316,7 @@
           "affiliate_gmv": 0.0,
           "video_gmv": 0.0,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 29.99,
+          "shop_tab_gmv": 0.0,
           "units_sold": 3
         },
         {
@@ -1342,15 +1331,15 @@
           "units_sold": 2
         },
         {
-          "product_id": "1729391868219986139",
-          "product_name": "Everlasting Comfort Orthopedic Memory Foam Knee Pillow - Sleep Support Leg Positioner Pillow, Ergonomic Curved Contour, Pure Foam Support, Adjustable Strap, Side Sleepers Pain Relief, Hip & Spine Alignment, 33db Ear Plugs, Lifetime Replacement Guarantee,",
-          "price": 43.99,
-          "total_gmv": 59.98,
+          "product_id": "1730130703186235611",
+          "product_name": "Everlasting Comfort Ergonomic Memory Foam Footrest - OEKO-TEX Certified Car Interior Mount, Adjustable Straps, Shape-Hold Base, Dual Foot Rest Areas, Superior Leg Support, Portable for Under 6 ft Users, Use for Desk, Airplane",
+          "price": 23.99,
+          "total_gmv": 66.09,
           "affiliate_gmv": 0.0,
           "video_gmv": 0.0,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 59.98,
-          "units_sold": 2
+          "shop_tab_gmv": 66.09,
+          "units_sold": 3
         },
         {
           "product_id": "1732604651629416667",
@@ -1383,17 +1372,6 @@
           "video_gmv": 40.49,
           "live_gmv": 0.0,
           "shop_tab_gmv": 0.0,
-          "units_sold": 1
-        },
-        {
-          "product_id": "1730130928473313499",
-          "product_name": "Everlasting Comfort Adjustable Rectangular Memory Foam Under Desk Foot Rest - 17.5x13x6\" Ergonomic High-Density Footrest, Breathable Washable Cover, Versatile for Office & Gaming Use, Improves Posture, Supports Circulation, Office Furniture Accessory",
-          "price": 39.99,
-          "total_gmv": 37.99,
-          "affiliate_gmv": 0.0,
-          "video_gmv": 0.0,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 37.99,
           "units_sold": 1
         },
         {
@@ -1441,6 +1419,17 @@
           "units_sold": 2
         },
         {
+          "product_id": "1732655825084190939",
+          "product_name": "Everlasting Comfort Faux Fur Throw Blanket - Double-Sided Animal Print & Solid Design, Plush Chunky Fluffy, Durable, Machine Washable & Dryer Safe, Animal Accent Patterned Blanket for Cozy Home Snuggles, Animal Accent Blankets, Durable Blankets",
+          "price": 29.99,
+          "total_gmv": 10.0,
+          "affiliate_gmv": 0.0,
+          "video_gmv": 0.0,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 0.0,
+          "units_sold": 6
+        },
+        {
           "product_id": "1729387967841997019",
           "product_name": "Everlasting Comfort Anti-Allergen Pillow Protector - Single (27x21in), Soft Durable Polyester, 100% Waterproof Terry Cloth, Hypoallergenic Breathable Membrane, Blocks Dust Mites, Machine Washable, Dryer Safe, Lifetime Warranty, Allergen Reducing",
           "price": 19.99,
@@ -1485,6 +1474,17 @@
           "units_sold": 0
         },
         {
+          "product_id": "1730130928473313499",
+          "product_name": "Everlasting Comfort Adjustable Rectangular Memory Foam Under Desk Foot Rest - 17.5x13x6\" Ergonomic High-Density Footrest, Breathable Washable Cover, Versatile for Office & Gaming Use, Improves Posture, Supports Circulation, Office Furniture Accessory",
+          "price": 39.99,
+          "total_gmv": 0.0,
+          "affiliate_gmv": 0.0,
+          "video_gmv": 0.0,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 0.0,
+          "units_sold": 0
+        },
+        {
           "product_id": "1730273357213896923",
           "product_name": "Everlasting Comfort 8-Pack Rectangular Anti-Slip Rug Grippers - Double-Sided Washable Reusable Indoor Carpet Stickers, Easy Installation, Residue-Free Secure Walking Hold, Multisurface Floor Protection Non-Slip Rug Grip Tape & Pads for Tile, Wood Floors",
           "price": 9.99,
@@ -1504,133 +1504,122 @@
           "product_id": "1729391862339113179",
           "product_name": "\u3010Holiday Deal\u3011Flux Phenom Magnetic Screen Door (38x82 in), Hands-Free Automatic Self-Closing, 52 Magnets, No-Drill Install, for Patios & Porches, Apartments, RVs",
           "price": 27.99,
-          "total_gmv": 16265.47,
-          "affiliate_gmv": 14350.99,
-          "video_gmv": 14027.62,
+          "total_gmv": 14801.26,
+          "affiliate_gmv": 13105.12,
+          "video_gmv": 12800.74,
           "live_gmv": 27.83,
-          "shop_tab_gmv": 3118.52,
-          "units_sold": 850
+          "shop_tab_gmv": 2955.61,
+          "units_sold": 764
         },
         {
           "product_id": "1729385884864975067",
           "product_name": "Clear Rear Ultra-Slim Bidet Attachment for Toilet - Non-Electric Dual Retractable Self-Cleaning Nozzles, Fresh Water Sprayer, Adjustable Water Pressure, Front & Rear Wash, No-Tool 15 Minute Install, Fits Most Toilets",
           "price": 79.99,
-          "total_gmv": 14881.03,
-          "affiliate_gmv": 12078.56,
-          "video_gmv": 5817.15,
-          "live_gmv": 6126.44,
-          "shop_tab_gmv": 4096.59,
-          "units_sold": 418
-        },
-        {
-          "product_id": "1732530504119718107",
-          "product_name": "\u3010Holiday Deal\u3011Repel Travel Umbrella, 100MPH Windproof Tested, 9-Rib Fiberglass, Auto Open/Close, Lightweight for Commute & Travel",
-          "price": 69.99,
-          "total_gmv": 4655.68,
-          "affiliate_gmv": 2871.7,
-          "video_gmv": 2730.84,
-          "live_gmv": 120.87,
-          "shop_tab_gmv": 1308.87,
-          "units_sold": 322
-        },
-        {
-          "product_id": "1729385798535319771",
-          "product_name": "Everlasting Comfort Luxury Memory Foam Tub Bath Pillow for Adults - 14.56\"l x 15.35\"w, Cover Included, 4-Cup Secure Suction Cups, Airflow Encouragement Mesh, Advanced Upper Body Support, Quick-Dry, Durable Selfcare Bathroom Gadget",
-          "price": 29.99,
-          "total_gmv": 3156.79,
-          "affiliate_gmv": 580.91,
-          "video_gmv": 521.0,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 2783.42,
-          "units_sold": 112
-        },
-        {
-          "product_id": "1730105130585657563",
-          "product_name": "Everlasting Comfort 2.5L Top Fill Cooling Mist Humidifier - Low Noise Ultrasonic, Easy to Fill & Clean, Auto Shut-Off, 20hr Run Time, Corrosion-Resistant, 24V Plug-In, 24W Energy-Saving, High-Low Settings, Cleaning Kit Included, Humidifier for Bedroom",
-          "price": 33.99,
-          "total_gmv": 1642.49,
-          "affiliate_gmv": 1257.84,
-          "video_gmv": 1157.8,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 500.91,
-          "units_sold": 52
-        },
-        {
-          "product_id": "1730129060140454107",
-          "product_name": "Convection Boot Dryer for Work Boots Fanless Feature to Reduce Odor Silent Boot Warmer, Energy-Efficient Shoe Dryer",
-          "price": 49.99,
-          "total_gmv": 1161.72,
-          "affiliate_gmv": 561.58,
-          "video_gmv": 561.58,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 862.71,
-          "units_sold": 26
+          "total_gmv": 13300.55,
+          "affiliate_gmv": 10746.14,
+          "video_gmv": 4883.5,
+          "live_gmv": 5727.67,
+          "shop_tab_gmv": 3759.15,
+          "units_sold": 370
         },
         {
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
           "price": 69.0,
-          "total_gmv": 955.26,
-          "affiliate_gmv": 531.24,
-          "video_gmv": 372.66,
-          "live_gmv": 158.58,
-          "shop_tab_gmv": 240.8,
-          "units_sold": 24
+          "total_gmv": 5055.25,
+          "affiliate_gmv": 4133.1,
+          "video_gmv": 3809.6,
+          "live_gmv": 228.62,
+          "shop_tab_gmv": 1192.19,
+          "units_sold": 164
         },
         {
-          "product_id": "1729394250782118107",
-          "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Memory Foam Seat Cushion, U-Shaped Cutout, Non-Slip, for Office, Car & Airplane Seats",
-          "price": 79.99,
-          "total_gmv": 927.0,
-          "affiliate_gmv": 339.4,
-          "video_gmv": 286.29,
+          "product_id": "1729385798535319771",
+          "product_name": "Everlasting Comfort Luxury Memory Foam Tub Bath Pillow for Adults - 14.56\"l x 15.35\"w, Cover Included, 4-Cup Secure Suction Cups, Airflow Encouragement Mesh, Advanced Upper Body Support, Quick-Dry, Durable Selfcare Bathroom Gadget",
+          "price": 29.99,
+          "total_gmv": 4984.77,
+          "affiliate_gmv": 707.23,
+          "video_gmv": 557.35,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 744.09,
-          "units_sold": 26
+          "shop_tab_gmv": 4410.47,
+          "units_sold": 174
         },
         {
-          "product_id": "1732530411400171739",
-          "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Elevate Memory Foam Seat Cushion & Lumbar Support, Contoured Design, Non-Slip, for Office, Car & Gaming Chairs",
-          "price": 109.99,
-          "total_gmv": 831.77,
-          "affiliate_gmv": 89.99,
-          "video_gmv": 89.99,
+          "product_id": "1732530504119718107",
+          "product_name": "\u3010Holiday Deal\u3011Repel Travel Umbrella, 100MPH Windproof Tested, 9-Rib Fiberglass, Auto Open/Close, Lightweight for Commute & Travel",
+          "price": 69.99,
+          "total_gmv": 4819.31,
+          "affiliate_gmv": 2917.36,
+          "video_gmv": 2776.5,
+          "live_gmv": 120.87,
+          "shop_tab_gmv": 1356.85,
+          "units_sold": 327
+        },
+        {
+          "product_id": "1730105130585657563",
+          "product_name": "Everlasting Comfort 2.5L Top Fill Cooling Mist Humidifier - Low Noise Ultrasonic, Easy to Fill & Clean, Auto Shut-Off, 20hr Run Time, Corrosion-Resistant, 24V Plug-In, 24W Energy-Saving, High-Low Settings, Cleaning Kit Included, Humidifier for Bedroom",
+          "price": 33.99,
+          "total_gmv": 1282.33,
+          "affiliate_gmv": 962.48,
+          "video_gmv": 887.43,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 474.52,
-          "units_sold": 16
+          "shop_tab_gmv": 411.12,
+          "units_sold": 41
+        },
+        {
+          "product_id": "1730129060140454107",
+          "product_name": "Convection Boot Dryer for Work Boots Fanless Feature to Reduce Odor Silent Boot Warmer, Energy-Efficient Shoe Dryer",
+          "price": 49.99,
+          "total_gmv": 1211.71,
+          "affiliate_gmv": 611.57,
+          "video_gmv": 611.57,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 862.71,
+          "units_sold": 27
         },
         {
           "product_id": "1729391862019821787",
           "product_name": "Heavy-Duty Boot and Glove Dryer Powerful Fast Drying Machine with 4 Extendable Removable Tubes, Fanless Quiet Operation, Automatic Drying Mode, 180-Min Auto Timer, 23.62\" D x 13.58\" W x 16.34\" H, 120V 250W Home Shoe Dryer for Sneakers",
           "price": 89.99,
-          "total_gmv": 804.01,
-          "affiliate_gmv": 656.53,
-          "video_gmv": 506.55,
+          "total_gmv": 1126.29,
+          "affiliate_gmv": 812.83,
+          "video_gmv": 662.85,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 495.19,
-          "units_sold": 10
+          "shop_tab_gmv": 741.16,
+          "units_sold": 14
+        },
+        {
+          "product_id": "1732530411400171739",
+          "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Elevate Memory Foam Seat Cushion & Lumbar Support, Contoured Design, Non-Slip, for Office, Car & Gaming Chairs",
+          "price": 109.99,
+          "total_gmv": 1011.9,
+          "affiliate_gmv": 89.99,
+          "video_gmv": 89.99,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 593.94,
+          "units_sold": 19
+        },
+        {
+          "product_id": "1729394250782118107",
+          "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Memory Foam Seat Cushion, U-Shaped Cutout, Non-Slip, for Office, Car & Airplane Seats",
+          "price": 79.99,
+          "total_gmv": 989.38,
+          "affiliate_gmv": 306.3,
+          "video_gmv": 253.19,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 758.77,
+          "units_sold": 26
         },
         {
           "product_id": "1729385798632640731",
           "product_name": "Under Door Draft Stopper - Blocks Sound, Light, Drafts, and Odors, Year Round Energy Cost Saver",
           "price": 29.99,
-          "total_gmv": 775.54,
-          "affiliate_gmv": 383.56,
-          "video_gmv": 383.56,
+          "total_gmv": 817.51,
+          "affiliate_gmv": 443.53,
+          "video_gmv": 443.53,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 481.39,
-          "units_sold": 42
-        },
-        {
-          "product_id": "1732604928188453083",
-          "product_name": "Everlasting Comfort Travel Neck Pillow - Neck Support Pillow for Travel Rest Needs",
-          "price": 53.99,
-          "total_gmv": 656.5,
-          "affiliate_gmv": 342.88,
-          "video_gmv": 342.88,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 323.57,
-          "units_sold": 15
+          "shop_tab_gmv": 493.38,
+          "units_sold": 47
         },
         {
           "product_id": "1732655825084190939",
@@ -1644,26 +1633,37 @@
           "units_sold": 43
         },
         {
-          "product_id": "1729388554561294555",
-          "product_name": "Everlasting Comfort Sturdy Outdoor Picnic Blanket - 97\"x85\" Extra Large (5-8 People), Portable, Washable, Quick-Dry, Waterproof, Sandproof, Fast Pack-Go, Reusable - W/Carrying Bag, Travel Clip, 4 Stakes - For Beach,Camping - Sports & Outdoor Picnicware, E",
-          "price": 23.99,
-          "total_gmv": 464.3,
-          "affiliate_gmv": 409.68,
-          "video_gmv": 409.68,
+          "product_id": "1732604928188453083",
+          "product_name": "Everlasting Comfort Travel Neck Pillow - Neck Support Pillow for Travel Rest Needs",
+          "price": 53.99,
+          "total_gmv": 581.52,
+          "affiliate_gmv": 267.9,
+          "video_gmv": 267.9,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 144.39,
-          "units_sold": 28
+          "shop_tab_gmv": 323.57,
+          "units_sold": 13
         },
         {
           "product_id": "1730129811577671899",
           "product_name": "Household Shoe Dryer - New Freestanding Shoe Dryer, 4-Tube 120V Heavy-Duty Vented Boot Warmer, 0 to 180 Min Timer Control, 2-Pair Capacity, Express 2-Hour Fast Drying, Quiet Operation, Safe for Rubber Fleece Leather, 14.57\"d x 6.89\"w x 11.81\"h",
           "price": 74.99,
-          "total_gmv": 306.25,
+          "total_gmv": 361.41,
           "affiliate_gmv": 0.0,
           "video_gmv": 0.0,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 241.26,
-          "units_sold": 5
+          "shop_tab_gmv": 231.64,
+          "units_sold": 6
+        },
+        {
+          "product_id": "1729388554561294555",
+          "product_name": "Everlasting Comfort Sturdy Outdoor Picnic Blanket - 97\"x85\" Extra Large (5-8 People), Portable, Washable, Quick-Dry, Waterproof, Sandproof, Fast Pack-Go, Reusable - W/Carrying Bag, Travel Clip, 4 Stakes - For Beach,Camping - Sports & Outdoor Picnicware, E",
+          "price": 23.99,
+          "total_gmv": 312.18,
+          "affiliate_gmv": 294.19,
+          "video_gmv": 294.19,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 77.96,
+          "units_sold": 18
         },
         {
           "product_id": "1730130752085856475",
@@ -1680,23 +1680,12 @@
           "product_id": "1729388475149750491",
           "product_name": "Everlasting Comfort Queen US Standard Knitted Cooling Blanket (60x80in) - Breathable Cold Blanket, Japanese Ice Fabric Bamboo Blend, Wash-Safe Softness, Double-Sided Reversible with Icy-Cool Side, Lightweight Solid Bedding for Hot Sleepers",
           "price": 39.99,
-          "total_gmv": 257.88,
-          "affiliate_gmv": 148.05,
-          "video_gmv": 148.05,
+          "total_gmv": 203.25,
+          "affiliate_gmv": 118.06,
+          "video_gmv": 118.06,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 233.24,
-          "units_sold": 8
-        },
-        {
-          "product_id": "1730129570622640347",
-          "product_name": "Everlasting Comfort 6L Top-Fill Desktop Herbal Diffuser Humidifier - 38W, Low Noise Cool Mist, 60-Hour Run Time, 180ml/h & 500ml Capability, Standard Plug, Easy-Clean Kit, Adds Essential Oils, Corded Bedroom Breathing Therapy Device",
-          "price": 49.99,
-          "total_gmv": 169.98,
-          "affiliate_gmv": 49.99,
-          "video_gmv": 49.99,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 49.99,
-          "units_sold": 2
+          "shop_tab_gmv": 203.25,
+          "units_sold": 6
         },
         {
           "product_id": "1730130703186235611",
@@ -1708,6 +1697,28 @@
           "live_gmv": 0.0,
           "shop_tab_gmv": 138.06,
           "units_sold": 7
+        },
+        {
+          "product_id": "1729391868219986139",
+          "product_name": "Everlasting Comfort Orthopedic Memory Foam Knee Pillow - Sleep Support Leg Positioner Pillow, Ergonomic Curved Contour, Pure Foam Support, Adjustable Strap, Side Sleepers Pain Relief, Hip & Spine Alignment, 33db Ear Plugs, Lifetime Replacement Guarantee,",
+          "price": 43.99,
+          "total_gmv": 132.26,
+          "affiliate_gmv": 0.0,
+          "video_gmv": 0.0,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 132.26,
+          "units_sold": 4
+        },
+        {
+          "product_id": "1729385798566514907",
+          "product_name": "Everlasting Comfort Maternity Half Moon Supportive Bolster Pillow - 100% Pure Foam with Memory Foam Cushioning - Ergonomic Orthopedic Curved Design - 21in L x 7.9in W x 4.5in H - Soft Breathable Air Layer Cover - Backrest - Lifetime Replacement Guarantee",
+          "price": 29.99,
+          "total_gmv": 119.96,
+          "affiliate_gmv": 0.0,
+          "video_gmv": 0.0,
+          "live_gmv": 0.0,
+          "shop_tab_gmv": 29.99,
+          "units_sold": 4
         },
         {
           "product_id": "1729385810739499227",
@@ -1729,17 +1740,6 @@
           "video_gmv": 0.0,
           "live_gmv": 0.0,
           "shop_tab_gmv": 0.0,
-          "units_sold": 3
-        },
-        {
-          "product_id": "1729385798566514907",
-          "product_name": "Everlasting Comfort Maternity Half Moon Supportive Bolster Pillow - 100% Pure Foam with Memory Foam Cushioning - Ergonomic Orthopedic Curved Design - 21in L x 7.9in W x 4.5in H - Soft Breathable Air Layer Cover - Backrest - Lifetime Replacement Guarantee",
-          "price": 29.99,
-          "total_gmv": 89.97,
-          "affiliate_gmv": 0.0,
-          "video_gmv": 0.0,
-          "live_gmv": 0.0,
-          "shop_tab_gmv": 29.99,
           "units_sold": 3
         },
         {
@@ -1765,26 +1765,26 @@
           "units_sold": 2
         },
         {
-          "product_id": "1729391868219986139",
-          "product_name": "Everlasting Comfort Orthopedic Memory Foam Knee Pillow - Sleep Support Leg Positioner Pillow, Ergonomic Curved Contour, Pure Foam Support, Adjustable Strap, Side Sleepers Pain Relief, Hip & Spine Alignment, 33db Ear Plugs, Lifetime Replacement Guarantee,",
-          "price": 43.99,
-          "total_gmv": 59.98,
-          "affiliate_gmv": 0.0,
-          "video_gmv": 0.0,
+          "product_id": "1730129570622640347",
+          "product_name": "Everlasting Comfort 6L Top-Fill Desktop Herbal Diffuser Humidifier - 38W, Low Noise Cool Mist, 60-Hour Run Time, 180ml/h & 500ml Capability, Standard Plug, Easy-Clean Kit, Adds Essential Oils, Corded Bedroom Breathing Therapy Device",
+          "price": 49.99,
+          "total_gmv": 49.99,
+          "affiliate_gmv": 49.99,
+          "video_gmv": 49.99,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 59.98,
-          "units_sold": 2
+          "shop_tab_gmv": 49.99,
+          "units_sold": 1
         },
         {
           "product_id": "1730273357213896923",
           "product_name": "Everlasting Comfort 8-Pack Rectangular Anti-Slip Rug Grippers - Double-Sided Washable Reusable Indoor Carpet Stickers, Easy Installation, Residue-Free Secure Walking Hold, Multisurface Floor Protection Non-Slip Rug Grip Tape & Pads for Tile, Wood Floors",
           "price": 9.99,
-          "total_gmv": 59.65,
+          "total_gmv": 49.95,
           "affiliate_gmv": 9.99,
           "video_gmv": 0.0,
           "live_gmv": 0.0,
-          "shop_tab_gmv": 49.66,
-          "units_sold": 6
+          "shop_tab_gmv": 39.96,
+          "units_sold": 5
         },
         {
           "product_id": "1729385884834369755",

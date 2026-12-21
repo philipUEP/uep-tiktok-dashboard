@@ -1,26 +1,26 @@
 {
   "_provenance": {
     "source": "Cruva REST /ads/campaigns",
-    "pulled_on": "2026-12-20"
+    "pulled_on": "2026-12-21"
   },
   "periods": {
     "week": {
-      "range": "2026-12-07 to 2026-12-13",
+      "range": "2026-12-14 to 2026-12-20",
       "totals": {
-        "revenue": 1008.76,
-        "spend": 1554.55,
-        "orders": 18,
-        "roi": 0.649
+        "revenue": 7301.66,
+        "spend": 3912.69,
+        "orders": 139,
+        "roi": 1.866
       },
       "campaigns": [
         {
           "name": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
           "campaign_id": "1884040869610658",
-          "revenue": 719.8,
-          "spend": 1037.13,
-          "roi": 0.694,
-          "orders": 13,
-          "cost_per_order": 79.78,
+          "revenue": 7094.69,
+          "spend": 3518.66,
+          "roi": 2.016,
+          "orders": 136,
+          "cost_per_order": 25.87,
           "roas_target": 2.0,
           "status": "ENABLE",
           "start": "2026-12-08",
@@ -32,11 +32,772 @@
         {
           "name": "Holiday Haul_Elevate_12-01-2026",
           "campaign_id": "1883303012592753",
-          "revenue": 227.96,
-          "spend": 318.3,
-          "roi": 0.716,
-          "orders": 4,
-          "cost_per_order": 79.57,
+          "revenue": 206.97,
+          "spend": 394.03,
+          "roi": 0.525,
+          "orders": 3,
+          "cost_per_order": 131.34,
+          "roas_target": 3.0,
+          "status": "ENABLE",
+          "start": "2026-12-02",
+          "product_ids": [
+            "1732530411400171739"
+          ],
+          "budget": 125.0
+        },
+        {
+          "name": "EOS, BP, CB GMV MAX BETA",
+          "campaign_id": "1796379454137346",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 6.0,
+          "status": "DISABLE",
+          "start": "2024-04-15",
+          "product_ids": [
+            "1729385810603249883",
+            "1729385798535319771",
+            "1729385718293303515"
+          ],
+          "budget": 350.0
+        },
+        {
+          "name": "GMV - SOAP DISPENSER/ COOLING BLANKET/ OIL DIFFUSER - RANKSTER",
+          "campaign_id": "1797322405563394",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 4.0,
+          "status": "DISABLE",
+          "start": "2024-04-25",
+          "product_ids": [
+            "1729385810512941275",
+            "1729388475149750491",
+            "1729391864973463771"
+          ],
+          "budget": 400.0
+        },
+        {
+          "name": "GMV - SCREEN DOOR - RANKSTER",
+          "campaign_id": "1797322542842994",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 5.0,
+          "status": "DISABLE",
+          "start": "2024-04-25",
+          "product_ids": [
+            "1729391862339113179"
+          ],
+          "budget": 150.0
+        },
+        {
+          "name": "Product GMV Max_Gross revenue_Everlasting Comfort_20250225095858",
+          "campaign_id": "1825045597725713",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 1.2,
+          "status": "DISABLE",
+          "start": "2025-02-25",
+          "product_ids": [],
+          "budget": 50.0
+        },
+        {
+          "name": "GMV - Soap dispenser ",
+          "campaign_id": "1827039700345889",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 1.2,
+          "status": "DISABLE",
+          "start": "2025-03-19",
+          "product_ids": [
+            "1729385810512941275"
+          ],
+          "budget": 150.0
+        },
+        {
+          "name": "GMV - All products",
+          "campaign_id": "1827039878662289",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 1.2,
+          "status": "DISABLE",
+          "start": "2025-03-19",
+          "product_ids": [
+            "1729385810603249883",
+            "1729388475149750491",
+            "1729385798535319771",
+            "1729385718293303515",
+            "1729391863680307419",
+            "1729385810739499227",
+            "1729391864973463771",
+            "1729391862019821787",
+            "1729385810182639835",
+            "1729385871983677659",
+            "1729387976535412955",
+            "1729385884864975067",
+            "1729394250782118107",
+            "1729391862339113179",
+            "1729391860653920475",
+            "1729385798632640731",
+            "1729385872001831131",
+            "1729385810128507099",
+            "1729387967841997019",
+            "1729387931860635867",
+            "1729391868219986139",
+            "1729388554561294555",
+            "1730130703186235611",
+            "1729388510632448219",
+            "1730273357213896923",
+            "1729954162227777755",
+            "1729746413090279643",
+            "1730130752085856475",
+            "1730129060140454107",
+            "1729449384565117147",
+            "1729388511036477659",
+            "1729385822727409883",
+            "1729385809950380251",
+            "1730151035281707227",
+            "1730130958582190299",
+            "1730130868699435227",
+            "1730129811577671899",
+            "1729664580475916507",
+            "1729387938703773915",
+            "1730284425313423579",
+            "1730140656666317019",
+            "1730130928473313499",
+            "1730130848266359003",
+            "1730130607268729051",
+            "1730129608917422299",
+            "1730129570622640347",
+            "1730129398592344283",
+            "1730105130585657563",
+            "1730013557566443739",
+            "1729441013780025563"
+          ],
+          "budget": 150.0
+        },
+        {
+          "name": "Soap Dispenser GMV",
+          "campaign_id": "1829391459188785",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 1.5,
+          "status": "DISABLE",
+          "start": "2025-04-14",
+          "product_ids": [
+            "1729385810512941275"
+          ],
+          "budget": 700.0
+        },
+        {
+          "name": "Everlast GMV",
+          "campaign_id": "1829391637802113",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 1.8,
+          "status": "DISABLE",
+          "start": "2025-04-14",
+          "product_ids": [
+            "1729385810603249883",
+            "1729391863680307419",
+            "1729385810182639835",
+            "1729385871983677659",
+            "1729394250782118107",
+            "1729391860653920475",
+            "1729388554561294555",
+            "1730130703186235611",
+            "1729391868219986139",
+            "1730130752085856475",
+            "1730130958582190299",
+            "1730130868699435227",
+            "1730284425313423579",
+            "1730130848266359003",
+            "1730130607268729051",
+            "1730129608917422299",
+            "1730129570622640347",
+            "1730105130585657563"
+          ],
+          "budget": 150.0
+        },
+        {
+          "name": "SC GMV",
+          "campaign_id": "1832097782843522",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 1.0,
+          "status": "DISABLE",
+          "start": "2025-05-14",
+          "product_ids": [
+            "1729394250782118107"
+          ],
+          "budget": 300.0
+        },
+        {
+          "name": "Cooler Backpack GMV",
+          "campaign_id": "1832097852359762",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 1.3,
+          "status": "DISABLE",
+          "start": "2025-05-14",
+          "product_ids": [
+            "1729385718293303515",
+            "1730284425313423579"
+          ],
+          "budget": 500.0
+        },
+        {
+          "name": "Cooler Backpack Chair GMV",
+          "campaign_id": "1832097893115937",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 1.7,
+          "status": "DISABLE",
+          "start": "2025-05-14",
+          "product_ids": [
+            "1730284425313423579"
+          ],
+          "budget": 500.0
+        },
+        {
+          "name": "GMV ALL - SD Focused ",
+          "campaign_id": "1832097992862817",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 4.0,
+          "status": "DISABLE",
+          "start": "2025-05-14",
+          "product_ids": [
+            "1729391862339113179",
+            "1730140656666317019"
+          ],
+          "budget": 800.0
+        },
+        {
+          "name": "SGNL - Knee Pillow - Volume First 1.2 ROI - Change on 8th Sept. Testing - (12am/12pm)",
+          "campaign_id": "1842139342632994",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 0.9,
+          "status": "DISABLE",
+          "start": "2025-09-02",
+          "product_ids": [
+            "1729391868219986139"
+          ],
+          "budget": 300.0
+        },
+        {
+          "name": "SGNL - Humidifier 2.5 L",
+          "campaign_id": "1842139500366897",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 2.4,
+          "status": "DISABLE",
+          "start": "2025-09-02",
+          "product_ids": [
+            "1730105130585657563"
+          ],
+          "budget": 600.0
+        },
+        {
+          "name": "SGNL - Humidifiers 6L - Volume First 1.2 ROI - Change on 8th Sept. Testing - (12am/12pm)",
+          "campaign_id": "1842139774899666",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 2.0,
+          "status": "DISABLE",
+          "start": "2025-09-02",
+          "product_ids": [
+            "1730129570622640347"
+          ],
+          "budget": 300.0
+        },
+        {
+          "name": "SGNL - Coffee Maker",
+          "campaign_id": "1843588553964673",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 4.0,
+          "status": "DISABLE",
+          "start": "2025-09-18",
+          "product_ids": [
+            "1729746413090279643",
+            "1729387931860635867"
+          ],
+          "budget": 200.0
+        },
+        {
+          "name": "Temporary - SGNL - 6L Humidifier",
+          "campaign_id": "1843679900852337",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 4.0,
+          "status": "DISABLE",
+          "start": "2025-09-19",
+          "product_ids": [
+            "1730129570622640347"
+          ],
+          "budget": 1000.0
+        },
+        {
+          "name": "SGNL - Humidifier - Mix",
+          "campaign_id": "1843680791532722",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 4.0,
+          "status": "DISABLE",
+          "start": "2025-09-19",
+          "product_ids": [
+            "1730013557566443739",
+            "1730129608917422299",
+            "1729391860653920475"
+          ],
+          "budget": 1000.0
+        },
+        {
+          "name": "Temporary - SGNL - Knee Pillow",
+          "campaign_id": "1843681070439810",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 5.0,
+          "status": "DISABLE",
+          "start": "2025-09-19",
+          "product_ids": [
+            "1729385798566514907",
+            "1729391868219986139"
+          ],
+          "budget": 1000.0
+        },
+        {
+          "name": "SGNL - Support Pillow",
+          "campaign_id": "1843690736326754",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 5.0,
+          "status": "DISABLE",
+          "start": "2025-09-19",
+          "product_ids": [
+            "1730130752085856475",
+            "1730130848266359003"
+          ],
+          "budget": 1000.0
+        },
+        {
+          "name": "Temporary SGNL - Seat Cushions",
+          "campaign_id": "1843691852661378",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 5.0,
+          "status": "DISABLE",
+          "start": "2025-09-19",
+          "product_ids": [
+            "1729394250782118107",
+            "1730130868699435227",
+            "1729388511036477659",
+            "1730130607268729051",
+            "1730130958582190299"
+          ],
+          "budget": 1000.0
+        },
+        {
+          "name": "[Auto created] Black Friday Promotion_20251107044411",
+          "campaign_id": "1848105388609553",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 1.2,
+          "status": "DISABLE",
+          "start": "2025-11-13",
+          "product_ids": [
+            "1730129570622640347",
+            "1730105130585657563"
+          ],
+          "budget": 400.0
+        },
+        {
+          "name": "Clear rear bidet test campaign",
+          "campaign_id": "1856647889479826",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 15.0,
+          "status": "DISABLE",
+          "start": "2026-02-09",
+          "product_ids": [
+            "1729385884864975067"
+          ],
+          "budget": 50.0
+        },
+        {
+          "name": "Beach Blanket Test Campaign",
+          "campaign_id": "1860057113839666",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 12.0,
+          "status": "DISABLE",
+          "start": "2026-03-19",
+          "product_ids": [
+            "1729388554561294555"
+          ],
+          "budget": 20.0
+        },
+        {
+          "name": "Screen Door",
+          "campaign_id": "1865906453543986",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 2.5,
+          "status": "DISABLE",
+          "start": "2026-05-22",
+          "product_ids": [
+            "1729391862339113179"
+          ],
+          "budget": 500.0
+        },
+        {
+          "name": "Bidet 7/6",
+          "campaign_id": "1869091438759025",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 2.5,
+          "status": "DISABLE",
+          "start": "2026-06-26",
+          "product_ids": [
+            "1729385884864975067"
+          ],
+          "budget": 1000.0
+        },
+        {
+          "name": "Shop Wide",
+          "campaign_id": "1870566666748178",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 2.0,
+          "status": "DISABLE",
+          "start": "2026-07-13",
+          "product_ids": [
+            "1730105130585657563",
+            "1729388554561294555",
+            "1729388475149750491",
+            "1730129570622640347",
+            "1730273357213896923"
+          ],
+          "budget": 700.0
+        },
+        {
+          "name": "[Auto-created] US Summer Sale Promotion_20260716033958",
+          "campaign_id": "1870840754793602",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 2.0,
+          "status": "DISABLE",
+          "start": "2026-07-23",
+          "product_ids": [
+            "1730130848266359003",
+            "1729391862019821787"
+          ],
+          "budget": 200.0
+        },
+        {
+          "name": "[Auto-created] US SS Level Back to School Promotion_20260820202825",
+          "campaign_id": "1874074123260274",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 5.4,
+          "status": "DISABLE",
+          "start": "2026-08-21",
+          "product_ids": [
+            "1729391868219986139",
+            "1730130752085856475",
+            "1732530411400171739",
+            "1729385798535319771",
+            "1732530504119718107",
+            "1729385798632640731",
+            "1729385798566514907"
+          ],
+          "budget": 200.0
+        },
+        {
+          "name": "Repel GMV MAX 9/29",
+          "campaign_id": "1877681559235809",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 0.6,
+          "status": "DISABLE",
+          "start": "2026-09-29",
+          "product_ids": [
+            "1732530504119718107"
+          ],
+          "budget": 300.0
+        },
+        {
+          "name": "Repel Blitz Ad Campaign 10/5 (1 ROI)",
+          "campaign_id": "1878225250482562",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 1.2,
+          "status": "DISABLE",
+          "start": "2026-10-05",
+          "product_ids": [
+            "1732530504119718107"
+          ],
+          "budget": 600.0
+        },
+        {
+          "name": "[Auto-created] US Black Friday Cyber Monday Promotion_20261105092150",
+          "campaign_id": "1881009178555186",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 5.5,
+          "status": "DISABLE",
+          "start": "2026-11-12",
+          "product_ids": [
+            "1729394250782118107",
+            "1732530411400171739",
+            "1729391862339113179",
+            "1732530504119718107"
+          ],
+          "budget": 400.0
+        },
+        {
+          "name": "BFCM Screendoor GMV Max ",
+          "campaign_id": "1881445487256609",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 2.1,
+          "status": "ENABLE",
+          "start": "2026-11-10",
+          "product_ids": [
+            "1729391862339113179"
+          ],
+          "budget": 300.0
+        },
+        {
+          "name": "BFCM Elevate Seat Cushion GMV Max",
+          "campaign_id": "1881445716726193",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 2.2,
+          "status": "DISABLE",
+          "start": "2026-11-10",
+          "product_ids": [
+            "1732530411400171739"
+          ],
+          "budget": 125.0
+        },
+        {
+          "name": "BFCM Car Seat Cushion GMV Max",
+          "campaign_id": "1881446038169601",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 2.5,
+          "status": "DISABLE",
+          "start": "2026-11-10",
+          "product_ids": [
+            "1732604651629416667"
+          ],
+          "budget": 150.0
+        },
+        {
+          "name": "BFCM Repel GMV Max Campaign",
+          "campaign_id": "1881446278604817",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 1.8,
+          "status": "ENABLE",
+          "start": "2026-11-10",
+          "product_ids": [
+            "1732530504119718107"
+          ],
+          "budget": 200.0
+        },
+        {
+          "name": "BFCM Seat Cushion GMV Max",
+          "campaign_id": "1881572494944289",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 1.7,
+          "status": "DISABLE",
+          "start": "2026-11-11",
+          "product_ids": [
+            "1729394250782118107"
+          ],
+          "budget": 150.0
+        },
+        {
+          "name": "Tiktok shop promotion autocreated_20261125223002",
+          "campaign_id": "1882865722972194",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 10.0,
+          "status": "DISABLE",
+          "start": "2026-12-02",
+          "product_ids": [
+            "1732777280888475867"
+          ],
+          "budget": 200.0
+        },
+        {
+          "name": "HolidayHaul_CloudFur_12-01-2026",
+          "campaign_id": "1883302728911873",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 2.0,
+          "status": "DISABLE",
+          "start": "2026-12-02",
+          "product_ids": [
+            "1732777280888475867"
+          ],
+          "budget": 500.0
+        }
+      ]
+    },
+    "14d": {
+      "range": "2026-12-07 to 2026-12-20",
+      "totals": {
+        "revenue": 8310.42,
+        "spend": 5467.24,
+        "orders": 157,
+        "roi": 1.52
+      },
+      "campaigns": [
+        {
+          "name": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
+          "campaign_id": "1884040869610658",
+          "revenue": 7814.49,
+          "spend": 4555.79,
+          "roi": 1.715,
+          "orders": 149,
+          "cost_per_order": 30.58,
+          "roas_target": 2.0,
+          "status": "ENABLE",
+          "start": "2026-12-08",
+          "product_ids": [
+            "1732777280888475867"
+          ],
+          "budget": 3880.0
+        },
+        {
+          "name": "Holiday Haul_Elevate_12-01-2026",
+          "campaign_id": "1883303012592753",
+          "revenue": 434.93,
+          "spend": 712.33,
+          "roi": 0.611,
+          "orders": 7,
+          "cost_per_order": 101.76,
           "roas_target": 3.0,
           "status": "ENABLE",
           "start": "2026-12-02",
@@ -765,784 +1526,39 @@
         }
       ]
     },
-    "14d": {
-      "range": "2026-11-30 to 2026-12-13",
-      "totals": {
-        "revenue": 1927.55,
-        "spend": 2147.66,
-        "orders": 49,
-        "roi": 0.898
-      },
-      "campaigns": [
-        {
-          "name": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
-          "campaign_id": "1884040869610658",
-          "revenue": 719.8,
-          "spend": 1037.13,
-          "roi": 0.694,
-          "orders": 13,
-          "cost_per_order": 79.78,
-          "roas_target": 2.0,
-          "status": "ENABLE",
-          "start": "2026-12-08",
-          "product_ids": [
-            "1732777280888475867"
-          ],
-          "budget": 3880.0
-        },
-        {
-          "name": "Holiday Haul_Elevate_12-01-2026",
-          "campaign_id": "1883303012592753",
-          "revenue": 459.72,
-          "spend": 520.13,
-          "roi": 0.884,
-          "orders": 8,
-          "cost_per_order": 65.02,
-          "roas_target": 3.0,
-          "status": "ENABLE",
-          "start": "2026-12-02",
-          "product_ids": [
-            "1732530411400171739"
-          ],
-          "budget": 125.0
-        },
-        {
-          "name": "BFCM Screendoor GMV Max ",
-          "campaign_id": "1881445487256609",
-          "revenue": 417.58,
-          "spend": 176.3,
-          "roi": 2.369,
-          "orders": 19,
-          "cost_per_order": 9.28,
-          "roas_target": 2.1,
-          "status": "ENABLE",
-          "start": "2026-11-10",
-          "product_ids": [
-            "1729391862339113179"
-          ],
-          "budget": 300.0
-        },
-        {
-          "name": "BFCM Repel GMV Max Campaign",
-          "campaign_id": "1881446278604817",
-          "revenue": 129.14,
-          "spend": 72.67,
-          "roi": 1.777,
-          "orders": 6,
-          "cost_per_order": 12.11,
-          "roas_target": 1.8,
-          "status": "ENABLE",
-          "start": "2026-11-10",
-          "product_ids": [
-            "1732530504119718107"
-          ],
-          "budget": 200.0
-        },
-        {
-          "name": "HolidayHaul_CloudFur_12-01-2026",
-          "campaign_id": "1883302728911873",
-          "revenue": 111.2,
-          "spend": 328.4,
-          "roi": 0.339,
-          "orders": 2,
-          "cost_per_order": 164.2,
-          "roas_target": 2.0,
-          "status": "DISABLE",
-          "start": "2026-12-02",
-          "product_ids": [
-            "1732777280888475867"
-          ],
-          "budget": 500.0
-        },
-        {
-          "name": "BFCM Elevate Seat Cushion GMV Max",
-          "campaign_id": "1881445716726193",
-          "revenue": 90.11,
-          "spend": 1.49,
-          "roi": 60.477,
-          "orders": 1,
-          "cost_per_order": 1.49,
-          "roas_target": 2.2,
-          "status": "DISABLE",
-          "start": "2026-11-10",
-          "product_ids": [
-            "1732530411400171739"
-          ],
-          "budget": 125.0
-        },
-        {
-          "name": "BFCM Seat Cushion GMV Max",
-          "campaign_id": "1881572494944289",
-          "revenue": 0,
-          "spend": 11.54,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 1.7,
-          "status": "DISABLE",
-          "start": "2026-11-11",
-          "product_ids": [
-            "1729394250782118107"
-          ],
-          "budget": 150.0
-        },
-        {
-          "name": "EOS, BP, CB GMV MAX BETA",
-          "campaign_id": "1796379454137346",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 6.0,
-          "status": "DISABLE",
-          "start": "2024-04-15",
-          "product_ids": [
-            "1729385810603249883",
-            "1729385798535319771",
-            "1729385718293303515"
-          ],
-          "budget": 350.0
-        },
-        {
-          "name": "GMV - SOAP DISPENSER/ COOLING BLANKET/ OIL DIFFUSER - RANKSTER",
-          "campaign_id": "1797322405563394",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 4.0,
-          "status": "DISABLE",
-          "start": "2024-04-25",
-          "product_ids": [
-            "1729385810512941275",
-            "1729388475149750491",
-            "1729391864973463771"
-          ],
-          "budget": 400.0
-        },
-        {
-          "name": "GMV - SCREEN DOOR - RANKSTER",
-          "campaign_id": "1797322542842994",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 5.0,
-          "status": "DISABLE",
-          "start": "2024-04-25",
-          "product_ids": [
-            "1729391862339113179"
-          ],
-          "budget": 150.0
-        },
-        {
-          "name": "Product GMV Max_Gross revenue_Everlasting Comfort_20250225095858",
-          "campaign_id": "1825045597725713",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 1.2,
-          "status": "DISABLE",
-          "start": "2025-02-25",
-          "product_ids": [],
-          "budget": 50.0
-        },
-        {
-          "name": "GMV - Soap dispenser ",
-          "campaign_id": "1827039700345889",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 1.2,
-          "status": "DISABLE",
-          "start": "2025-03-19",
-          "product_ids": [
-            "1729385810512941275"
-          ],
-          "budget": 150.0
-        },
-        {
-          "name": "GMV - All products",
-          "campaign_id": "1827039878662289",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 1.2,
-          "status": "DISABLE",
-          "start": "2025-03-19",
-          "product_ids": [
-            "1729385810603249883",
-            "1729388475149750491",
-            "1729385798535319771",
-            "1729385718293303515",
-            "1729391863680307419",
-            "1729385810739499227",
-            "1729391864973463771",
-            "1729391862019821787",
-            "1729385810182639835",
-            "1729385871983677659",
-            "1729387976535412955",
-            "1729385884864975067",
-            "1729394250782118107",
-            "1729391862339113179",
-            "1729391860653920475",
-            "1729385798632640731",
-            "1729385872001831131",
-            "1729385810128507099",
-            "1729387967841997019",
-            "1729387931860635867",
-            "1729391868219986139",
-            "1729388554561294555",
-            "1730130703186235611",
-            "1729388510632448219",
-            "1730273357213896923",
-            "1729954162227777755",
-            "1729746413090279643",
-            "1730130752085856475",
-            "1730129060140454107",
-            "1729449384565117147",
-            "1729388511036477659",
-            "1729385822727409883",
-            "1729385809950380251",
-            "1730151035281707227",
-            "1730130958582190299",
-            "1730130868699435227",
-            "1730129811577671899",
-            "1729664580475916507",
-            "1729387938703773915",
-            "1730284425313423579",
-            "1730140656666317019",
-            "1730130928473313499",
-            "1730130848266359003",
-            "1730130607268729051",
-            "1730129608917422299",
-            "1730129570622640347",
-            "1730129398592344283",
-            "1730105130585657563",
-            "1730013557566443739",
-            "1729441013780025563"
-          ],
-          "budget": 150.0
-        },
-        {
-          "name": "Soap Dispenser GMV",
-          "campaign_id": "1829391459188785",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 1.5,
-          "status": "DISABLE",
-          "start": "2025-04-14",
-          "product_ids": [
-            "1729385810512941275"
-          ],
-          "budget": 700.0
-        },
-        {
-          "name": "Everlast GMV",
-          "campaign_id": "1829391637802113",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 1.8,
-          "status": "DISABLE",
-          "start": "2025-04-14",
-          "product_ids": [
-            "1729385810603249883",
-            "1729391863680307419",
-            "1729385810182639835",
-            "1729385871983677659",
-            "1729394250782118107",
-            "1729391860653920475",
-            "1729388554561294555",
-            "1730130703186235611",
-            "1729391868219986139",
-            "1730130752085856475",
-            "1730130958582190299",
-            "1730130868699435227",
-            "1730284425313423579",
-            "1730130848266359003",
-            "1730130607268729051",
-            "1730129608917422299",
-            "1730129570622640347",
-            "1730105130585657563"
-          ],
-          "budget": 150.0
-        },
-        {
-          "name": "SC GMV",
-          "campaign_id": "1832097782843522",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 1.0,
-          "status": "DISABLE",
-          "start": "2025-05-14",
-          "product_ids": [
-            "1729394250782118107"
-          ],
-          "budget": 300.0
-        },
-        {
-          "name": "Cooler Backpack GMV",
-          "campaign_id": "1832097852359762",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 1.3,
-          "status": "DISABLE",
-          "start": "2025-05-14",
-          "product_ids": [
-            "1729385718293303515",
-            "1730284425313423579"
-          ],
-          "budget": 500.0
-        },
-        {
-          "name": "Cooler Backpack Chair GMV",
-          "campaign_id": "1832097893115937",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 1.7,
-          "status": "DISABLE",
-          "start": "2025-05-14",
-          "product_ids": [
-            "1730284425313423579"
-          ],
-          "budget": 500.0
-        },
-        {
-          "name": "GMV ALL - SD Focused ",
-          "campaign_id": "1832097992862817",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 4.0,
-          "status": "DISABLE",
-          "start": "2025-05-14",
-          "product_ids": [
-            "1729391862339113179",
-            "1730140656666317019"
-          ],
-          "budget": 800.0
-        },
-        {
-          "name": "SGNL - Knee Pillow - Volume First 1.2 ROI - Change on 8th Sept. Testing - (12am/12pm)",
-          "campaign_id": "1842139342632994",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 0.9,
-          "status": "DISABLE",
-          "start": "2025-09-02",
-          "product_ids": [
-            "1729391868219986139"
-          ],
-          "budget": 300.0
-        },
-        {
-          "name": "SGNL - Humidifier 2.5 L",
-          "campaign_id": "1842139500366897",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 2.4,
-          "status": "DISABLE",
-          "start": "2025-09-02",
-          "product_ids": [
-            "1730105130585657563"
-          ],
-          "budget": 600.0
-        },
-        {
-          "name": "SGNL - Humidifiers 6L - Volume First 1.2 ROI - Change on 8th Sept. Testing - (12am/12pm)",
-          "campaign_id": "1842139774899666",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 2.0,
-          "status": "DISABLE",
-          "start": "2025-09-02",
-          "product_ids": [
-            "1730129570622640347"
-          ],
-          "budget": 300.0
-        },
-        {
-          "name": "SGNL - Coffee Maker",
-          "campaign_id": "1843588553964673",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 4.0,
-          "status": "DISABLE",
-          "start": "2025-09-18",
-          "product_ids": [
-            "1729746413090279643",
-            "1729387931860635867"
-          ],
-          "budget": 200.0
-        },
-        {
-          "name": "Temporary - SGNL - 6L Humidifier",
-          "campaign_id": "1843679900852337",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 4.0,
-          "status": "DISABLE",
-          "start": "2025-09-19",
-          "product_ids": [
-            "1730129570622640347"
-          ],
-          "budget": 1000.0
-        },
-        {
-          "name": "SGNL - Humidifier - Mix",
-          "campaign_id": "1843680791532722",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 4.0,
-          "status": "DISABLE",
-          "start": "2025-09-19",
-          "product_ids": [
-            "1730013557566443739",
-            "1730129608917422299",
-            "1729391860653920475"
-          ],
-          "budget": 1000.0
-        },
-        {
-          "name": "Temporary - SGNL - Knee Pillow",
-          "campaign_id": "1843681070439810",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 5.0,
-          "status": "DISABLE",
-          "start": "2025-09-19",
-          "product_ids": [
-            "1729385798566514907",
-            "1729391868219986139"
-          ],
-          "budget": 1000.0
-        },
-        {
-          "name": "SGNL - Support Pillow",
-          "campaign_id": "1843690736326754",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 5.0,
-          "status": "DISABLE",
-          "start": "2025-09-19",
-          "product_ids": [
-            "1730130752085856475",
-            "1730130848266359003"
-          ],
-          "budget": 1000.0
-        },
-        {
-          "name": "Temporary SGNL - Seat Cushions",
-          "campaign_id": "1843691852661378",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 5.0,
-          "status": "DISABLE",
-          "start": "2025-09-19",
-          "product_ids": [
-            "1729394250782118107",
-            "1730130868699435227",
-            "1729388511036477659",
-            "1730130607268729051",
-            "1730130958582190299"
-          ],
-          "budget": 1000.0
-        },
-        {
-          "name": "[Auto created] Black Friday Promotion_20251107044411",
-          "campaign_id": "1848105388609553",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 1.2,
-          "status": "DISABLE",
-          "start": "2025-11-13",
-          "product_ids": [
-            "1730129570622640347",
-            "1730105130585657563"
-          ],
-          "budget": 400.0
-        },
-        {
-          "name": "Clear rear bidet test campaign",
-          "campaign_id": "1856647889479826",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 15.0,
-          "status": "DISABLE",
-          "start": "2026-02-09",
-          "product_ids": [
-            "1729385884864975067"
-          ],
-          "budget": 50.0
-        },
-        {
-          "name": "Beach Blanket Test Campaign",
-          "campaign_id": "1860057113839666",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 12.0,
-          "status": "DISABLE",
-          "start": "2026-03-19",
-          "product_ids": [
-            "1729388554561294555"
-          ],
-          "budget": 20.0
-        },
-        {
-          "name": "Screen Door",
-          "campaign_id": "1865906453543986",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 2.5,
-          "status": "DISABLE",
-          "start": "2026-05-22",
-          "product_ids": [
-            "1729391862339113179"
-          ],
-          "budget": 500.0
-        },
-        {
-          "name": "Bidet 7/6",
-          "campaign_id": "1869091438759025",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 2.5,
-          "status": "DISABLE",
-          "start": "2026-06-26",
-          "product_ids": [
-            "1729385884864975067"
-          ],
-          "budget": 1000.0
-        },
-        {
-          "name": "Shop Wide",
-          "campaign_id": "1870566666748178",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 2.0,
-          "status": "DISABLE",
-          "start": "2026-07-13",
-          "product_ids": [
-            "1730105130585657563",
-            "1729388554561294555",
-            "1729388475149750491",
-            "1730129570622640347",
-            "1730273357213896923"
-          ],
-          "budget": 700.0
-        },
-        {
-          "name": "[Auto-created] US Summer Sale Promotion_20260716033958",
-          "campaign_id": "1870840754793602",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 2.0,
-          "status": "DISABLE",
-          "start": "2026-07-23",
-          "product_ids": [
-            "1730130848266359003",
-            "1729391862019821787"
-          ],
-          "budget": 200.0
-        },
-        {
-          "name": "[Auto-created] US SS Level Back to School Promotion_20260820202825",
-          "campaign_id": "1874074123260274",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 5.4,
-          "status": "DISABLE",
-          "start": "2026-08-21",
-          "product_ids": [
-            "1729391868219986139",
-            "1730130752085856475",
-            "1732530411400171739",
-            "1729385798535319771",
-            "1732530504119718107",
-            "1729385798632640731",
-            "1729385798566514907"
-          ],
-          "budget": 200.0
-        },
-        {
-          "name": "Repel GMV MAX 9/29",
-          "campaign_id": "1877681559235809",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 0.6,
-          "status": "DISABLE",
-          "start": "2026-09-29",
-          "product_ids": [
-            "1732530504119718107"
-          ],
-          "budget": 300.0
-        },
-        {
-          "name": "Repel Blitz Ad Campaign 10/5 (1 ROI)",
-          "campaign_id": "1878225250482562",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 1.2,
-          "status": "DISABLE",
-          "start": "2026-10-05",
-          "product_ids": [
-            "1732530504119718107"
-          ],
-          "budget": 600.0
-        },
-        {
-          "name": "[Auto-created] US Black Friday Cyber Monday Promotion_20261105092150",
-          "campaign_id": "1881009178555186",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 5.5,
-          "status": "DISABLE",
-          "start": "2026-11-12",
-          "product_ids": [
-            "1729394250782118107",
-            "1732530411400171739",
-            "1729391862339113179",
-            "1732530504119718107"
-          ],
-          "budget": 400.0
-        },
-        {
-          "name": "BFCM Car Seat Cushion GMV Max",
-          "campaign_id": "1881446038169601",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 2.5,
-          "status": "DISABLE",
-          "start": "2026-11-10",
-          "product_ids": [
-            "1732604651629416667"
-          ],
-          "budget": 150.0
-        },
-        {
-          "name": "Tiktok shop promotion autocreated_20261125223002",
-          "campaign_id": "1882865722972194",
-          "revenue": 0,
-          "spend": 0,
-          "roi": 0,
-          "orders": 0,
-          "cost_per_order": 0,
-          "roas_target": 10.0,
-          "status": "DISABLE",
-          "start": "2026-12-02",
-          "product_ids": [
-            "1732777280888475867"
-          ],
-          "budget": 200.0
-        }
-      ]
-    },
     "month": {
-      "range": "2026-11-14 to 2026-12-13",
+      "range": "2026-11-21 to 2026-12-20",
       "totals": {
-        "revenue": 6233.27,
-        "spend": 4863.04,
-        "orders": 236,
-        "roi": 1.282
+        "revenue": 11818.41,
+        "spend": 7827.85,
+        "orders": 300,
+        "roi": 1.51
       },
       "campaigns": [
         {
+          "name": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
+          "campaign_id": "1884040869610658",
+          "revenue": 7814.49,
+          "spend": 4555.79,
+          "roi": 1.715,
+          "orders": 149,
+          "cost_per_order": 30.58,
+          "roas_target": 2.0,
+          "status": "ENABLE",
+          "start": "2026-12-08",
+          "product_ids": [
+            "1732777280888475867"
+          ],
+          "budget": 3880.0
+        },
+        {
           "name": "BFCM Screendoor GMV Max ",
           "campaign_id": "1881445487256609",
-          "revenue": 2843.83,
-          "spend": 1337.54,
-          "roi": 2.126,
-          "orders": 134,
-          "cost_per_order": 9.98,
+          "revenue": 1950.86,
+          "spend": 979.98,
+          "roi": 1.991,
+          "orders": 94,
+          "cost_per_order": 10.43,
           "roas_target": 2.1,
           "status": "ENABLE",
           "start": "2026-11-10",
@@ -1554,11 +1570,11 @@
         {
           "name": "BFCM Repel GMV Max Campaign",
           "campaign_id": "1881446278604817",
-          "revenue": 1545.33,
-          "spend": 976.36,
-          "roi": 1.583,
-          "orders": 67,
-          "cost_per_order": 14.57,
+          "revenue": 864.25,
+          "spend": 612.91,
+          "roi": 1.41,
+          "orders": 35,
+          "cost_per_order": 17.51,
           "roas_target": 1.8,
           "status": "ENABLE",
           "start": "2026-11-10",
@@ -1568,45 +1584,13 @@
           "budget": 200.0
         },
         {
-          "name": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
-          "campaign_id": "1884040869610658",
-          "revenue": 719.8,
-          "spend": 1037.13,
-          "roi": 0.694,
-          "orders": 13,
-          "cost_per_order": 79.78,
-          "roas_target": 2.0,
-          "status": "ENABLE",
-          "start": "2026-12-08",
-          "product_ids": [
-            "1732777280888475867"
-          ],
-          "budget": 3880.0
-        },
-        {
-          "name": "BFCM Seat Cushion GMV Max",
-          "campaign_id": "1881572494944289",
-          "revenue": 463.28,
-          "spend": 602.63,
-          "roi": 0.769,
-          "orders": 11,
-          "cost_per_order": 54.78,
-          "roas_target": 1.7,
-          "status": "DISABLE",
-          "start": "2026-11-11",
-          "product_ids": [
-            "1729394250782118107"
-          ],
-          "budget": 150.0
-        },
-        {
           "name": "Holiday Haul_Elevate_12-01-2026",
           "campaign_id": "1883303012592753",
-          "revenue": 459.72,
-          "spend": 520.13,
-          "roi": 0.884,
-          "orders": 8,
-          "cost_per_order": 65.02,
+          "revenue": 666.69,
+          "spend": 914.16,
+          "roi": 0.729,
+          "orders": 11,
+          "cost_per_order": 83.11,
           "roas_target": 3.0,
           "status": "ENABLE",
           "start": "2026-12-02",
@@ -1614,6 +1598,22 @@
             "1732530411400171739"
           ],
           "budget": 125.0
+        },
+        {
+          "name": "BFCM Seat Cushion GMV Max",
+          "campaign_id": "1881572494944289",
+          "revenue": 320.81,
+          "spend": 398.73,
+          "roi": 0.805,
+          "orders": 8,
+          "cost_per_order": 49.84,
+          "roas_target": 1.7,
+          "status": "DISABLE",
+          "start": "2026-11-11",
+          "product_ids": [
+            "1729394250782118107"
+          ],
+          "budget": 150.0
         },
         {
           "name": "HolidayHaul_CloudFur_12-01-2026",
@@ -1635,10 +1635,10 @@
           "name": "BFCM Elevate Seat Cushion GMV Max",
           "campaign_id": "1881445716726193",
           "revenue": 90.11,
-          "spend": 60.85,
-          "roi": 1.481,
+          "spend": 37.88,
+          "roi": 2.379,
           "orders": 1,
-          "cost_per_order": 60.85,
+          "cost_per_order": 37.88,
           "roas_target": 2.2,
           "status": "DISABLE",
           "start": "2026-11-10",
@@ -2288,14 +2288,30 @@
       ]
     },
     "60d": {
-      "range": "2026-10-15 to 2026-12-13",
+      "range": "2026-10-22 to 2026-12-20",
       "totals": {
-        "revenue": 8522.11,
-        "spend": 6832.89,
-        "orders": 331,
-        "roi": 1.247
+        "revenue": 14322.11,
+        "spend": 9192.37,
+        "orders": 408,
+        "roi": 1.558
       },
       "campaigns": [
+        {
+          "name": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
+          "campaign_id": "1884040869610658",
+          "revenue": 7814.49,
+          "spend": 4555.79,
+          "roi": 1.715,
+          "orders": 149,
+          "cost_per_order": 30.58,
+          "roas_target": 2.0,
+          "status": "ENABLE",
+          "start": "2026-12-08",
+          "product_ids": [
+            "1732777280888475867"
+          ],
+          "budget": 3880.0
+        },
         {
           "name": "BFCM Screendoor GMV Max ",
           "campaign_id": "1881445487256609",
@@ -2329,52 +2345,20 @@
           "budget": 200.0
         },
         {
-          "name": "Repel Blitz Ad Campaign 10/5 (1 ROI)",
-          "campaign_id": "1878225250482562",
-          "revenue": 743.97,
-          "spend": 1208.86,
-          "roi": 0.615,
-          "orders": 34,
-          "cost_per_order": 35.55,
-          "roas_target": 1.2,
-          "status": "DISABLE",
-          "start": "2026-10-05",
-          "product_ids": [
-            "1732530504119718107"
-          ],
-          "budget": 600.0
-        },
-        {
-          "name": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
-          "campaign_id": "1884040869610658",
-          "revenue": 719.8,
-          "spend": 1037.13,
-          "roi": 0.694,
-          "orders": 13,
-          "cost_per_order": 79.78,
-          "roas_target": 2.0,
+          "name": "Holiday Haul_Elevate_12-01-2026",
+          "campaign_id": "1883303012592753",
+          "revenue": 666.69,
+          "spend": 914.16,
+          "roi": 0.729,
+          "orders": 11,
+          "cost_per_order": 83.11,
+          "roas_target": 3.0,
           "status": "ENABLE",
-          "start": "2026-12-08",
+          "start": "2026-12-02",
           "product_ids": [
-            "1732777280888475867"
+            "1732530411400171739"
           ],
-          "budget": 3880.0
-        },
-        {
-          "name": "Screen Door",
-          "campaign_id": "1865906453543986",
-          "revenue": 593.72,
-          "spend": 248.41,
-          "roi": 2.39,
-          "orders": 25,
-          "cost_per_order": 9.94,
-          "roas_target": 2.5,
-          "status": "DISABLE",
-          "start": "2026-05-22",
-          "product_ids": [
-            "1729391862339113179"
-          ],
-          "budget": 500.0
+          "budget": 125.0
         },
         {
           "name": "BFCM Seat Cushion GMV Max",
@@ -2391,38 +2375,6 @@
             "1729394250782118107"
           ],
           "budget": 150.0
-        },
-        {
-          "name": "Holiday Haul_Elevate_12-01-2026",
-          "campaign_id": "1883303012592753",
-          "revenue": 459.72,
-          "spend": 520.13,
-          "roi": 0.884,
-          "orders": 8,
-          "cost_per_order": 65.02,
-          "roas_target": 3.0,
-          "status": "ENABLE",
-          "start": "2026-12-02",
-          "product_ids": [
-            "1732530411400171739"
-          ],
-          "budget": 125.0
-        },
-        {
-          "name": "Bidet 7/6",
-          "campaign_id": "1869091438759025",
-          "revenue": 163.97,
-          "spend": 95.94,
-          "roi": 1.709,
-          "orders": 3,
-          "cost_per_order": 31.98,
-          "roas_target": 2.5,
-          "status": "DISABLE",
-          "start": "2026-06-26",
-          "product_ids": [
-            "1729385884864975067"
-          ],
-          "budget": 1000.0
         },
         {
           "name": "HolidayHaul_CloudFur_12-01-2026",
@@ -2937,6 +2889,38 @@
           "budget": 20.0
         },
         {
+          "name": "Screen Door",
+          "campaign_id": "1865906453543986",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 2.5,
+          "status": "DISABLE",
+          "start": "2026-05-22",
+          "product_ids": [
+            "1729391862339113179"
+          ],
+          "budget": 500.0
+        },
+        {
+          "name": "Bidet 7/6",
+          "campaign_id": "1869091438759025",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 2.5,
+          "status": "DISABLE",
+          "start": "2026-06-26",
+          "product_ids": [
+            "1729385884864975067"
+          ],
+          "budget": 1000.0
+        },
+        {
           "name": "Shop Wide",
           "campaign_id": "1870566666748178",
           "revenue": 0,
@@ -3012,6 +2996,22 @@
           "budget": 300.0
         },
         {
+          "name": "Repel Blitz Ad Campaign 10/5 (1 ROI)",
+          "campaign_id": "1878225250482562",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 1.2,
+          "status": "DISABLE",
+          "start": "2026-10-05",
+          "product_ids": [
+            "1732530504119718107"
+          ],
+          "budget": 600.0
+        },
+        {
           "name": "[Auto-created] US Black Friday Cyber Monday Promotion_20261105092150",
           "campaign_id": "1881009178555186",
           "revenue": 0,
@@ -3049,22 +3049,22 @@
       ]
     },
     "90d": {
-      "range": "2026-09-15 to 2026-12-13",
+      "range": "2026-09-22 to 2026-12-20",
       "totals": {
-        "revenue": 32177.65,
-        "spend": 22143.14,
-        "orders": 1194,
-        "roi": 1.453
+        "revenue": 34950.26,
+        "spend": 23206.43,
+        "orders": 1183,
+        "roi": 1.506
       },
       "campaigns": [
         {
           "name": "Screen Door",
           "campaign_id": "1865906453543986",
-          "revenue": 11385.59,
-          "spend": 4919.31,
-          "roi": 2.314,
-          "orders": 503,
-          "cost_per_order": 9.78,
+          "revenue": 9562.12,
+          "spend": 4012.64,
+          "roi": 2.383,
+          "orders": 422,
+          "cost_per_order": 9.51,
           "roas_target": 2.5,
           "status": "DISABLE",
           "start": "2026-05-22",
@@ -3074,13 +3074,29 @@
           "budget": 500.0
         },
         {
+          "name": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
+          "campaign_id": "1884040869610658",
+          "revenue": 7814.49,
+          "spend": 4555.79,
+          "roi": 1.715,
+          "orders": 149,
+          "cost_per_order": 30.58,
+          "roas_target": 2.0,
+          "status": "ENABLE",
+          "start": "2026-12-08",
+          "product_ids": [
+            "1732777280888475867"
+          ],
+          "budget": 3880.0
+        },
+        {
           "name": "Bidet 7/6",
           "campaign_id": "1869091438759025",
-          "revenue": 8181.6,
-          "spend": 4690.1,
-          "roi": 1.744,
-          "orders": 189,
-          "cost_per_order": 24.82,
+          "revenue": 6485.31,
+          "spend": 3628.32,
+          "roi": 1.787,
+          "orders": 151,
+          "cost_per_order": 24.03,
           "roas_target": 2.5,
           "status": "DISABLE",
           "start": "2026-06-26",
@@ -3138,13 +3154,29 @@
           "budget": 200.0
         },
         {
+          "name": "Holiday Haul_Elevate_12-01-2026",
+          "campaign_id": "1883303012592753",
+          "revenue": 666.69,
+          "spend": 914.16,
+          "roi": 0.729,
+          "orders": 11,
+          "cost_per_order": 83.11,
+          "roas_target": 3.0,
+          "status": "ENABLE",
+          "start": "2026-12-02",
+          "product_ids": [
+            "1732530411400171739"
+          ],
+          "budget": 125.0
+        },
+        {
           "name": "Shop Wide",
           "campaign_id": "1870566666748178",
-          "revenue": 1515.66,
-          "spend": 1403.84,
-          "roi": 1.08,
-          "orders": 49,
-          "cost_per_order": 28.65,
+          "revenue": 618.33,
+          "spend": 812.38,
+          "roi": 0.761,
+          "orders": 22,
+          "cost_per_order": 36.93,
           "roas_target": 2.0,
           "status": "DISABLE",
           "start": "2026-07-13",
@@ -3156,22 +3188,6 @@
             "1730273357213896923"
           ],
           "budget": 700.0
-        },
-        {
-          "name": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
-          "campaign_id": "1884040869610658",
-          "revenue": 719.8,
-          "spend": 1037.13,
-          "roi": 0.694,
-          "orders": 13,
-          "cost_per_order": 79.78,
-          "roas_target": 2.0,
-          "status": "ENABLE",
-          "start": "2026-12-08",
-          "product_ids": [
-            "1732777280888475867"
-          ],
-          "budget": 3880.0
         },
         {
           "name": "Repel GMV MAX 9/29",
@@ -3190,28 +3206,6 @@
           "budget": 300.0
         },
         {
-          "name": "[Auto-created] US SS Level Back to School Promotion_20260820202825",
-          "campaign_id": "1874074123260274",
-          "revenue": 499.83,
-          "spend": 612.34,
-          "roi": 0.816,
-          "orders": 16,
-          "cost_per_order": 38.27,
-          "roas_target": 5.4,
-          "status": "DISABLE",
-          "start": "2026-08-21",
-          "product_ids": [
-            "1729391868219986139",
-            "1730130752085856475",
-            "1732530411400171739",
-            "1729385798535319771",
-            "1732530504119718107",
-            "1729385798632640731",
-            "1729385798566514907"
-          ],
-          "budget": 200.0
-        },
-        {
           "name": "BFCM Seat Cushion GMV Max",
           "campaign_id": "1881572494944289",
           "revenue": 463.28,
@@ -3228,20 +3222,26 @@
           "budget": 150.0
         },
         {
-          "name": "Holiday Haul_Elevate_12-01-2026",
-          "campaign_id": "1883303012592753",
-          "revenue": 459.72,
-          "spend": 520.13,
-          "roi": 0.884,
-          "orders": 8,
-          "cost_per_order": 65.02,
-          "roas_target": 3.0,
-          "status": "ENABLE",
-          "start": "2026-12-02",
+          "name": "[Auto-created] US SS Level Back to School Promotion_20260820202825",
+          "campaign_id": "1874074123260274",
+          "revenue": 387.87,
+          "spend": 322.85,
+          "roi": 1.201,
+          "orders": 12,
+          "cost_per_order": 26.9,
+          "roas_target": 5.4,
+          "status": "DISABLE",
+          "start": "2026-08-21",
           "product_ids": [
-            "1732530411400171739"
+            "1729391868219986139",
+            "1730130752085856475",
+            "1732530411400171739",
+            "1729385798535319771",
+            "1732530504119718107",
+            "1729385798632640731",
+            "1729385798566514907"
           ],
-          "budget": 125.0
+          "budget": 200.0
         },
         {
           "name": "HolidayHaul_CloudFur_12-01-2026",
@@ -3810,22 +3810,22 @@
       ]
     },
     "live7d": {
-      "range": "2026-12-14 to 2026-12-20",
+      "range": "2026-12-15 to 2026-12-21",
       "totals": {
-        "revenue": 3936.75,
-        "spend": 2450.9,
-        "orders": 74,
-        "roi": 1.606
+        "revenue": 6372.26,
+        "spend": 3179.19,
+        "orders": 122,
+        "roi": 2.004
       },
       "campaigns": [
         {
           "name": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
           "campaign_id": "1884040869610658",
-          "revenue": 3729.78,
-          "spend": 2185.88,
-          "roi": 1.706,
-          "orders": 71,
-          "cost_per_order": 30.79,
+          "revenue": 6165.29,
+          "spend": 2826.06,
+          "roi": 2.182,
+          "orders": 119,
+          "cost_per_order": 23.75,
           "roas_target": 2.0,
           "status": "ENABLE",
           "start": "2026-12-08",
@@ -3838,10 +3838,10 @@
           "name": "Holiday Haul_Elevate_12-01-2026",
           "campaign_id": "1883303012592753",
           "revenue": 206.97,
-          "spend": 265.02,
-          "roi": 0.781,
+          "spend": 353.13,
+          "roi": 0.586,
           "orders": 3,
-          "cost_per_order": 88.34,
+          "cost_per_order": 117.71,
           "roas_target": 3.0,
           "status": "ENABLE",
           "start": "2026-12-02",
