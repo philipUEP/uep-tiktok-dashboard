@@ -1,7 +1,7 @@
 {
   "_provenance": {
     "source": "Cruva REST /shop/stats with product_id + include_charts",
-    "pulled_on": "2026-12-21",
+    "pulled_on": "2026-12-22",
     "range": {
       "from": "2026-12-14",
       "to": "2026-12-20"
@@ -11,7 +11,7 @@
     {
       "product_id": "1732777280888475867",
       "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-      "total_gmv": 4099.99,
+      "total_gmv": 4167.79,
       "daily": [
         {
           "date": "2026-12-14",
@@ -45,8 +45,8 @@
         },
         {
           "date": "2026-12-20",
-          "gmv": 1517.51,
-          "units": 53.0
+          "gmv": 1585.31,
+          "units": 56.0
         }
       ]
     },
@@ -179,7 +179,7 @@
     {
       "product_id": "1732530411400171739",
       "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Elevate Memory Foam Seat Cushion & Lumbar Support, Contoured Design, Non-Slip, for Office, Car & Gaming Chairs",
-      "total_gmv": 180.13,
+      "total_gmv": 240.84,
       "daily": [
         {
           "date": "2026-12-14",
@@ -213,8 +213,8 @@
         },
         {
           "date": "2026-12-20",
-          "gmv": 0.0,
-          "units": 0.0
+          "gmv": 60.71,
+          "units": 1.0
         }
       ]
     },

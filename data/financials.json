@@ -1,7 +1,7 @@
 {
   "_provenance": {
     "source": "Cruva REST API /shop/stats, /ads/campaigns, /timeseries/products, /shop/skus",
-    "pulled_on": "2026-12-21",
+    "pulled_on": "2026-12-22",
     "note": "Operational P&L view. COGS is not populated in Cruva, so no gross-profit line is computed; the net line excludes COGS."
   },
   "cogs": {
@@ -13,56 +13,56 @@
     "week": {
       "range": "2026-12-14 to 2026-12-20",
       "revenue": {
-        "total_gmv": 7818.56,
-        "affiliate_gmv": 3281.61,
-        "video_gmv": 2996.78,
+        "total_gmv": 7947.07,
+        "affiliate_gmv": 4637.52,
+        "video_gmv": 4237.66,
         "live_gmv": 70.04,
-        "shop_tab_gmv": 3521.73,
-        "gmv_max_revenue": 7301.66,
+        "shop_tab_gmv": 3582.44,
+        "gmv_max_revenue": 7351.86,
         "subscription_revenue": 0
       },
       "spend": {
-        "ad_spend": 3912.69,
-        "commission": 408.28,
+        "ad_spend": 3980.91,
+        "commission": 561.53,
         "refund_amount": 432.19,
-        "shipping_fees": 1732.8
+        "shipping_fees": 1763.2
       },
-      "net_after_ads_commissions_refunds": 3065.4,
+      "net_after_ads_commissions_refunds": 2972.44,
       "ratios": {
-        "blended_roas": 1.9983,
-        "gmv_max_roas": 1.8661,
-        "commission_rate_pct": 12.44,
-        "refund_rate_pct": 5.53,
-        "aov": 33.7,
-        "gpm": 12.47,
-        "emv": 1201.62,
-        "gmv_per_sample_delivered": 9.4
+        "blended_roas": 1.9963,
+        "gmv_max_roas": 1.8468,
+        "commission_rate_pct": 12.11,
+        "refund_rate_pct": 5.44,
+        "aov": 33.67,
+        "gpm": 12.24,
+        "emv": 1731.24,
+        "gmv_per_sample_delivered": 13.29
       },
       "volume": {
-        "orders": 232,
-        "units_sold": 249.0,
-        "creators": 325,
+        "orders": 236,
+        "units_sold": 253.0,
+        "creators": 345,
         "samples_delivered": 349,
-        "video_views": 240323
+        "video_views": 346247
       },
       "products": [
         {
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
           "price": 69.0,
-          "total_gmv": 4099.99,
+          "total_gmv": 4167.79,
           "share_pct": 52.4,
-          "video_gmv": 3436.94,
+          "video_gmv": 3504.74,
           "live_gmv": 70.04,
           "shop_tab_gmv": 951.39,
-          "units_sold": 140
+          "units_sold": 143
         },
         {
           "product_id": "1729385798535319771",
           "product_name": "Everlasting Comfort Luxury Memory Foam Tub Bath Pillow for Adults - 14.56\"l x 15.35\"w, Cover Included, 4-Cup Secure Suction Cups, Airflow Encouragement Mesh, Advanced Upper Body Support, Quick-Dry, Durable Selfcare Bathroom Gadget",
           "price": 29.99,
           "total_gmv": 1906.08,
-          "share_pct": 24.4,
+          "share_pct": 24.0,
           "video_gmv": 59.98,
           "live_gmv": 0,
           "shop_tab_gmv": 1705.15,
@@ -94,12 +94,12 @@
           "product_id": "1732530411400171739",
           "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Elevate Memory Foam Seat Cushion & Lumbar Support, Contoured Design, Non-Slip, for Office, Car & Gaming Chairs",
           "price": 109.99,
-          "total_gmv": 180.13,
-          "share_pct": 2.3,
+          "total_gmv": 240.84,
+          "share_pct": 3.0,
           "video_gmv": 0,
           "live_gmv": 0,
-          "shop_tab_gmv": 119.42,
-          "units_sold": 3
+          "shop_tab_gmv": 180.13,
+          "units_sold": 4
         },
         {
           "product_id": "1729391862339113179",
@@ -323,7 +323,7 @@
         },
         {
           "product_id": "1730129398592344283",
-          "product_name": "Household Shoe Dryer Machine - 110V Compact Foldable Vented Boot Warmer, 2-Hour Fast Drying, Fanless Quiet Powerful Dryer, Timer Control (0-180 Minutes), 2-Tube Design, Gentle on Leather & Rubber, 12.2\" Diameter, Portable for Athletes' Fleece Shoes",
+          "product_name": "New Household Shoe Dryer - 170W Portable 110V Foldable Vented Boot Warmer, Express 2-Hour Fast Dry, Fanless Quiet Operation, 0-180 Min Timer, 2-Tube Design, Gentle on Leather & Rubber, 12.2in Diameter, for Athletes' Fleece Shoes",
           "price": 49.99,
           "total_gmv": 0,
           "share_pct": 0.0,
@@ -414,56 +414,56 @@
     "14d": {
       "range": "2026-12-07 to 2026-12-20",
       "revenue": {
-        "total_gmv": 12351.45,
-        "affiliate_gmv": 5026.05,
-        "video_gmv": 4479.56,
+        "total_gmv": 12479.96,
+        "affiliate_gmv": 6381.96,
+        "video_gmv": 5720.44,
         "live_gmv": 228.62,
-        "shop_tab_gmv": 6821.98,
-        "gmv_max_revenue": 8310.42,
+        "shop_tab_gmv": 6882.69,
+        "gmv_max_revenue": 8360.619999999999,
         "subscription_revenue": 0
       },
       "spend": {
-        "ad_spend": 5467.240000000001,
-        "commission": 633.6,
+        "ad_spend": 5535.460000000001,
+        "commission": 786.85,
         "refund_amount": 637.29,
-        "shipping_fees": 2675.2
+        "shipping_fees": 2705.6
       },
-      "net_after_ads_commissions_refunds": 5613.32,
+      "net_after_ads_commissions_refunds": 5520.36,
       "ratios": {
-        "blended_roas": 2.2592,
-        "gmv_max_roas": 1.52,
-        "commission_rate_pct": 12.61,
-        "refund_rate_pct": 5.16,
-        "aov": 34.41,
-        "gpm": 12.55,
-        "emv": 1784.1,
-        "gmv_per_sample_delivered": 8.93
+        "blended_roas": 2.2545,
+        "gmv_max_roas": 1.5104,
+        "commission_rate_pct": 12.33,
+        "refund_rate_pct": 5.11,
+        "aov": 34.38,
+        "gpm": 12.36,
+        "emv": 2313.72,
+        "gmv_per_sample_delivered": 11.34
       },
       "volume": {
-        "orders": 359,
-        "units_sold": 384.0,
-        "creators": 393,
+        "orders": 363,
+        "units_sold": 388.0,
+        "creators": 412,
         "samples_delivered": 563,
-        "video_views": 356820
+        "video_views": 462744
       },
       "products": [
         {
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
           "price": 69.0,
-          "total_gmv": 4739.29,
-          "share_pct": 38.4,
-          "video_gmv": 3809.6,
+          "total_gmv": 4807.09,
+          "share_pct": 38.5,
+          "video_gmv": 3877.4,
           "live_gmv": 228.62,
           "shop_tab_gmv": 1035.23,
-          "units_sold": 158
+          "units_sold": 161
         },
         {
           "product_id": "1729385798535319771",
           "product_name": "Everlasting Comfort Luxury Memory Foam Tub Bath Pillow for Adults - 14.56\"l x 15.35\"w, Cover Included, 4-Cup Secure Suction Cups, Airflow Encouragement Mesh, Advanced Upper Body Support, Quick-Dry, Durable Selfcare Bathroom Gadget",
           "price": 29.99,
           "total_gmv": 3549.8,
-          "share_pct": 28.7,
+          "share_pct": 28.4,
           "video_gmv": 223.09,
           "live_gmv": 0,
           "shop_tab_gmv": 3199.75,
@@ -474,7 +474,7 @@
           "product_name": "Clear Rear Ultra-Slim Bidet Attachment for Toilet - Non-Electric Dual Retractable Self-Cleaning Nozzles, Fresh Water Sprayer, Adjustable Water Pressure, Front & Rear Wash, No-Tool 15 Minute Install, Fits Most Toilets",
           "price": 79.99,
           "total_gmv": 877.84,
-          "share_pct": 7.1,
+          "share_pct": 7.0,
           "video_gmv": 288.56,
           "live_gmv": 144.97,
           "shop_tab_gmv": 586.78,
@@ -485,7 +485,7 @@
           "product_name": "Heavy-Duty Boot and Glove Dryer Powerful Fast Drying Machine with 4 Extendable Removable Tubes, Fanless Quiet Operation, Automatic Drying Mode, 180-Min Auto Timer, 23.62\" D x 13.58\" W x 16.34\" H, 120V 250W Home Shoe Dryer for Sneakers",
           "price": 89.99,
           "total_gmv": 480.01,
-          "share_pct": 3.9,
+          "share_pct": 3.8,
           "video_gmv": 234.04,
           "live_gmv": 0,
           "shop_tab_gmv": 403.7,
@@ -495,12 +495,12 @@
           "product_id": "1732530411400171739",
           "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Elevate Memory Foam Seat Cushion & Lumbar Support, Contoured Design, Non-Slip, for Office, Car & Gaming Chairs",
           "price": 109.99,
-          "total_gmv": 374.53,
-          "share_pct": 3.0,
+          "total_gmv": 435.24,
+          "share_pct": 3.5,
           "video_gmv": 0,
           "live_gmv": 0,
-          "shop_tab_gmv": 313.82,
-          "units_sold": 7
+          "shop_tab_gmv": 374.53,
+          "units_sold": 8
         },
         {
           "product_id": "1729391862339113179",
@@ -540,7 +540,7 @@
           "product_name": "Everlasting Comfort 2.5L Top Fill Cooling Mist Humidifier - Low Noise Ultrasonic, Easy to Fill & Clean, Auto Shut-Off, 20hr Run Time, Corrosion-Resistant, 24V Plug-In, 24W Energy-Saving, High-Low Settings, Cleaning Kit Included, Humidifier for Bedroom",
           "price": 33.99,
           "total_gmv": 254.42,
-          "share_pct": 2.1,
+          "share_pct": 2.0,
           "video_gmv": 220.43,
           "live_gmv": 0,
           "shop_tab_gmv": 99.57,
@@ -573,7 +573,7 @@
           "product_name": "Everlasting Comfort Travel Neck Pillow - Neck Support Pillow for Travel Rest Needs",
           "price": 53.99,
           "total_gmv": 130.92,
-          "share_pct": 1.1,
+          "share_pct": 1.0,
           "video_gmv": 90.43,
           "live_gmv": 0,
           "shop_tab_gmv": 36.44,
@@ -595,7 +595,7 @@
           "product_name": "Everlasting Comfort Queen US Standard Knitted Cooling Blanket (60x80in) - Breathable Cold Blanket, Japanese Ice Fabric Bamboo Blend, Wash-Safe Softness, Double-Sided Reversible with Icy-Cool Side, Lightweight Solid Bedding for Hot Sleepers",
           "price": 39.99,
           "total_gmv": 118.06,
-          "share_pct": 1.0,
+          "share_pct": 0.9,
           "video_gmv": 118.06,
           "live_gmv": 0,
           "shop_tab_gmv": 118.06,
@@ -746,7 +746,7 @@
         },
         {
           "product_id": "1730129398592344283",
-          "product_name": "Household Shoe Dryer Machine - 110V Compact Foldable Vented Boot Warmer, 2-Hour Fast Drying, Fanless Quiet Powerful Dryer, Timer Control (0-180 Minutes), 2-Tube Design, Gentle on Leather & Rubber, 12.2\" Diameter, Portable for Athletes' Fleece Shoes",
+          "product_name": "New Household Shoe Dryer - 170W Portable 110V Foldable Vented Boot Warmer, Express 2-Hour Fast Dry, Fanless Quiet Operation, 0-180 Min Timer, 2-Tube Design, Gentle on Leather & Rubber, 12.2in Diameter, for Athletes' Fleece Shoes",
           "price": 49.99,
           "total_gmv": 0,
           "share_pct": 0.0,
@@ -815,56 +815,56 @@
     "month": {
       "range": "2026-11-21 to 2026-12-20",
       "revenue": {
-        "total_gmv": 18573.23,
-        "affiliate_gmv": 8686.22,
-        "video_gmv": 7866.23,
+        "total_gmv": 18701.74,
+        "affiliate_gmv": 10042.13,
+        "video_gmv": 9107.11,
         "live_gmv": 228.63,
-        "shop_tab_gmv": 10010.9,
-        "gmv_max_revenue": 11818.41,
+        "shop_tab_gmv": 10071.61,
+        "gmv_max_revenue": 11868.609999999999,
         "subscription_revenue": 0
       },
       "spend": {
-        "ad_spend": 7827.850000000001,
-        "commission": 1124.85,
+        "ad_spend": 7896.0700000000015,
+        "commission": 1278.1,
         "refund_amount": 929.72,
-        "shipping_fees": 4484.0
+        "shipping_fees": 4514.4
       },
-      "net_after_ads_commissions_refunds": 8690.81,
+      "net_after_ads_commissions_refunds": 8597.85,
       "ratios": {
-        "blended_roas": 2.3727,
-        "gmv_max_roas": 1.5098,
-        "commission_rate_pct": 12.95,
-        "refund_rate_pct": 5.01,
+        "blended_roas": 2.3685,
+        "gmv_max_roas": 1.5031,
+        "commission_rate_pct": 12.73,
+        "refund_rate_pct": 4.97,
         "aov": 31.01,
-        "gpm": 10.58,
-        "emv": 3704.97,
-        "gmv_per_sample_delivered": 14.15
+        "gpm": 10.72,
+        "emv": 4234.6,
+        "gmv_per_sample_delivered": 16.36
       },
       "volume": {
-        "orders": 599,
-        "units_sold": 639.0,
-        "creators": 465,
+        "orders": 603,
+        "units_sold": 643.0,
+        "creators": 483,
         "samples_delivered": 614,
-        "video_views": 740995
+        "video_views": 846919
       },
       "products": [
         {
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
           "price": 69.0,
-          "total_gmv": 4789.49,
-          "share_pct": 25.8,
-          "video_gmv": 3809.6,
+          "total_gmv": 4857.29,
+          "share_pct": 26.0,
+          "video_gmv": 3877.4,
           "live_gmv": 228.62,
           "shop_tab_gmv": 1085.43,
-          "units_sold": 159
+          "units_sold": 162
         },
         {
           "product_id": "1729385798535319771",
           "product_name": "Everlasting Comfort Luxury Memory Foam Tub Bath Pillow for Adults - 14.56\"l x 15.35\"w, Cover Included, 4-Cup Secure Suction Cups, Airflow Encouragement Mesh, Advanced Upper Body Support, Quick-Dry, Durable Selfcare Bathroom Gadget",
           "price": 29.99,
           "total_gmv": 4490.48,
-          "share_pct": 24.2,
+          "share_pct": 24.0,
           "video_gmv": 421.0,
           "live_gmv": 0,
           "shop_tab_gmv": 3995.81,
@@ -908,7 +908,7 @@
           "product_name": "Heavy-Duty Boot and Glove Dryer Powerful Fast Drying Machine with 4 Extendable Removable Tubes, Fanless Quiet Operation, Automatic Drying Mode, 180-Min Auto Timer, 23.62\" D x 13.58\" W x 16.34\" H, 120V 250W Home Shoe Dryer for Sneakers",
           "price": 89.99,
           "total_gmv": 886.32,
-          "share_pct": 4.8,
+          "share_pct": 4.7,
           "video_gmv": 482.87,
           "live_gmv": 0,
           "shop_tab_gmv": 561.18,
@@ -918,12 +918,12 @@
           "product_id": "1732530411400171739",
           "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Elevate Memory Foam Seat Cushion & Lumbar Support, Contoured Design, Non-Slip, for Office, Car & Gaming Chairs",
           "price": 109.99,
-          "total_gmv": 694.65,
-          "share_pct": 3.7,
+          "total_gmv": 755.36,
+          "share_pct": 4.0,
           "video_gmv": 89.99,
           "live_gmv": 0,
-          "shop_tab_gmv": 543.95,
-          "units_sold": 12
+          "shop_tab_gmv": 604.66,
+          "units_sold": 13
         },
         {
           "product_id": "1729394250782118107",
@@ -1147,7 +1147,7 @@
         },
         {
           "product_id": "1730129398592344283",
-          "product_name": "Household Shoe Dryer Machine - 110V Compact Foldable Vented Boot Warmer, 2-Hour Fast Drying, Fanless Quiet Powerful Dryer, Timer Control (0-180 Minutes), 2-Tube Design, Gentle on Leather & Rubber, 12.2\" Diameter, Portable for Athletes' Fleece Shoes",
+          "product_name": "New Household Shoe Dryer - 170W Portable 110V Foldable Vented Boot Warmer, Express 2-Hour Fast Dry, Fanless Quiet Operation, 0-180 Min Timer, 2-Tube Design, Gentle on Leather & Rubber, 12.2in Diameter, for Athletes' Fleece Shoes",
           "price": 49.99,
           "total_gmv": 0,
           "share_pct": 0.0,
@@ -1216,37 +1216,37 @@
     "60d": {
       "range": "2026-10-22 to 2026-12-20",
       "revenue": {
-        "total_gmv": 26079.59,
-        "affiliate_gmv": 13317.53,
-        "video_gmv": 12120.09,
+        "total_gmv": 26208.1,
+        "affiliate_gmv": 14673.44,
+        "video_gmv": 13360.97,
         "live_gmv": 558.11,
-        "shop_tab_gmv": 13391.4,
-        "gmv_max_revenue": 14322.11,
+        "shop_tab_gmv": 13452.11,
+        "gmv_max_revenue": 14372.310000000001,
         "subscription_revenue": 0
       },
       "spend": {
-        "ad_spend": 9192.369999999999,
-        "commission": 1820.71,
+        "ad_spend": 9260.59,
+        "commission": 1973.96,
         "refund_amount": 1915.83,
-        "shipping_fees": 6467.6
+        "shipping_fees": 6498.0
       },
-      "net_after_ads_commissions_refunds": 13150.68,
+      "net_after_ads_commissions_refunds": 13057.72,
       "ratios": {
-        "blended_roas": 2.8371,
-        "gmv_max_roas": 1.558,
-        "commission_rate_pct": 13.67,
-        "refund_rate_pct": 7.35,
-        "aov": 30.15,
-        "gpm": 7.56,
-        "emv": 7926.23,
-        "gmv_per_sample_delivered": 21.07
+        "blended_roas": 2.8301,
+        "gmv_max_roas": 1.552,
+        "commission_rate_pct": 13.45,
+        "refund_rate_pct": 7.31,
+        "aov": 30.16,
+        "gpm": 7.82,
+        "emv": 8455.85,
+        "gmv_per_sample_delivered": 23.22
       },
       "volume": {
-        "orders": 865,
-        "units_sold": 935.0,
-        "creators": 556,
+        "orders": 869,
+        "units_sold": 939.0,
+        "creators": 574,
         "samples_delivered": 632,
-        "video_views": 1585246
+        "video_views": 1691170
       },
       "products": [
         {
@@ -1254,7 +1254,7 @@
           "product_name": "\u3010Holiday Deal\u3011Flux Phenom Magnetic Screen Door (38x82 in), Hands-Free Automatic Self-Closing, 52 Magnets, No-Drill Install, for Patios & Porches, Apartments, RVs",
           "price": 27.99,
           "total_gmv": 5240.21,
-          "share_pct": 20.1,
+          "share_pct": 20.0,
           "video_gmv": 4345.33,
           "live_gmv": 27.83,
           "shop_tab_gmv": 1404.41,
@@ -1264,19 +1264,19 @@
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
           "price": 69.0,
-          "total_gmv": 5055.25,
-          "share_pct": 19.4,
-          "video_gmv": 3809.6,
+          "total_gmv": 5123.05,
+          "share_pct": 19.5,
+          "video_gmv": 3877.4,
           "live_gmv": 228.62,
           "shop_tab_gmv": 1192.19,
-          "units_sold": 164
+          "units_sold": 167
         },
         {
           "product_id": "1729385798535319771",
           "product_name": "Everlasting Comfort Luxury Memory Foam Tub Bath Pillow for Adults - 14.56\"l x 15.35\"w, Cover Included, 4-Cup Secure Suction Cups, Airflow Encouragement Mesh, Advanced Upper Body Support, Quick-Dry, Durable Selfcare Bathroom Gadget",
           "price": 29.99,
           "total_gmv": 4692.8,
-          "share_pct": 18.0,
+          "share_pct": 17.9,
           "video_gmv": 450.99,
           "live_gmv": 0,
           "shop_tab_gmv": 4170.28,
@@ -1287,7 +1287,7 @@
           "product_name": "Clear Rear Ultra-Slim Bidet Attachment for Toilet - Non-Electric Dual Retractable Self-Cleaning Nozzles, Fresh Water Sprayer, Adjustable Water Pressure, Front & Rear Wash, No-Tool 15 Minute Install, Fits Most Toilets",
           "price": 79.99,
           "total_gmv": 2233.83,
-          "share_pct": 8.6,
+          "share_pct": 8.5,
           "video_gmv": 868.45,
           "live_gmv": 355.89,
           "shop_tab_gmv": 1359.93,
@@ -1298,7 +1298,7 @@
           "product_name": "\u3010Holiday Deal\u3011Repel Travel Umbrella, 100MPH Windproof Tested, 9-Rib Fiberglass, Auto Open/Close, Lightweight for Commute & Travel",
           "price": 69.99,
           "total_gmv": 1943.78,
-          "share_pct": 7.5,
+          "share_pct": 7.4,
           "video_gmv": 1139.52,
           "live_gmv": 0,
           "shop_tab_gmv": 847.08,
@@ -1330,12 +1330,12 @@
           "product_id": "1732530411400171739",
           "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Elevate Memory Foam Seat Cushion & Lumbar Support, Contoured Design, Non-Slip, for Office, Car & Gaming Chairs",
           "price": 109.99,
-          "total_gmv": 864.61,
-          "share_pct": 3.3,
+          "total_gmv": 925.32,
+          "share_pct": 3.5,
           "video_gmv": 89.99,
           "live_gmv": 0,
-          "shop_tab_gmv": 593.94,
-          "units_sold": 16
+          "shop_tab_gmv": 654.65,
+          "units_sold": 17
         },
         {
           "product_id": "1729394250782118107",
@@ -1603,7 +1603,7 @@
         },
         {
           "product_id": "1730129398592344283",
-          "product_name": "Household Shoe Dryer Machine - 110V Compact Foldable Vented Boot Warmer, 2-Hour Fast Drying, Fanless Quiet Powerful Dryer, Timer Control (0-180 Minutes), 2-Tube Design, Gentle on Leather & Rubber, 12.2\" Diameter, Portable for Athletes' Fleece Shoes",
+          "product_name": "New Household Shoe Dryer - 170W Portable 110V Foldable Vented Boot Warmer, Express 2-Hour Fast Dry, Fanless Quiet Operation, 0-180 Min Timer, 2-Tube Design, Gentle on Leather & Rubber, 12.2in Diameter, for Athletes' Fleece Shoes",
           "price": 49.99,
           "total_gmv": 0,
           "share_pct": 0.0,
@@ -1639,37 +1639,37 @@
     "90d": {
       "range": "2026-09-22 to 2026-12-20",
       "revenue": {
-        "total_gmv": 52766.85,
-        "affiliate_gmv": 34941.88,
-        "video_gmv": 27418.52,
+        "total_gmv": 52895.36,
+        "affiliate_gmv": 36297.79,
+        "video_gmv": 28659.4,
         "live_gmv": 7129.11,
-        "shop_tab_gmv": 19312.72,
-        "gmv_max_revenue": 34950.259999999995,
+        "shop_tab_gmv": 19373.43,
+        "gmv_max_revenue": 35000.45999999999,
         "subscription_revenue": 0
       },
       "spend": {
-        "ad_spend": 23206.43,
-        "commission": 6031.84,
+        "ad_spend": 23274.65,
+        "commission": 6185.09,
         "refund_amount": 5943.23,
-        "shipping_fees": 14576.8
+        "shipping_fees": 14607.2
       },
-      "net_after_ads_commissions_refunds": 17585.35,
+      "net_after_ads_commissions_refunds": 17492.39,
       "ratios": {
-        "blended_roas": 2.2738,
-        "gmv_max_roas": 1.5061,
-        "commission_rate_pct": 17.26,
-        "refund_rate_pct": 11.26,
-        "aov": 26.88,
-        "gpm": 8.01,
-        "emv": 16992.05,
-        "gmv_per_sample_delivered": 42.82
+        "blended_roas": 2.2727,
+        "gmv_max_roas": 1.5038,
+        "commission_rate_pct": 17.04,
+        "refund_rate_pct": 11.24,
+        "aov": 26.89,
+        "gpm": 8.12,
+        "emv": 17521.67,
+        "gmv_per_sample_delivered": 44.48
       },
       "volume": {
-        "orders": 1963,
-        "units_sold": 2113.0,
-        "creators": 741,
+        "orders": 1967,
+        "units_sold": 2117.0,
+        "creators": 759,
         "samples_delivered": 816,
-        "video_views": 3398409
+        "video_views": 3504333
       },
       "products": [
         {
@@ -1677,7 +1677,7 @@
           "product_name": "\u3010Holiday Deal\u3011Flux Phenom Magnetic Screen Door (38x82 in), Hands-Free Automatic Self-Closing, 52 Magnets, No-Drill Install, for Patios & Porches, Apartments, RVs",
           "price": 27.99,
           "total_gmv": 14801.26,
-          "share_pct": 28.1,
+          "share_pct": 28.0,
           "video_gmv": 12800.74,
           "live_gmv": 27.83,
           "shop_tab_gmv": 2955.61,
@@ -1688,7 +1688,7 @@
           "product_name": "Clear Rear Ultra-Slim Bidet Attachment for Toilet - Non-Electric Dual Retractable Self-Cleaning Nozzles, Fresh Water Sprayer, Adjustable Water Pressure, Front & Rear Wash, No-Tool 15 Minute Install, Fits Most Toilets",
           "price": 79.99,
           "total_gmv": 13300.55,
-          "share_pct": 25.2,
+          "share_pct": 25.1,
           "video_gmv": 4883.5,
           "live_gmv": 5727.67,
           "shop_tab_gmv": 3759.15,
@@ -1698,12 +1698,12 @@
           "product_id": "1732777280888475867",
           "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
           "price": 69.0,
-          "total_gmv": 5055.25,
-          "share_pct": 9.6,
-          "video_gmv": 3809.6,
+          "total_gmv": 5123.05,
+          "share_pct": 9.7,
+          "video_gmv": 3877.4,
           "live_gmv": 228.62,
           "shop_tab_gmv": 1192.19,
-          "units_sold": 164
+          "units_sold": 167
         },
         {
           "product_id": "1729385798535319771",
@@ -1764,12 +1764,12 @@
           "product_id": "1732530411400171739",
           "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Elevate Memory Foam Seat Cushion & Lumbar Support, Contoured Design, Non-Slip, for Office, Car & Gaming Chairs",
           "price": 109.99,
-          "total_gmv": 1011.9,
-          "share_pct": 1.9,
+          "total_gmv": 1072.61,
+          "share_pct": 2.0,
           "video_gmv": 89.99,
           "live_gmv": 0,
-          "shop_tab_gmv": 593.94,
-          "units_sold": 19
+          "shop_tab_gmv": 654.65,
+          "units_sold": 20
         },
         {
           "product_id": "1729394250782118107",
@@ -2048,7 +2048,7 @@
         },
         {
           "product_id": "1730129398592344283",
-          "product_name": "Household Shoe Dryer Machine - 110V Compact Foldable Vented Boot Warmer, 2-Hour Fast Drying, Fanless Quiet Powerful Dryer, Timer Control (0-180 Minutes), 2-Tube Design, Gentle on Leather & Rubber, 12.2\" Diameter, Portable for Athletes' Fleece Shoes",
+          "product_name": "New Household Shoe Dryer - 170W Portable 110V Foldable Vented Boot Warmer, Express 2-Hour Fast Dry, Fanless Quiet Operation, 0-180 Min Timer, 2-Tube Design, Gentle on Leather & Rubber, 12.2in Diameter, for Athletes' Fleece Shoes",
           "price": 49.99,
           "total_gmv": 0,
           "share_pct": 0.0,
