@@ -1,7 +1,7 @@
 {
   "_provenance": {
     "source": "Cruva REST API /shop/stats, /ads/campaigns, /timeseries/products, /shop/skus",
-    "pulled_on": "2026-12-22",
+    "pulled_on": "2026-12-23",
     "note": "Operational P&L view. COGS is not populated in Cruva, so no gross-profit line is computed; the net line excludes COGS."
   },
   "cogs": {
@@ -41,7 +41,7 @@
       "volume": {
         "orders": 236,
         "units_sold": 253.0,
-        "creators": 345,
+        "creators": 346,
         "samples_delivered": 349,
         "video_views": 346247
       },
@@ -442,7 +442,7 @@
       "volume": {
         "orders": 363,
         "units_sold": 388.0,
-        "creators": 412,
+        "creators": 413,
         "samples_delivered": 563,
         "video_views": 462744
       },
@@ -843,7 +843,7 @@
       "volume": {
         "orders": 603,
         "units_sold": 643.0,
-        "creators": 483,
+        "creators": 484,
         "samples_delivered": 614,
         "video_views": 846919
       },
@@ -1244,7 +1244,7 @@
       "volume": {
         "orders": 869,
         "units_sold": 939.0,
-        "creators": 574,
+        "creators": 575,
         "samples_delivered": 632,
         "video_views": 1691170
       },
@@ -1667,7 +1667,7 @@
       "volume": {
         "orders": 1967,
         "units_sold": 2117.0,
-        "creators": 759,
+        "creators": 760,
         "samples_delivered": 816,
         "video_views": 3504333
       },

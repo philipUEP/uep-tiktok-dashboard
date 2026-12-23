@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:01:56.348156+00:00",
+  "generated_at": "2026-12-23T07:01:59.192645+00:00",
   "weeks": [
     {
       "total_gmv": 3043.51,
@@ -65,8 +65,8 @@
       "sample_requests": 379,
       "samples_shipped": 184,
       "samples_delivered": 349,
-      "videos_posted": 585,
-      "distinct_creators": 345,
+      "videos_posted": 601,
+      "distinct_creators": 346,
       "_range": "2026-12-14 to 2026-12-20"
     }
   ],
@@ -147,13 +147,13 @@
       238.0,
       76.0,
       157.0,
-      585.0
+      601.0
     ],
     "distinct_creators": [
       49.0,
       45.0,
       89.0,
-      345.0
+      346.0
     ]
   },
   "changes": [
@@ -248,17 +248,17 @@
     {
       "metric": "videos_posted",
       "label": "Videos posted",
-      "current": 585.0,
+      "current": 601.0,
       "prior": 157.0,
-      "pct": 272.6,
+      "pct": 282.8,
       "direction": "up"
     },
     {
       "metric": "distinct_creators",
       "label": "Creators posting",
-      "current": 345.0,
+      "current": 346.0,
       "prior": 89.0,
-      "pct": 287.6,
+      "pct": 288.8,
       "direction": "up"
     }
   ],
@@ -287,7 +287,7 @@
   "ratios": {
     "gmv_per_sample_shipped": 43.19,
     "reply_rate_pct": 25.47,
-    "videos_per_creator": 1.7,
+    "videos_per_creator": 1.74,
     "live_share_of_gmv_pct": 0.9,
     "affiliate_share_of_gmv_pct": 58.4
   },
