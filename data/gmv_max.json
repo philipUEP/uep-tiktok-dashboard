@@ -1,7 +1,7 @@
 {
   "_provenance": {
     "source": "Cruva REST /ads/campaigns",
-    "pulled_on": "2026-12-23"
+    "pulled_on": "2026-12-24"
   },
   "periods": {
     "week": {
@@ -43,7 +43,7 @@
           "product_ids": [
             "1732530411400171739"
           ],
-          "budget": 125.0
+          "budget": 50.0
         },
         {
           "name": "EOS, BP, CB GMV MAX BETA",
@@ -804,7 +804,7 @@
           "product_ids": [
             "1732530411400171739"
           ],
-          "budget": 125.0
+          "budget": 50.0
         },
         {
           "name": "HolidayHaul_CloudFur_12-01-2026",
@@ -1597,7 +1597,7 @@
           "product_ids": [
             "1732530411400171739"
           ],
-          "budget": 125.0
+          "budget": 50.0
         },
         {
           "name": "BFCM Seat Cushion GMV Max",
@@ -2358,7 +2358,7 @@
           "product_ids": [
             "1732530411400171739"
           ],
-          "budget": 125.0
+          "budget": 50.0
         },
         {
           "name": "BFCM Seat Cushion GMV Max",
@@ -3167,7 +3167,7 @@
           "product_ids": [
             "1732530411400171739"
           ],
-          "budget": 125.0
+          "budget": 50.0
         },
         {
           "name": "Shop Wide",
@@ -3810,22 +3810,22 @@
       ]
     },
     "live7d": {
-      "range": "2026-12-17 to 2026-12-23",
+      "range": "2026-12-18 to 2026-12-24",
       "totals": {
-        "revenue": 7464.87,
-        "spend": 4072.42,
-        "orders": 143,
-        "roi": 1.833
+        "revenue": 6957.87,
+        "spend": 3938.51,
+        "orders": 134,
+        "roi": 1.767
       },
       "campaigns": [
         {
           "name": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
           "campaign_id": "1884040869610658",
-          "revenue": 7326.89,
-          "spend": 3670.58,
-          "roi": 1.996,
-          "orders": 141,
-          "cost_per_order": 26.03,
+          "revenue": 6819.89,
+          "spend": 3545.17,
+          "roi": 1.924,
+          "orders": 132,
+          "cost_per_order": 26.86,
           "roas_target": 2.0,
           "status": "ENABLE",
           "start": "2026-12-08",
@@ -3838,17 +3838,17 @@
           "name": "Holiday Haul_Elevate_12-01-2026",
           "campaign_id": "1883303012592753",
           "revenue": 137.98,
-          "spend": 401.84,
-          "roi": 0.343,
+          "spend": 393.34,
+          "roi": 0.351,
           "orders": 2,
-          "cost_per_order": 200.92,
+          "cost_per_order": 196.67,
           "roas_target": 3.0,
           "status": "ENABLE",
           "start": "2026-12-02",
           "product_ids": [
             "1732530411400171739"
           ],
-          "budget": 125.0
+          "budget": 50.0
         },
         {
           "name": "EOS, BP, CB GMV MAX BETA",

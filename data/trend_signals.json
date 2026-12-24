@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:01:59.192645+00:00",
+  "generated_at": "2026-12-24T07:02:13.789497+00:00",
   "weeks": [
     {
       "total_gmv": 3043.51,
@@ -65,7 +65,7 @@
       "sample_requests": 379,
       "samples_shipped": 184,
       "samples_delivered": 349,
-      "videos_posted": 601,
+      "videos_posted": 603,
       "distinct_creators": 346,
       "_range": "2026-12-14 to 2026-12-20"
     }
@@ -147,7 +147,7 @@
       238.0,
       76.0,
       157.0,
-      601.0
+      603.0
     ],
     "distinct_creators": [
       49.0,
@@ -248,9 +248,9 @@
     {
       "metric": "videos_posted",
       "label": "Videos posted",
-      "current": 601.0,
+      "current": 603.0,
       "prior": 157.0,
-      "pct": 282.8,
+      "pct": 284.1,
       "direction": "up"
     },
     {
