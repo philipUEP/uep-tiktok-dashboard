@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T07:20:00+00:00",
+  "updated_at": "2026-12-24T07:20:00+00:00",
   "items": [
     {
       "metric": "Samples approved",
@@ -7,8 +7,8 @@
       "prior": 496,
       "pct": -89.11,
       "direction": "down",
-      "effect": "Approvals fell 89.11% while requests fell 48.92%, and live_ticker shows 1 approval in the first 2 days of the in-progress week, so January video output is capped by review capacity rather than creator demand.",
-      "action": "Clear the 277 To Review requests in one batch today at post_rate 90% or more and gpm 20 or more, and reject the rest before the Dec 29 expiry."
+      "effect": "Approvals fell 89.11% while requests fell 48.92%, and the in-progress week shows 2 approvals on 133 new requests, so review capacity rather than creator demand now sets January sample supply.",
+      "action": "Clear the To Review 253 in one batch today, approving the 13 of 50 sampled that clear post_rate 90% or more and gpm 20 or more and rejecting the rest before the Dec 29 expiry."
     },
     {
       "metric": "DMs sent",
@@ -16,8 +16,8 @@
       "prior": 560,
       "pct": -62.14,
       "direction": "down",
-      "effect": "Replies rose to 54 on a 25.47% reply rate with 62.14% fewer sends, so outbound reach is the constraint on new sample requests about two weeks out.",
-      "action": "Restore DM volume to at least 500 per week on the same list and reconcile the send count against the sending tool."
+      "effect": "Outbound fell 62.14% in the completed week, which with the 2 to 3 week sample lag thins sample requests into the first half of January, although the in-progress week has already sent 215 DMs in 4 days.",
+      "action": "Hold send volume above 500 per week and reconcile the send count against the sending tool before the week closes."
     },
     {
       "metric": "LIVE GMV",
@@ -25,8 +25,8 @@
       "prior": 158.58,
       "pct": -55.83,
       "direction": "down",
-      "effect": "Live returned 0.9% of GMV on 219 streams and 0.00 on 81 streams in the in-progress week, so live effort converts to almost no revenue.",
-      "action": "Schedule 3 to 5 hosted CloudFur live streams before Dec 25 with a named host and offer."
+      "effect": "Live returned 0.9% of GMV on 219 streams and the in-progress week shows 0.00 on 104 streams, so live time converts to no revenue.",
+      "action": "Schedule 3 to 5 hosted CloudFur live streams with a named host and offer before Dec 31, or stop allocating live time."
     },
     {
       "metric": "Collab invites",
@@ -43,17 +43,17 @@
       "prior": 0.716,
       "pct": -26.8,
       "direction": "down",
-      "effect": "The campaign returned 206.97 on 395.03 spend, an ad loss of 188.06, and sits under 1.0 for a second week while still enabled.",
-      "action": "Pause Holiday Haul_Elevate and move its 395.03 weekly spend to the Cloudfur autopilot at 1.993 ROAS, watching the autopilot after its 1.421 in-progress reading."
+      "effect": "The campaign returned 206.97 on 395.03 spend for a weekly ad loss of 188.06, and the last 7 days read 0.351, while it stays enabled against a 3.0 target.",
+      "action": "Pause Holiday Haul_Elevate and move its 395.03 weekly spend to the Cloudfur autopilot at 1.993 ROAS, checking that autopilot against its 2.0 target daily."
     },
     {
       "metric": "Samples in To Review",
-      "current": 277,
-      "prior": 276,
-      "pct": 0.4,
-      "direction": "up",
-      "effect": "277 of 300 open requests sit 92.3% unapproved with 46 of 50 sampled expiring Dec 29 and 4 on Dec 30, so most will lapse unshipped.",
-      "action": "Decide the queue in one batch today at the sampled medians of 90.95% post_rate and 21.89 gpm, rejecting the rest so the rejection rate reflects real decisions."
+      "current": 253,
+      "prior": 277,
+      "pct": -8.66,
+      "direction": "down",
+      "effect": "The queue dropped only by 24 expiries with 0 approved and 0 rejected, so 253 of 300 open requests (84.3%) remain unworked and the sampled 50 all expire Dec 29 to 31.",
+      "action": "Decide the 253 today at the sampled medians of 88.33% post_rate and 18.78 gpm, rejecting what does not clear so the rejection rate reflects real decisions."
     }
   ]
 }
