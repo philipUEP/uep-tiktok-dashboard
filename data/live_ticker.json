@@ -1,26 +1,26 @@
 {
   "_provenance": {
     "source": "Cruva REST /shop/stats + /ads/campaigns (in-progress week, live read)",
-    "pulled_at": "2026-12-25T07:25:27.822180+00:00"
+    "pulled_at": "2026-12-26T07:02:27.872697+00:00"
   },
-  "week_range": "2026-12-21 to 2026-12-25",
+  "week_range": "2026-12-21 to 2026-12-26",
   "values": {
-    "total_gmv": 2179.8,
-    "platform_orders": 64,
-    "total_units_sold": 73.0,
-    "affiliate_gmv": 1317.73,
-    "commission": 160.66,
-    "videos_posted": 159,
-    "distinct_creators": 102,
-    "video_views": 182097,
+    "total_gmv": 2646.96,
+    "platform_orders": 82,
+    "total_units_sold": 91.0,
+    "affiliate_gmv": 1754.02,
+    "commission": 204.52,
+    "videos_posted": 204,
+    "distinct_creators": 119,
+    "video_views": 224968,
     "live_gmv": 0.0,
-    "dms_sent": 239,
-    "sample_requests": 144,
+    "dms_sent": 254,
+    "sample_requests": 160,
     "samples_approved": 2,
-    "lives_posted": 130,
-    "gmv_max_revenue": 2813.0899999999997,
-    "gmv_max_spend": 1942.6699999999998,
-    "gmv_max_roas": 1.448
+    "lives_posted": 136,
+    "gmv_max_revenue": 3616.29,
+    "gmv_max_spend": 2605.3499999999995,
+    "gmv_max_roas": 1.388
   },
   "stale": false,
   "last_error": null

@@ -1,7 +1,7 @@
 {
   "_provenance": {
     "source": "Cruva REST /ads/campaigns",
-    "pulled_on": "2026-12-25"
+    "pulled_on": "2026-12-26"
   },
   "periods": {
     "week": {
@@ -3810,22 +3810,22 @@
       ]
     },
     "live7d": {
-      "range": "2026-12-19 to 2026-12-25",
+      "range": "2026-12-20 to 2026-12-26",
       "totals": {
-        "revenue": 7132.77,
-        "spend": 3861.72,
-        "orders": 136,
-        "roi": 1.847
+        "revenue": 6463.09,
+        "spend": 3936.86,
+        "orders": 124,
+        "roi": 1.642
       },
       "campaigns": [
         {
           "name": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
           "campaign_id": "1884040869610658",
-          "revenue": 6994.79,
-          "spend": 3468.36,
-          "roi": 2.017,
-          "orders": 134,
-          "cost_per_order": 25.88,
+          "revenue": 6394.1,
+          "spend": 3586.45,
+          "roi": 1.783,
+          "orders": 123,
+          "cost_per_order": 29.16,
           "roas_target": 2.0,
           "status": "ENABLE",
           "start": "2026-12-08",
@@ -3837,11 +3837,11 @@
         {
           "name": "Holiday Haul_Elevate_12-01-2026",
           "campaign_id": "1883303012592753",
-          "revenue": 137.98,
-          "spend": 393.36,
-          "roi": 0.351,
-          "orders": 2,
-          "cost_per_order": 196.68,
+          "revenue": 68.99,
+          "spend": 350.41,
+          "roi": 0.197,
+          "orders": 1,
+          "cost_per_order": 350.41,
           "roas_target": 3.0,
           "status": "ENABLE",
           "start": "2026-12-02",
