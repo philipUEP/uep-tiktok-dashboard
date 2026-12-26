@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T07:20:00+00:00",
+  "updated_at": "2026-12-26T07:20:00+00:00",
   "items": [
     {
       "metric": "Samples approved",
@@ -7,8 +7,8 @@
       "prior": 496,
       "pct": -89.11,
       "direction": "down",
-      "effect": "Approvals fell 89.11% while requests fell 48.92%, and the in-progress week shows 2 approvals on 144 new requests, so review capacity rather than creator demand sets January sample supply.",
-      "action": "Clear the To Review 229 in one batch today, approving the 15 of 50 sampled that clear post_rate 90% or more and gpm 20 or more and rejecting the rest before the Dec 29 expiry."
+      "effect": "Approvals fell 89.11% while requests fell only 48.92%, and the in-progress week shows 2 approvals on 160 new requests, so review capacity rather than creator demand sets January sample supply.",
+      "action": "Clear the To Review 218 in one batch today, approving the 12 of 50 sampled that clear post_rate 90% or more and gpm 20 or more and rejecting the rest before the Dec 30 and Dec 31 expiries."
     },
     {
       "metric": "DMs sent",
@@ -16,7 +16,7 @@
       "prior": 560,
       "pct": -62.14,
       "direction": "down",
-      "effect": "Outbound fell 62.14% in the completed week, which with the 2 to 3 week sample lag thins sample requests into the first half of January, although the in-progress week has already sent 239 DMs in 5 days.",
+      "effect": "Outbound fell 62.14% in the completed week, which with the 2 to 3 week sample lag thins sample requests into the first half of January, although the in-progress week has already sent 254 DMs in 6 days.",
       "action": "Hold send volume above 500 per week and reconcile the send count against the sending tool before the week closes."
     },
     {
@@ -25,7 +25,7 @@
       "prior": 158.58,
       "pct": -55.83,
       "direction": "down",
-      "effect": "Live returned 0.9% of GMV on 219 streams at 0.32 per stream, and the in-progress week shows 0.00 on 130 streams, so live time converts to no revenue and is on a three week decline.",
+      "effect": "Live returned 0.9% of GMV on 219 streams at 0.32 per stream, and the in-progress week shows 0.00 on 136 streams, so live time converts to no revenue.",
       "action": "Schedule 3 to 5 hosted CloudFur live streams with a named host and offer before Dec 31, or stop allocating live time."
     },
     {
@@ -34,26 +34,26 @@
       "prior": 0,
       "pct": 0.0,
       "direction": "down",
-      "effect": "Four consecutive weeks at zero leaves affiliate, 58.4% of GMV, dependent on DM outbound alone.",
-      "action": "Restart Target Collaboration invites under the 250 A-List Creators task due 2026-12-31, starting with the 54 creators who replied this week."
+      "effect": "Zero in all four weeks of the trend series leaves affiliate, 58.4% of GMV, dependent on DM outbound alone.",
+      "action": "Restart Target Collaboration invites under the 250 A-List Creators task due 2026-12-31, starting with the 54 creators who replied in the completed week."
     },
     {
-      "metric": "Holiday Haul_Elevate ROAS",
-      "current": 0.524,
-      "prior": 0.716,
-      "pct": -26.82,
+      "metric": "Holiday Haul_Elevate ROAS (last 7 days)",
+      "current": 0.197,
+      "prior": 0.524,
+      "pct": -62.4,
       "direction": "down",
-      "effect": "The campaign returned 206.97 on 395.03 spend for a weekly ad loss of 188.06, and the last 7 days read 0.351 with 255.38 lost, while it stays enabled against a 3.0 target.",
-      "action": "Pause Holiday Haul_Elevate and move its 395.03 weekly spend to the Cloudfur autopilot at 1.993 week ROAS, checking that autopilot against its 2.0 target daily."
+      "effect": "The campaign returned 68.99 on 350.41 spend in the last 7 days for an ad loss of 281.42, 1 order at 350.41 cost per order, while it stays enabled against a 3.0 target.",
+      "action": "Pause Holiday Haul_Elevate today and hold the Cloudfur autopilot at its current 3,586.45 weekly spend while it reads 1.783 against a 2.0 target."
     },
     {
-      "metric": "Samples in To Review",
-      "current": 229,
-      "prior": 253,
-      "pct": -9.49,
-      "direction": "down",
-      "effect": "The queue fell only by expiry, now 47 expired with 0 approved and 0 rejected, so 229 of 300 open requests (76.3%) remain unworked with 46 sampled requests expiring Dec 29 to 31.",
-      "action": "Decide the 229 today at the sampled medians of 89.99% post_rate and 20.95 gpm, rejecting what does not clear so the queue drains by decision rather than expiry."
+      "metric": "Samples expired (pipeline)",
+      "current": 59,
+      "prior": 47,
+      "pct": 25.53,
+      "direction": "up",
+      "effect": "Expiries rose by 12 in one day while 0 were approved and 0 rejected, leaving 218 of 300 in To Review and 46 of the sampled 50 expiring Dec 30 to Jan 1.",
+      "action": "Decide the 218 today at the sampled medians so the queue drains by decision rather than expiry, since 12 of 50 sampled clear both post_rate and gpm bars."
     }
   ]
 }
