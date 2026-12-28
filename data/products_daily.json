@@ -1,344 +1,302 @@
 {
   "_provenance": {
     "source": "Cruva REST /shop/stats with product_id + include_charts",
-    "pulled_on": "2026-12-27",
+    "pulled_on": "2026-12-28",
     "range": {
-      "from": "2026-12-14",
-      "to": "2026-12-20"
+      "from": "2026-12-21",
+      "to": "2026-12-27"
     }
   },
   "products": [
     {
       "product_id": "1732777280888475867",
       "product_name": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-      "total_gmv": 4167.79,
+      "total_gmv": 2776.6,
       "daily": [
         {
-          "date": "2026-12-14",
-          "gmv": 486.07,
-          "units": 19.0
+          "date": "2026-12-21",
+          "gmv": 930.45,
+          "units": 34.0
         },
         {
-          "date": "2026-12-15",
-          "gmv": 190.64,
-          "units": 7.0
+          "date": "2026-12-22",
+          "gmv": 172.96,
+          "units": 6.0
         },
         {
-          "date": "2026-12-16",
-          "gmv": 283.01,
-          "units": 8.0
+          "date": "2026-12-23",
+          "gmv": 47.44,
+          "units": 1.0
         },
         {
-          "date": "2026-12-17",
-          "gmv": 501.05,
-          "units": 15.0
+          "date": "2026-12-24",
+          "gmv": 456.5,
+          "units": 13.0
         },
         {
-          "date": "2026-12-18",
-          "gmv": 234.45,
-          "units": 8.0
+          "date": "2026-12-25",
+          "gmv": 556.23,
+          "units": 21.0
         },
         {
-          "date": "2026-12-19",
-          "gmv": 887.26,
-          "units": 30.0
+          "date": "2026-12-26",
+          "gmv": 425.93,
+          "units": 17.0
         },
         {
-          "date": "2026-12-20",
-          "gmv": 1585.31,
-          "units": 56.0
+          "date": "2026-12-27",
+          "gmv": 187.09,
+          "units": 6.0
         }
       ]
     },
     {
       "product_id": "1729385798535319771",
       "product_name": "Everlasting Comfort Luxury Memory Foam Tub Bath Pillow for Adults - 14.56\"l x 15.35\"w, Cover Included, 4-Cup Secure Suction Cups, Airflow Encouragement Mesh, Advanced Upper Body Support, Quick-Dry, Durable Selfcare Bathroom Gadget",
-      "total_gmv": 1906.08,
+      "total_gmv": 294.73,
       "daily": [
         {
-          "date": "2026-12-14",
-          "gmv": 206.17,
-          "units": 7.0
-        },
-        {
-          "date": "2026-12-15",
-          "gmv": 385.24,
-          "units": 13.0
-        },
-        {
-          "date": "2026-12-16",
-          "gmv": 349.88,
-          "units": 12.0
-        },
-        {
-          "date": "2026-12-17",
-          "gmv": 177.99,
+          "date": "2026-12-21",
+          "gmv": 176.74,
           "units": 6.0
         },
         {
-          "date": "2026-12-18",
-          "gmv": 355.59,
-          "units": 12.0
+          "date": "2026-12-22",
+          "gmv": 0.0,
+          "units": 0.0
         },
         {
-          "date": "2026-12-19",
-          "gmv": 230.28,
-          "units": 8.0
-        },
-        {
-          "date": "2026-12-20",
-          "gmv": 200.93,
-          "units": 7.0
-        }
-      ]
-    },
-    {
-      "product_id": "1729385884864975067",
-      "product_name": "Clear Rear Ultra-Slim Bidet Attachment for Toilet - Non-Electric Dual Retractable Self-Cleaning Nozzles, Fresh Water Sprayer, Adjustable Water Pressure, Front & Rear Wash, No-Tool 15 Minute Install, Fits Most Toilets",
-      "total_gmv": 433.53,
-      "daily": [
-        {
-          "date": "2026-12-14",
-          "gmv": 144.46,
-          "units": 3.0
-        },
-        {
-          "date": "2026-12-15",
-          "gmv": 49.99,
+          "date": "2026-12-23",
+          "gmv": 28.02,
           "units": 1.0
         },
         {
-          "date": "2026-12-16",
-          "gmv": 49.18,
+          "date": "2026-12-24",
+          "gmv": 29.99,
           "units": 1.0
         },
         {
-          "date": "2026-12-17",
-          "gmv": 57.43,
+          "date": "2026-12-25",
+          "gmv": 29.99,
           "units": 1.0
         },
         {
-          "date": "2026-12-18",
-          "gmv": 0.0,
-          "units": 0.0
-        },
-        {
-          "date": "2026-12-19",
-          "gmv": 87.48,
-          "units": 2.0
-        },
-        {
-          "date": "2026-12-20",
-          "gmv": 44.99,
-          "units": 1.0
-        }
-      ]
-    },
-    {
-      "product_id": "1729391862019821787",
-      "product_name": "Heavy-Duty Boot and Glove Dryer Powerful Fast Drying Machine with 4 Extendable Removable Tubes, Fanless Quiet Operation, Automatic Drying Mode, 180-Min Auto Timer, 23.62\" D x 13.58\" W x 16.34\" H, 120V 250W Home Shoe Dryer for Sneakers",
-      "total_gmv": 322.28,
-      "daily": [
-        {
-          "date": "2026-12-14",
-          "gmv": 156.3,
-          "units": 2.0
-        },
-        {
-          "date": "2026-12-15",
-          "gmv": 0.0,
-          "units": 0.0
-        },
-        {
-          "date": "2026-12-16",
-          "gmv": 0.0,
-          "units": 0.0
-        },
-        {
-          "date": "2026-12-17",
-          "gmv": 0.0,
-          "units": 0.0
-        },
-        {
-          "date": "2026-12-18",
-          "gmv": 0.0,
-          "units": 0.0
-        },
-        {
-          "date": "2026-12-19",
-          "gmv": 165.98,
-          "units": 2.0
-        },
-        {
-          "date": "2026-12-20",
-          "gmv": 0.0,
-          "units": 0.0
-        }
-      ]
-    },
-    {
-      "product_id": "1732530411400171739",
-      "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Elevate Memory Foam Seat Cushion & Lumbar Support, Contoured Design, Non-Slip, for Office, Car & Gaming Chairs",
-      "total_gmv": 240.84,
-      "daily": [
-        {
-          "date": "2026-12-14",
-          "gmv": 0.0,
-          "units": 0.0
-        },
-        {
-          "date": "2026-12-15",
-          "gmv": 60.71,
+          "date": "2026-12-26",
+          "gmv": 29.99,
           "units": 1.0
         },
         {
-          "date": "2026-12-16",
-          "gmv": 60.71,
-          "units": 1.0
-        },
-        {
-          "date": "2026-12-17",
+          "date": "2026-12-27",
           "gmv": 0.0,
           "units": 0.0
-        },
-        {
-          "date": "2026-12-18",
-          "gmv": 0.0,
-          "units": 0.0
-        },
-        {
-          "date": "2026-12-19",
-          "gmv": 58.71,
-          "units": 1.0
-        },
-        {
-          "date": "2026-12-20",
-          "gmv": 60.71,
-          "units": 1.0
         }
       ]
     },
     {
       "product_id": "1729391862339113179",
       "product_name": "\u3010Holiday Deal\u3011Flux Phenom Magnetic Screen Door (38x82 in), Hands-Free Automatic Self-Closing, 52 Magnets, No-Drill Install, for Patios & Porches, Apartments, RVs",
-      "total_gmv": 165.53,
+      "total_gmv": 187.73,
       "daily": [
         {
-          "date": "2026-12-14",
-          "gmv": 0.0,
-          "units": 0.0
-        },
-        {
-          "date": "2026-12-15",
+          "date": "2026-12-21",
           "gmv": 23.99,
           "units": 1.0
         },
         {
-          "date": "2026-12-16",
+          "date": "2026-12-22",
           "gmv": 0.0,
           "units": 0.0
         },
         {
-          "date": "2026-12-17",
-          "gmv": 69.57,
-          "units": 3.0
-        },
-        {
-          "date": "2026-12-18",
-          "gmv": 71.97,
-          "units": 3.0
-        },
-        {
-          "date": "2026-12-19",
-          "gmv": 0.0,
-          "units": 0.0
-        },
-        {
-          "date": "2026-12-20",
-          "gmv": 0.0,
-          "units": 0.0
-        }
-      ]
-    },
-    {
-      "product_id": "1732530504119718107",
-      "product_name": "\u3010Holiday Deal\u3011Repel Travel Umbrella, 100MPH Windproof Tested, 9-Rib Fiberglass, Auto Open/Close, Lightweight for Commute & Travel",
-      "total_gmv": 163.63,
-      "daily": [
-        {
-          "date": "2026-12-14",
-          "gmv": 23.99,
-          "units": 1.0
-        },
-        {
-          "date": "2026-12-15",
-          "gmv": 23.99,
-          "units": 1.0
-        },
-        {
-          "date": "2026-12-16",
-          "gmv": 93.98,
+          "date": "2026-12-23",
+          "gmv": 43.79,
           "units": 2.0
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-24",
           "gmv": 0.0,
           "units": 0.0
         },
         {
-          "date": "2026-12-18",
-          "gmv": 21.67,
+          "date": "2026-12-25",
+          "gmv": 23.99,
           "units": 1.0
         },
         {
-          "date": "2026-12-19",
+          "date": "2026-12-26",
           "gmv": 0.0,
           "units": 0.0
         },
         {
-          "date": "2026-12-20",
+          "date": "2026-12-27",
+          "gmv": 95.96,
+          "units": 4.0
+        }
+      ]
+    },
+    {
+      "product_id": "1730105130585657563",
+      "product_name": "Everlasting Comfort 2.5L Top Fill Cooling Mist Humidifier - Low Noise Ultrasonic, Easy to Fill & Clean, Auto Shut-Off, 20hr Run Time, Corrosion-Resistant, 24V Plug-In, 24W Energy-Saving, High-Low Settings, Cleaning Kit Included, Humidifier for Bedroom",
+      "total_gmv": 96.93,
+      "daily": [
+        {
+          "date": "2026-12-21",
+          "gmv": 0.0,
+          "units": 0.0
+        },
+        {
+          "date": "2026-12-22",
+          "gmv": 0.0,
+          "units": 0.0
+        },
+        {
+          "date": "2026-12-23",
+          "gmv": 63.41,
+          "units": 2.0
+        },
+        {
+          "date": "2026-12-24",
+          "gmv": 0.0,
+          "units": 0.0
+        },
+        {
+          "date": "2026-12-25",
+          "gmv": 0.0,
+          "units": 0.0
+        },
+        {
+          "date": "2026-12-26",
+          "gmv": 33.52,
+          "units": 1.0
+        },
+        {
+          "date": "2026-12-27",
           "gmv": 0.0,
           "units": 0.0
         }
       ]
     },
     {
-      "product_id": "1730129811577671899",
-      "product_name": "Household Shoe Dryer - New Freestanding Shoe Dryer, 4-Tube 120V Heavy-Duty Vented Boot Warmer, 0 to 180 Min Timer Control, 2-Pair Capacity, Express 2-Hour Fast Drying, Quiet Operation, Safe for Rubber Fleece Leather, 14.57\"d x 6.89\"w x 11.81\"h",
-      "total_gmv": 134.52,
+      "product_id": "1729385884864975067",
+      "product_name": "Clear Rear Ultra-Slim Bidet Attachment for Toilet - Non-Electric Dual Retractable Self-Cleaning Nozzles, Fresh Water Sprayer, Adjustable Water Pressure, Front & Rear Wash, No-Tool 15 Minute Install, Fits Most Toilets",
+      "total_gmv": 94.98,
       "daily": [
         {
-          "date": "2026-12-14",
-          "gmv": 69.74,
+          "date": "2026-12-21",
+          "gmv": 0.0,
+          "units": 0.0
+        },
+        {
+          "date": "2026-12-22",
+          "gmv": 0.0,
+          "units": 0.0
+        },
+        {
+          "date": "2026-12-23",
+          "gmv": 49.99,
           "units": 1.0
         },
         {
-          "date": "2026-12-15",
+          "date": "2026-12-24",
           "gmv": 0.0,
           "units": 0.0
         },
         {
-          "date": "2026-12-16",
+          "date": "2026-12-25",
           "gmv": 0.0,
           "units": 0.0
         },
         {
-          "date": "2026-12-17",
-          "gmv": 0.0,
-          "units": 0.0
-        },
-        {
-          "date": "2026-12-18",
-          "gmv": 0.0,
-          "units": 0.0
-        },
-        {
-          "date": "2026-12-19",
-          "gmv": 64.78,
+          "date": "2026-12-26",
+          "gmv": 44.99,
           "units": 1.0
         },
         {
-          "date": "2026-12-20",
+          "date": "2026-12-27",
+          "gmv": 0.0,
+          "units": 0.0
+        }
+      ]
+    },
+    {
+      "product_id": "1729391862019821787",
+      "product_name": "Heavy-Duty Boot and Glove Dryer Powerful Fast Drying Machine with 4 Extendable Removable Tubes, Fanless Quiet Operation, Automatic Drying Mode, 180-Min Auto Timer, 23.62\" D x 13.58\" W x 16.34\" H, 120V 250W Home Shoe Dryer for Sneakers",
+      "total_gmv": 89.99,
+      "daily": [
+        {
+          "date": "2026-12-21",
+          "gmv": 0.0,
+          "units": 0.0
+        },
+        {
+          "date": "2026-12-22",
+          "gmv": 0.0,
+          "units": 0.0
+        },
+        {
+          "date": "2026-12-23",
+          "gmv": 0.0,
+          "units": 0.0
+        },
+        {
+          "date": "2026-12-24",
+          "gmv": 0.0,
+          "units": 0.0
+        },
+        {
+          "date": "2026-12-25",
+          "gmv": 89.99,
+          "units": 1.0
+        },
+        {
+          "date": "2026-12-26",
+          "gmv": 0.0,
+          "units": 0.0
+        },
+        {
+          "date": "2026-12-27",
+          "gmv": 0.0,
+          "units": 0.0
+        }
+      ]
+    },
+    {
+      "product_id": "1730130752085856475",
+      "product_name": "Everlasting Comfort Contour Support Lumbar Pillow - Durable Memory Foam, Breathable Airy Mesh Cover, Adjustable Back Rest Straps, Removable Machine Wash Cover, Posture Aid, Body Alignment, Low Back Pain Relief, Back Health Solution for Office, Car",
+      "total_gmv": 80.34,
+      "daily": [
+        {
+          "date": "2026-12-21",
+          "gmv": 0.0,
+          "units": 0.0
+        },
+        {
+          "date": "2026-12-22",
+          "gmv": 36.35,
+          "units": 1.0
+        },
+        {
+          "date": "2026-12-23",
+          "gmv": 0.0,
+          "units": 0.0
+        },
+        {
+          "date": "2026-12-24",
+          "gmv": 0.0,
+          "units": 0.0
+        },
+        {
+          "date": "2026-12-25",
+          "gmv": 0.0,
+          "units": 0.0
+        },
+        {
+          "date": "2026-12-26",
+          "gmv": 43.99,
+          "units": 1.0
+        },
+        {
+          "date": "2026-12-27",
           "gmv": 0.0,
           "units": 0.0
         }
@@ -347,83 +305,125 @@
     {
       "product_id": "1729394250782118107",
       "product_name": "\u3010Holiday Deal\u3011Everlasting Comfort Memory Foam Seat Cushion, U-Shaped Cutout, Non-Slip, for Office, Car & Airplane Seats",
-      "total_gmv": 127.77,
+      "total_gmv": 63.63,
       "daily": [
         {
-          "date": "2026-12-14",
+          "date": "2026-12-21",
           "gmv": 0.0,
           "units": 0.0
         },
         {
-          "date": "2026-12-15",
-          "gmv": 0.0,
-          "units": 0.0
-        },
-        {
-          "date": "2026-12-16",
-          "gmv": 47.78,
+          "date": "2026-12-22",
+          "gmv": 63.63,
           "units": 1.0
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-23",
           "gmv": 0.0,
           "units": 0.0
         },
         {
-          "date": "2026-12-18",
+          "date": "2026-12-24",
           "gmv": 0.0,
           "units": 0.0
         },
         {
-          "date": "2026-12-19",
-          "gmv": 79.99,
-          "units": 1.0
+          "date": "2026-12-25",
+          "gmv": 0.0,
+          "units": 0.0
         },
         {
-          "date": "2026-12-20",
+          "date": "2026-12-26",
+          "gmv": 0.0,
+          "units": 0.0
+        },
+        {
+          "date": "2026-12-27",
           "gmv": 0.0,
           "units": 0.0
         }
       ]
     },
     {
-      "product_id": "1729391868219986139",
-      "product_name": "Everlasting Comfort Orthopedic Memory Foam Knee Pillow - Sleep Support Leg Positioner Pillow, Ergonomic Curved Contour, Pure Foam Support, Adjustable Strap, Side Sleepers Pain Relief, Hip & Spine Alignment, 33db Ear Plugs, Lifetime Replacement Guarantee,",
-      "total_gmv": 72.28,
+      "product_id": "1732530504119718107",
+      "product_name": "\u3010Holiday Deal\u3011Repel Travel Umbrella, 100MPH Windproof Tested, 9-Rib Fiberglass, Auto Open/Close, Lightweight for Commute & Travel",
+      "total_gmv": 55.44,
       "daily": [
         {
-          "date": "2026-12-14",
-          "gmv": 0.0,
-          "units": 0.0
-        },
-        {
-          "date": "2026-12-15",
-          "gmv": 0.0,
-          "units": 0.0
-        },
-        {
-          "date": "2026-12-16",
-          "gmv": 0.0,
-          "units": 0.0
-        },
-        {
-          "date": "2026-12-17",
-          "gmv": 0.0,
-          "units": 0.0
-        },
-        {
-          "date": "2026-12-18",
-          "gmv": 0.0,
-          "units": 0.0
-        },
-        {
-          "date": "2026-12-19",
-          "gmv": 28.29,
+          "date": "2026-12-21",
+          "gmv": 18.56,
           "units": 1.0
         },
         {
-          "date": "2026-12-20",
-          "gmv": 43.99,
+          "date": "2026-12-22",
+          "gmv": 0.0,
+          "units": 0.0
+        },
+        {
+          "date": "2026-12-23",
+          "gmv": 0.0,
+          "units": 0.0
+        },
+        {
+          "date": "2026-12-24",
+          "gmv": 17.99,
+          "units": 1.0
+        },
+        {
+          "date": "2026-12-25",
+          "gmv": 0.0,
+          "units": 0.0
+        },
+        {
+          "date": "2026-12-26",
+          "gmv": 18.89,
+          "units": 1.0
+        },
+        {
+          "date": "2026-12-27",
+          "gmv": 0.0,
+          "units": 0.0
+        }
+      ]
+    },
+    {
+      "product_id": "1729388475149750491",
+      "product_name": "Everlasting Comfort Queen US Standard Knitted Cooling Blanket (60x80in) - Breathable Cold Blanket, Japanese Ice Fabric Bamboo Blend, Wash-Safe Softness, Double-Sided Reversible with Icy-Cool Side, Lightweight Solid Bedding for Hot Sleepers",
+      "total_gmv": 39.99,
+      "daily": [
+        {
+          "date": "2026-12-21",
+          "gmv": 0.0,
+          "units": 0.0
+        },
+        {
+          "date": "2026-12-22",
+          "gmv": 0.0,
+          "units": 0.0
+        },
+        {
+          "date": "2026-12-23",
+          "gmv": 0.0,
+          "units": 0.0
+        },
+        {
+          "date": "2026-12-24",
+          "gmv": 0.0,
+          "units": 0.0
+        },
+        {
+          "date": "2026-12-25",
+          "gmv": 0.0,
+          "units": 0.0
+        },
+        {
+          "date": "2026-12-26",
+          "gmv": 0.0,
+          "units": 0.0
+        },
+        {
+          "date": "2026-12-27",
+          "gmv": 39.99,
           "units": 1.0
         }
       ]

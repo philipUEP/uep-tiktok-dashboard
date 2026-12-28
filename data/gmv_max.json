@@ -1,26 +1,26 @@
 {
   "_provenance": {
     "source": "Cruva REST /ads/campaigns",
-    "pulled_on": "2026-12-27"
+    "pulled_on": "2026-12-28"
   },
   "periods": {
     "week": {
-      "range": "2026-12-14 to 2026-12-20",
+      "range": "2026-12-21 to 2026-12-27",
       "totals": {
-        "revenue": 7351.86,
-        "spend": 3980.91,
-        "orders": 140,
-        "roi": 1.847
+        "revenue": 4972.01,
+        "spend": 3881.83,
+        "orders": 96,
+        "roi": 1.281
       },
       "campaigns": [
         {
           "name": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
           "campaign_id": "1884040869610658",
-          "revenue": 7144.89,
-          "spend": 3585.88,
-          "roi": 1.993,
-          "orders": 137,
-          "cost_per_order": 26.17,
+          "revenue": 4903.02,
+          "spend": 3594.11,
+          "roi": 1.364,
+          "orders": 95,
+          "cost_per_order": 37.83,
           "roas_target": 2.0,
           "status": "ENABLE",
           "start": "2026-12-08",
@@ -32,11 +32,11 @@
         {
           "name": "Holiday Haul_Elevate_12-01-2026",
           "campaign_id": "1883303012592753",
-          "revenue": 206.97,
-          "spend": 395.03,
-          "roi": 0.524,
-          "orders": 3,
-          "cost_per_order": 131.68,
+          "revenue": 68.99,
+          "spend": 287.72,
+          "roi": 0.24,
+          "orders": 1,
+          "cost_per_order": 287.72,
           "roas_target": 3.0,
           "status": "ENABLE",
           "start": "2026-12-02",
@@ -766,22 +766,22 @@
       ]
     },
     "14d": {
-      "range": "2026-12-07 to 2026-12-20",
+      "range": "2026-12-14 to 2026-12-27",
       "totals": {
-        "revenue": 8360.62,
-        "spend": 5535.46,
-        "orders": 158,
-        "roi": 1.51
+        "revenue": 12323.87,
+        "spend": 7862.74,
+        "orders": 236,
+        "roi": 1.567
       },
       "campaigns": [
         {
           "name": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
           "campaign_id": "1884040869610658",
-          "revenue": 7864.69,
-          "spend": 4623.01,
-          "roi": 1.701,
-          "orders": 150,
-          "cost_per_order": 30.82,
+          "revenue": 12047.91,
+          "spend": 7179.99,
+          "roi": 1.678,
+          "orders": 232,
+          "cost_per_order": 30.95,
           "roas_target": 2.0,
           "status": "ENABLE",
           "start": "2026-12-08",
@@ -793,11 +793,11 @@
         {
           "name": "Holiday Haul_Elevate_12-01-2026",
           "campaign_id": "1883303012592753",
-          "revenue": 434.93,
-          "spend": 713.33,
-          "roi": 0.61,
-          "orders": 7,
-          "cost_per_order": 101.9,
+          "revenue": 275.96,
+          "spend": 682.75,
+          "roi": 0.404,
+          "orders": 4,
+          "cost_per_order": 170.69,
           "roas_target": 3.0,
           "status": "ENABLE",
           "start": "2026-12-02",
@@ -805,22 +805,6 @@
             "1732530411400171739"
           ],
           "budget": 50.0
-        },
-        {
-          "name": "HolidayHaul_CloudFur_12-01-2026",
-          "campaign_id": "1883302728911873",
-          "revenue": 61.0,
-          "spend": 199.12,
-          "roi": 0.306,
-          "orders": 1,
-          "cost_per_order": 199.12,
-          "roas_target": 2.0,
-          "status": "DISABLE",
-          "start": "2026-12-02",
-          "product_ids": [
-            "1732777280888475867"
-          ],
-          "budget": 500.0
         },
         {
           "name": "EOS, BP, CB GMV MAX BETA",
@@ -1523,26 +1507,42 @@
             "1732777280888475867"
           ],
           "budget": 200.0
+        },
+        {
+          "name": "HolidayHaul_CloudFur_12-01-2026",
+          "campaign_id": "1883302728911873",
+          "revenue": 0,
+          "spend": 0,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 2.0,
+          "status": "DISABLE",
+          "start": "2026-12-02",
+          "product_ids": [
+            "1732777280888475867"
+          ],
+          "budget": 500.0
         }
       ]
     },
     "month": {
-      "range": "2026-11-21 to 2026-12-20",
+      "range": "2026-11-28 to 2026-12-27",
       "totals": {
-        "revenue": 11868.61,
-        "spend": 7896.07,
-        "orders": 301,
-        "roi": 1.503
+        "revenue": 15013.63,
+        "spend": 10444.02,
+        "orders": 319,
+        "roi": 1.438
       },
       "campaigns": [
         {
           "name": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
           "campaign_id": "1884040869610658",
-          "revenue": 7864.69,
-          "spend": 4623.01,
-          "roi": 1.701,
-          "orders": 150,
-          "cost_per_order": 30.82,
+          "revenue": 12767.71,
+          "spend": 8217.12,
+          "roi": 1.554,
+          "orders": 245,
+          "cost_per_order": 33.54,
           "roas_target": 2.0,
           "status": "ENABLE",
           "start": "2026-12-08",
@@ -1554,11 +1554,11 @@
         {
           "name": "BFCM Screendoor GMV Max ",
           "campaign_id": "1881445487256609",
-          "revenue": 1950.86,
-          "spend": 979.98,
-          "roi": 1.991,
-          "orders": 94,
-          "cost_per_order": 10.43,
+          "revenue": 822.94,
+          "spend": 360.27,
+          "roi": 2.284,
+          "orders": 40,
+          "cost_per_order": 9.01,
           "roas_target": 2.1,
           "status": "ENABLE",
           "start": "2026-11-10",
@@ -1568,29 +1568,13 @@
           "budget": 300.0
         },
         {
-          "name": "BFCM Repel GMV Max Campaign",
-          "campaign_id": "1881446278604817",
-          "revenue": 864.25,
-          "spend": 612.91,
-          "roi": 1.41,
-          "orders": 35,
-          "cost_per_order": 17.51,
-          "roas_target": 1.8,
-          "status": "ENABLE",
-          "start": "2026-11-10",
-          "product_ids": [
-            "1732530504119718107"
-          ],
-          "budget": 200.0
-        },
-        {
           "name": "Holiday Haul_Elevate_12-01-2026",
           "campaign_id": "1883303012592753",
-          "revenue": 666.69,
-          "spend": 915.16,
-          "roi": 0.728,
-          "orders": 11,
-          "cost_per_order": 83.2,
+          "revenue": 735.68,
+          "spend": 1202.88,
+          "roi": 0.612,
+          "orders": 12,
+          "cost_per_order": 100.24,
           "roas_target": 3.0,
           "status": "ENABLE",
           "start": "2026-12-02",
@@ -1600,20 +1584,20 @@
           "budget": 50.0
         },
         {
-          "name": "BFCM Seat Cushion GMV Max",
-          "campaign_id": "1881572494944289",
-          "revenue": 320.81,
-          "spend": 398.73,
-          "roi": 0.805,
-          "orders": 8,
-          "cost_per_order": 49.84,
-          "roas_target": 1.7,
-          "status": "DISABLE",
-          "start": "2026-11-11",
+          "name": "BFCM Repel GMV Max Campaign",
+          "campaign_id": "1881446278604817",
+          "revenue": 379.83,
+          "spend": 216.82,
+          "roi": 1.752,
+          "orders": 16,
+          "cost_per_order": 13.55,
+          "roas_target": 1.8,
+          "status": "ENABLE",
+          "start": "2026-11-10",
           "product_ids": [
-            "1729394250782118107"
+            "1732530504119718107"
           ],
-          "budget": 150.0
+          "budget": 200.0
         },
         {
           "name": "HolidayHaul_CloudFur_12-01-2026",
@@ -1632,13 +1616,29 @@
           "budget": 500.0
         },
         {
+          "name": "BFCM Seat Cushion GMV Max",
+          "campaign_id": "1881572494944289",
+          "revenue": 106.16,
+          "spend": 102.21,
+          "roi": 1.039,
+          "orders": 3,
+          "cost_per_order": 34.07,
+          "roas_target": 1.7,
+          "status": "DISABLE",
+          "start": "2026-11-11",
+          "product_ids": [
+            "1729394250782118107"
+          ],
+          "budget": 150.0
+        },
+        {
           "name": "BFCM Elevate Seat Cushion GMV Max",
           "campaign_id": "1881445716726193",
           "revenue": 90.11,
-          "spend": 37.88,
-          "roi": 2.379,
+          "spend": 16.32,
+          "roi": 5.521,
           "orders": 1,
-          "cost_per_order": 37.88,
+          "cost_per_order": 16.32,
           "roas_target": 2.2,
           "status": "DISABLE",
           "start": "2026-11-10",
@@ -2288,22 +2288,22 @@
       ]
     },
     "60d": {
-      "range": "2026-10-22 to 2026-12-20",
+      "range": "2026-10-29 to 2026-12-27",
       "totals": {
-        "revenue": 14372.31,
-        "spend": 9260.59,
-        "orders": 409,
-        "roi": 1.552
+        "revenue": 19344.32,
+        "spend": 13142.42,
+        "orders": 505,
+        "roi": 1.472
       },
       "campaigns": [
         {
           "name": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
           "campaign_id": "1884040869610658",
-          "revenue": 7864.69,
-          "spend": 4623.01,
-          "roi": 1.701,
-          "orders": 150,
-          "cost_per_order": 30.82,
+          "revenue": 12767.71,
+          "spend": 8217.12,
+          "roi": 1.554,
+          "orders": 245,
+          "cost_per_order": 33.54,
           "roas_target": 2.0,
           "status": "ENABLE",
           "start": "2026-12-08",
@@ -2347,11 +2347,11 @@
         {
           "name": "Holiday Haul_Elevate_12-01-2026",
           "campaign_id": "1883303012592753",
-          "revenue": 666.69,
-          "spend": 915.16,
-          "roi": 0.728,
-          "orders": 11,
-          "cost_per_order": 83.2,
+          "revenue": 735.68,
+          "spend": 1202.88,
+          "roi": 0.612,
+          "orders": 12,
+          "cost_per_order": 100.24,
           "roas_target": 3.0,
           "status": "ENABLE",
           "start": "2026-12-02",
@@ -3049,38 +3049,22 @@
       ]
     },
     "90d": {
-      "range": "2026-09-22 to 2026-12-20",
+      "range": "2026-09-29 to 2026-12-27",
       "totals": {
-        "revenue": 35000.46,
-        "spend": 23274.65,
-        "orders": 1184,
-        "roi": 1.504
+        "revenue": 34792.56,
+        "spend": 23902.7,
+        "orders": 1098,
+        "roi": 1.456
       },
       "campaigns": [
         {
-          "name": "Screen Door",
-          "campaign_id": "1865906453543986",
-          "revenue": 9562.12,
-          "spend": 4012.64,
-          "roi": 2.383,
-          "orders": 422,
-          "cost_per_order": 9.51,
-          "roas_target": 2.5,
-          "status": "DISABLE",
-          "start": "2026-05-22",
-          "product_ids": [
-            "1729391862339113179"
-          ],
-          "budget": 500.0
-        },
-        {
           "name": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
           "campaign_id": "1884040869610658",
-          "revenue": 7864.69,
-          "spend": 4623.01,
-          "roi": 1.701,
-          "orders": 150,
-          "cost_per_order": 30.82,
+          "revenue": 12767.71,
+          "spend": 8217.12,
+          "roi": 1.554,
+          "orders": 245,
+          "cost_per_order": 33.54,
           "roas_target": 2.0,
           "status": "ENABLE",
           "start": "2026-12-08",
@@ -3090,13 +3074,29 @@
           "budget": 3880.0
         },
         {
+          "name": "Screen Door",
+          "campaign_id": "1865906453543986",
+          "revenue": 7198.89,
+          "spend": 2902.19,
+          "roi": 2.481,
+          "orders": 319,
+          "cost_per_order": 9.1,
+          "roas_target": 2.5,
+          "status": "DISABLE",
+          "start": "2026-05-22",
+          "product_ids": [
+            "1729391862339113179"
+          ],
+          "budget": 500.0
+        },
+        {
           "name": "Bidet 7/6",
           "campaign_id": "1869091438759025",
-          "revenue": 6485.31,
-          "spend": 3628.32,
-          "roi": 1.787,
-          "orders": 151,
-          "cost_per_order": 24.03,
+          "revenue": 4546.53,
+          "spend": 2448.91,
+          "roi": 1.857,
+          "orders": 102,
+          "cost_per_order": 24.01,
           "roas_target": 2.5,
           "status": "DISABLE",
           "start": "2026-06-26",
@@ -3156,11 +3156,11 @@
         {
           "name": "Holiday Haul_Elevate_12-01-2026",
           "campaign_id": "1883303012592753",
-          "revenue": 666.69,
-          "spend": 915.16,
-          "roi": 0.728,
-          "orders": 11,
-          "cost_per_order": 83.2,
+          "revenue": 735.68,
+          "spend": 1202.88,
+          "roi": 0.612,
+          "orders": 12,
+          "cost_per_order": 100.24,
           "roas_target": 3.0,
           "status": "ENABLE",
           "start": "2026-12-02",
@@ -3168,26 +3168,6 @@
             "1732530411400171739"
           ],
           "budget": 50.0
-        },
-        {
-          "name": "Shop Wide",
-          "campaign_id": "1870566666748178",
-          "revenue": 618.33,
-          "spend": 812.38,
-          "roi": 0.761,
-          "orders": 22,
-          "cost_per_order": 36.93,
-          "roas_target": 2.0,
-          "status": "DISABLE",
-          "start": "2026-07-13",
-          "product_ids": [
-            "1730105130585657563",
-            "1729388554561294555",
-            "1729388475149750491",
-            "1730129570622640347",
-            "1730273357213896923"
-          ],
-          "budget": 700.0
         },
         {
           "name": "Repel GMV MAX 9/29",
@@ -3222,26 +3202,24 @@
           "budget": 150.0
         },
         {
-          "name": "[Auto-created] US SS Level Back to School Promotion_20260820202825",
-          "campaign_id": "1874074123260274",
-          "revenue": 387.87,
-          "spend": 322.85,
-          "roi": 1.201,
-          "orders": 12,
-          "cost_per_order": 26.9,
-          "roas_target": 5.4,
+          "name": "Shop Wide",
+          "campaign_id": "1870566666748178",
+          "revenue": 128.3,
+          "spend": 150.09,
+          "roi": 0.855,
+          "orders": 4,
+          "cost_per_order": 37.52,
+          "roas_target": 2.0,
           "status": "DISABLE",
-          "start": "2026-08-21",
+          "start": "2026-07-13",
           "product_ids": [
-            "1729391868219986139",
-            "1730130752085856475",
-            "1732530411400171739",
-            "1729385798535319771",
-            "1732530504119718107",
-            "1729385798632640731",
-            "1729385798566514907"
+            "1730105130585657563",
+            "1729388554561294555",
+            "1729388475149750491",
+            "1730129570622640347",
+            "1730273357213896923"
           ],
-          "budget": 200.0
+          "budget": 700.0
         },
         {
           "name": "HolidayHaul_CloudFur_12-01-2026",
@@ -3274,6 +3252,28 @@
             "1732530411400171739"
           ],
           "budget": 125.0
+        },
+        {
+          "name": "[Auto-created] US SS Level Back to School Promotion_20260820202825",
+          "campaign_id": "1874074123260274",
+          "revenue": 0,
+          "spend": 21.22,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
+          "roas_target": 5.4,
+          "status": "DISABLE",
+          "start": "2026-08-21",
+          "product_ids": [
+            "1729391868219986139",
+            "1730130752085856475",
+            "1732530411400171739",
+            "1729385798535319771",
+            "1732530504119718107",
+            "1729385798632640731",
+            "1729385798566514907"
+          ],
+          "budget": 200.0
         },
         {
           "name": "BFCM Car Seat Cushion GMV Max",
@@ -3810,22 +3810,22 @@
       ]
     },
     "live7d": {
-      "range": "2026-12-21 to 2026-12-27",
+      "range": "2026-12-22 to 2026-12-28",
       "totals": {
-        "revenue": 4721.01,
-        "spend": 3614.58,
-        "orders": 91,
-        "roi": 1.306
+        "revenue": 3179.22,
+        "spend": 2791.17,
+        "orders": 62,
+        "roi": 1.139
       },
       "campaigns": [
         {
           "name": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
           "campaign_id": "1884040869610658",
-          "revenue": 4652.02,
-          "spend": 3338.89,
-          "roi": 1.393,
-          "orders": 90,
-          "cost_per_order": 37.1,
+          "revenue": 3179.22,
+          "spend": 2607.43,
+          "roi": 1.219,
+          "orders": 62,
+          "cost_per_order": 42.06,
           "roas_target": 2.0,
           "status": "ENABLE",
           "start": "2026-12-08",
@@ -3837,11 +3837,11 @@
         {
           "name": "Holiday Haul_Elevate_12-01-2026",
           "campaign_id": "1883303012592753",
-          "revenue": 68.99,
-          "spend": 275.69,
-          "roi": 0.25,
-          "orders": 1,
-          "cost_per_order": 275.69,
+          "revenue": 0,
+          "spend": 183.74,
+          "roi": 0,
+          "orders": 0,
+          "cost_per_order": 0,
           "roas_target": 3.0,
           "status": "ENABLE",
           "start": "2026-12-02",

@@ -1,8 +1,8 @@
 {
- "generated_on": "2026-12-27T07:02:07Z",
- "window": "2026-12-14 to 2026-12-20",
+ "generated_on": "2026-12-28T07:02:42Z",
+ "window": "2026-12-21 to 2026-12-27",
  "source": "Google Sheets 1XozV2gPcRuSCECMa7FIF9ELmOH4icawplxL-FFH3dcI tab 'Break-even by Product'",
- "assumptions_generated_on": "2026-12-27T07:02:05Z",
+ "assumptions_generated_on": "2026-12-28T07:02:36Z",
  "assumptions": {
   "watch_band_pct": 15.0,
   "min_ad_spend": 200.0,
@@ -11,172 +11,6 @@
   "smart_promo_fee_pct": 3.0
  },
  "campaigns": [
-  {
-   "campaign": "Holiday Haul_Elevate_12-01-2026",
-   "campaign_id": "1883303012592753",
-   "product": "\u3010Holiday Deal\u3011Everlasting Comfort Elevate Memory Foam Seat Cushion & Lumbar Support, Contoured Design, Non-Slip, for Office, Car & Gaming Chairs",
-   "matched": true,
-   "be_basis": "unpriced SKUs: no SKU under this product has a break-even row yet",
-   "product_ids": [
-    "1732530411400171739"
-   ],
-   "sku_coverage": {
-    "skus_total": 9,
-    "skus_mapped": 0,
-    "units_total": 4,
-    "units_covered": 0,
-    "pct_units_covered": 0.0
-   },
-   "unmapped_skus": [
-    {
-     "sku_id": "1732530405080469723",
-     "name": "",
-     "units": 0,
-     "price": null,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732604751738278107",
-     "name": "Seat \u00b7 Closed-U",
-     "units": 0,
-     "price": 49.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732604751738409179",
-     "name": "Back \u00b7 Winged",
-     "units": 0,
-     "price": 49.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732843324499529947",
-     "name": "Set \u00b7 Closed-U+Winged",
-     "units": 2,
-     "price": 89.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732604751738343643",
-     "name": "Back \u00b7 Bubble",
-     "units": 0,
-     "price": 49.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732843324499595483",
-     "name": "Set \u00b7 Closed-U+Bubble",
-     "units": 2,
-     "price": 89.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732604751738212571",
-     "name": "Seat \u00b7 Open-U",
-     "units": 0,
-     "price": 73.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732843324499661019",
-     "name": "Set \u00b7 Open-U+Winged",
-     "units": 0,
-     "price": 109.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732843324499726555",
-     "name": "Set \u00b7 Open-U+Bubble",
-     "units": 0,
-     "price": 109.99,
-     "why": "no cost row in the cost model"
-    }
-   ],
-   "spend": 395.03,
-   "revenue": 206.97,
-   "orders": 3,
-   "roi": 0.524,
-   "roas_target": 3.0,
-   "be_roas": 2.0,
-   "pause_below_roas": 1.7,
-   "margin_ad_pct": 50.0,
-   "cm3_after_ads": -291.54,
-   "status": "ENABLE",
-   "flag": "Pause",
-   "action": "Raise the return target to at least 2.0x (break-even), or pause and move the budget to a campaign above break-even.",
-   "target_is_below_break_even": false,
-   "product_margin_ad_pct": 50.0
-  },
-  {
-   "campaign": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
-   "campaign_id": "1884040869610658",
-   "product": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
-   "matched": true,
-   "be_basis": "unpriced SKUs: no SKU under this product has a break-even row yet",
-   "product_ids": [
-    "1732777280888475867"
-   ],
-   "sku_coverage": {
-    "skus_total": 5,
-    "skus_mapped": 0,
-    "units_total": 143,
-    "units_covered": 0,
-    "pct_units_covered": 0.0
-   },
-   "unmapped_skus": [
-    {
-     "sku_id": "1732777295697252571",
-     "name": "Saddle Sun",
-     "units": 11,
-     "price": 69.0,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732777321793818843",
-     "name": "Starlight",
-     "units": 40,
-     "price": 69.0,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732777295697187035",
-     "name": "Mesa Rose",
-     "units": 26,
-     "price": 69.0,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732777295697121499",
-     "name": "Canyon Blue",
-     "units": 38,
-     "price": 69.0,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732777295697055963",
-     "name": "Moon Dust",
-     "units": 28,
-     "price": 69.0,
-     "why": "no cost row in the cost model"
-    }
-   ],
-   "spend": 3585.88,
-   "revenue": 7144.89,
-   "orders": 137,
-   "roi": 1.993,
-   "roas_target": 2.0,
-   "be_roas": null,
-   "pause_below_roas": null,
-   "margin_ad_pct": null,
-   "cm3_after_ads": null,
-   "status": "ENABLE",
-   "flag": "No break-even",
-   "action": "Needs a break-even row before it can be judged: the P&L row for CloudFur (TikTok exclusive) has no COGS/MCF yet.",
-   "target_is_below_break_even": null,
-   "product_margin_ad_pct": null
-  }
- ],
- "live_campaigns": [
   {
    "campaign": "Holiday Haul_Elevate_12-01-2026",
    "campaign_id": "1883303012592753",
@@ -258,19 +92,20 @@
      "why": "no cost row in the cost model"
     }
    ],
-   "spend": 275.69,
+   "spend": 287.72,
    "revenue": 68.99,
    "orders": 1,
-   "roi": 0.25,
+   "roi": 0.24,
    "roas_target": 3.0,
    "be_roas": 2.0,
    "pause_below_roas": 1.7,
    "margin_ad_pct": 50.0,
-   "cm3_after_ads": -241.19,
+   "cm3_after_ads": -253.23,
    "status": "ENABLE",
    "flag": "Pause",
    "action": "Raise the return target to at least 2.0x (break-even), or pause and move the budget to a campaign above break-even.",
-   "target_is_below_break_even": false
+   "target_is_below_break_even": false,
+   "product_margin_ad_pct": 50.0
   },
   {
    "campaign": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
@@ -284,7 +119,77 @@
    "sku_coverage": {
     "skus_total": 5,
     "skus_mapped": 0,
-    "units_total": 92,
+    "units_total": 98,
+    "units_covered": 0,
+    "pct_units_covered": 0.0
+   },
+   "unmapped_skus": [
+    {
+     "sku_id": "1732777295697252571",
+     "name": "Saddle Sun",
+     "units": 7,
+     "price": 69.0,
+     "why": "no cost row in the cost model"
+    },
+    {
+     "sku_id": "1732777321793818843",
+     "name": "Starlight",
+     "units": 28,
+     "price": 69.0,
+     "why": "no cost row in the cost model"
+    },
+    {
+     "sku_id": "1732777295697187035",
+     "name": "Mesa Rose",
+     "units": 10,
+     "price": 69.0,
+     "why": "no cost row in the cost model"
+    },
+    {
+     "sku_id": "1732777295697121499",
+     "name": "Canyon Blue",
+     "units": 28,
+     "price": 69.0,
+     "why": "no cost row in the cost model"
+    },
+    {
+     "sku_id": "1732777295697055963",
+     "name": "Moon Dust",
+     "units": 25,
+     "price": 69.0,
+     "why": "no cost row in the cost model"
+    }
+   ],
+   "spend": 3594.11,
+   "revenue": 4903.02,
+   "orders": 95,
+   "roi": 1.364,
+   "roas_target": 2.0,
+   "be_roas": null,
+   "pause_below_roas": null,
+   "margin_ad_pct": null,
+   "cm3_after_ads": null,
+   "status": "ENABLE",
+   "flag": "No break-even",
+   "action": "Needs a break-even row before it can be judged: the P&L row for CloudFur (TikTok exclusive) has no COGS/MCF yet.",
+   "target_is_below_break_even": null,
+   "product_margin_ad_pct": null
+  }
+ ],
+ "live_campaigns": [
+  {
+   "campaign": "Cloudfur_autopilot_Product GMV Max_Gross revenue_UPPER ECHELON PRODUCTS_20261208141308",
+   "campaign_id": "1884040869610658",
+   "product": "\u3010Holiday Deal\u3011 CloudFur Faux Fur Throw Blanket, Soft Fluffy Plush 50 x 60 Inch Blanket for Couch and Sofa, Cozy Home Decor, Holiday Gift for Women and Men",
+   "matched": true,
+   "be_basis": "unpriced SKUs: no SKU under this product has a break-even row yet",
+   "product_ids": [
+    "1732777280888475867"
+   ],
+   "sku_coverage": {
+    "skus_total": 5,
+    "skus_mapped": 0,
+    "units_total": 64,
     "units_covered": 0,
     "pct_units_covered": 0.0
    },
@@ -299,36 +204,36 @@
     {
      "sku_id": "1732777321793818843",
      "name": "Starlight",
-     "units": 27,
+     "units": 20,
      "price": 69.0,
      "why": "no cost row in the cost model"
     },
     {
      "sku_id": "1732777295697187035",
      "name": "Mesa Rose",
-     "units": 8,
+     "units": 10,
      "price": 69.0,
      "why": "no cost row in the cost model"
     },
     {
      "sku_id": "1732777295697121499",
      "name": "Canyon Blue",
-     "units": 27,
+     "units": 17,
      "price": 69.0,
      "why": "no cost row in the cost model"
     },
     {
      "sku_id": "1732777295697055963",
      "name": "Moon Dust",
-     "units": 24,
+     "units": 11,
      "price": 69.0,
      "why": "no cost row in the cost model"
     }
    ],
-   "spend": 3338.89,
-   "revenue": 4652.02,
-   "orders": 90,
-   "roi": 1.393,
+   "spend": 2607.43,
+   "revenue": 3179.22,
+   "orders": 62,
+   "roi": 1.219,
    "roas_target": 2.0,
    "be_roas": null,
    "pause_below_roas": null,
@@ -340,42 +245,21 @@
    "target_is_below_break_even": null
   }
  ],
- "live_window": "2026-12-21 to 2026-12-27",
+ "live_window": "2026-12-22 to 2026-12-28",
  "products": [
-  {
-   "product": "Clear Rear Bidet",
-   "seller_sku": "BUTT-W2-W",
-   "input_needed": false,
-   "variants": 3,
-   "price": 34.99,
-   "units": 9,
-   "gmv": 433.53,
-   "units_ad": 0,
-   "ads_spend": 0,
-   "ads_revenue": 0,
-   "organic_revenue": 433.53,
-   "cm3": 6.12,
-   "cm3_per_unit": 0.68,
-   "margin_ad_pct": 17.0,
-   "be_roas_ad": 5.9,
-   "pause_below_roas": 5.0,
-   "advertise": "Yes",
-   "margin_basis": "Clear Rear Bidet \u2013 Original White",
-   "listings_matched": 1
-  },
   {
    "product": "Screen Door",
    "seller_sku": "SD-F1",
    "input_needed": false,
    "variants": 2,
    "price": 21.99,
-   "units": 7,
-   "gmv": 165.53,
+   "units": 8,
+   "gmv": 187.73,
    "units_ad": 0,
    "ads_spend": 0,
    "ads_revenue": 0,
-   "organic_revenue": 165.53,
-   "cm3": 33.6,
+   "organic_revenue": 187.73,
+   "cm3": 38.4,
    "cm3_per_unit": 4.8,
    "margin_ad_pct": 26.8,
    "be_roas_ad": 3.7,
@@ -390,13 +274,13 @@
    "input_needed": false,
    "variants": 3,
    "price": 51.99,
-   "units": 5,
-   "gmv": 163.63,
+   "units": 3,
+   "gmv": 55.44,
    "units_ad": 0,
    "ads_spend": 0,
    "ads_revenue": 0,
-   "organic_revenue": 163.63,
-   "cm3": 107.65,
+   "organic_revenue": 55.44,
+   "cm3": 64.59,
    "cm3_per_unit": 21.53,
    "margin_ad_pct": 45.4,
    "be_roas_ad": 2.2,
@@ -406,24 +290,24 @@
    "listings_matched": 1
   },
   {
-   "product": "Elevate Seat Cushion",
-   "seller_sku": "PSC-U-B",
+   "product": "Clear Rear Bidet",
+   "seller_sku": "BUTT-W2-W",
    "input_needed": false,
-   "variants": 1,
-   "price": 59.99,
-   "units": 4,
-   "gmv": 240.84,
-   "units_ad": 3,
-   "ads_spend": 395.03,
-   "ads_revenue": 206.97,
-   "organic_revenue": 33.87,
-   "cm3": -280.99,
-   "cm3_per_unit": -70.25,
-   "margin_ad_pct": 50.0,
-   "be_roas_ad": 2.0,
-   "pause_below_roas": 1.7,
+   "variants": 3,
+   "price": 34.99,
+   "units": 2,
+   "gmv": 94.98,
+   "units_ad": 0,
+   "ads_spend": 0,
+   "ads_revenue": 0,
+   "organic_revenue": 94.98,
+   "cm3": 1.36,
+   "cm3_per_unit": 0.68,
+   "margin_ad_pct": 17.0,
+   "be_roas_ad": 5.9,
+   "pause_below_roas": 5.0,
    "advertise": "Yes",
-   "margin_basis": "Elevate Seat Cushion",
+   "margin_basis": "Clear Rear Bidet \u2013 Original White",
    "listings_matched": 1
   },
   {
@@ -432,13 +316,13 @@
    "input_needed": false,
    "variants": 1,
    "price": 39.99,
-   "units": 2,
-   "gmv": 127.77,
+   "units": 1,
+   "gmv": 63.63,
    "units_ad": 0,
    "ads_spend": 0,
    "ads_revenue": 0,
-   "organic_revenue": 127.77,
-   "cm3": 24.16,
+   "organic_revenue": 63.63,
+   "cm3": 12.08,
    "cm3_per_unit": 12.08,
    "margin_ad_pct": 40.2,
    "be_roas_ad": 2.5,
@@ -448,15 +332,36 @@
    "listings_matched": 2
   },
   {
+   "product": "Elevate Seat Cushion",
+   "seller_sku": "PSC-U-B",
+   "input_needed": false,
+   "variants": 1,
+   "price": 59.99,
+   "units": 0,
+   "gmv": 0.0,
+   "units_ad": 1,
+   "ads_spend": 287.72,
+   "ads_revenue": 68.99,
+   "organic_revenue": 0.0,
+   "cm3": -257.71,
+   "cm3_per_unit": null,
+   "margin_ad_pct": 50.0,
+   "be_roas_ad": 2.0,
+   "pause_below_roas": 1.7,
+   "advertise": "Yes",
+   "margin_basis": "Elevate Seat Cushion",
+   "listings_matched": 1
+  },
+  {
    "product": "CloudFur",
    "seller_sku": "TBD",
    "input_needed": true,
    "variants": 1,
-   "gmv": 4167.79,
-   "units": 143,
-   "ads_spend": 3585.88,
-   "ads_revenue": 7144.89,
-   "units_ad": 137,
+   "gmv": 2776.6,
+   "units": 98,
+   "ads_spend": 3594.11,
+   "ads_revenue": 4903.02,
+   "units_ad": 95,
    "cm3": null,
    "cm3_per_unit": null,
    "margin_ad_pct": null,
@@ -490,14 +395,14 @@
   "watch": 0,
   "keep": 0,
   "no_break_even": 1,
-  "cm3_after_ads_total": -291.54,
+  "cm3_after_ads_total": -253.23,
   "target_below_break_even": 0,
   "products_missing_inputs": 2,
-  "week_cm3_total": -109.46,
-  "live_campaigns_judged": 2,
-  "live_pause": 1,
-  "live_cm3_after_ads_total": -241.19,
-  "live_spend_total": 3614.58
+  "week_cm3_total": -141.28,
+  "live_campaigns_judged": 1,
+  "live_pause": 0,
+  "live_cm3_after_ads_total": 0,
+  "live_spend_total": 2607.43
  },
  "privacy_note": "Per-product COGS, MCF and storage are withheld from this file: it is published on a public URL. The full cost stack stays in breakeven_flags_full.json."
 }
