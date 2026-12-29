@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T07:21:00+00:00",
+  "updated_at": "2026-12-29T07:20:00+00:00",
   "items": [
     {
       "metric": "LIVE GMV",
@@ -7,8 +7,8 @@
       "prior": 70.04,
       "pct": -100.0,
       "direction": "down",
-      "effect": "A third consecutive week of decline leaves 146 live streams and 233,220 views producing no shop revenue.",
-      "action": "Pin a product and offer to the streams that already draw views, or pause the live program until one converts."
+      "effect": "A third consecutive weekly decline leaves 146 streams and 233,216 views producing no shop revenue.",
+      "action": "Pin a product and an offer to the streams that already draw views, or pause the live program until one converts."
     },
     {
       "metric": "Samples delivered",
@@ -16,8 +16,8 @@
       "prior": 349.0,
       "pct": -98.0,
       "direction": "down",
-      "effect": "With almost no samples reaching creators this week, new seeded content should drop in 2 to 4 weeks.",
-      "action": "Clear the 181 requests sitting in To Review in daily batches and ship approved samples within 48 hours."
+      "effect": "With almost no samples reaching creators this week, seeded content should fall again in 2 to 4 weeks.",
+      "action": "Clear the 139 requests in To Review in daily batches and ship approved samples within 48 hours."
     },
     {
       "metric": "Samples shipped",
@@ -25,34 +25,34 @@
       "prior": 184.0,
       "pct": -97.3,
       "direction": "down",
-      "effect": "Shipping has fallen three weeks in a row (379, 184, 5) and 92 requests expired this week, so the content pipeline has no input behind it.",
+      "effect": "Shipping has fallen three weeks in a row (379, 184, 5), leaving the content pipeline with no input behind it.",
       "action": "Assign the sample queue to a named owner daily and report shipped count against requests approved."
     },
     {
-      "metric": "GMV",
-      "current": 3818.34,
-      "prior": 7947.07,
-      "pct": -52.0,
+      "metric": "Sample requests",
+      "current": 199.0,
+      "prior": 379.0,
+      "pct": -47.5,
       "direction": "down",
-      "effect": "Posting creators halved (160 vs 346) while views held flat, so video-driven GMV should stay soft into next week.",
-      "action": "Re-engage the 346 creators who posted in the week of Dec 14 and restart collab invites, which have been 0 for four weeks."
+      "effect": "Requests declined for a third week while 129 of 300 requests expired and 139 sit in To Review, so inbound interest is being lost to response time.",
+      "action": "Apply a 48-hour decision rule to the To Review queue and stop letting requests reach expiry unanswered."
     },
     {
       "metric": "Cloudfur GMV Max ROAS",
-      "current": 1.364,
+      "current": 1.346,
       "prior": 1.993,
-      "pct": -31.6,
+      "pct": -32.5,
       "direction": "down",
-      "effect": "The campaign carries 72.7% of shop GMV and falling under its 2.0 target pulled blended ROAS to 0.98 and net to -$1,061.34.",
-      "action": "Hold spend growth on this campaign until ROI is back above the 2.0 target."
+      "effect": "The campaign carries 98.6% of GMV Max revenue and 72.7% of shop GMV, and its fall under the 2.0 target pulled blended ROAS to 0.97 and net to -$1,215.75.",
+      "action": "Hold spend growth on this campaign until ROAS is back above its 2.0 target."
     },
     {
       "metric": "Holiday Haul_Elevate GMV Max ROAS",
-      "current": 0.24,
+      "current": 0.237,
       "prior": 0.524,
-      "pct": -54.2,
+      "pct": -54.8,
       "direction": "down",
-      "effect": "The campaign spent $287.72 to return $68.99 on 1 order, far under its 3.0 target.",
+      "effect": "The campaign spent $290.99 to return $68.99 on 1 order, far under its 3.0 target.",
       "action": "Pause the campaign and reallocate budget only to campaigns holding ROAS above target."
     }
   ]
