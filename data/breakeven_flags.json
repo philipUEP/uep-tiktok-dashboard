@@ -1,8 +1,8 @@
 {
- "generated_on": "2026-12-28T07:02:42Z",
+ "generated_on": "2026-12-29T07:02:57Z",
  "window": "2026-12-21 to 2026-12-27",
  "source": "Google Sheets 1XozV2gPcRuSCECMa7FIF9ELmOH4icawplxL-FFH3dcI tab 'Break-even by Product'",
- "assumptions_generated_on": "2026-12-28T07:02:36Z",
+ "assumptions_generated_on": "2026-12-29T07:02:50Z",
  "assumptions": {
   "watch_band_pct": 15.0,
   "min_ad_spend": 200.0,
@@ -36,6 +36,13 @@
      "why": "no cost row in the cost model"
     },
     {
+     "sku_id": "1732604751738212571",
+     "name": "Seat \u00b7 Open-U",
+     "units": 0,
+     "price": 73.99,
+     "why": "no cost row in the cost model"
+    },
+    {
      "sku_id": "1732604751738278107",
      "name": "Seat \u00b7 Closed-U",
      "units": 0,
@@ -57,6 +64,13 @@
      "why": "no cost row in the cost model"
     },
     {
+     "sku_id": "1732843324499661019",
+     "name": "Set \u00b7 Open-U+Winged",
+     "units": 0,
+     "price": 109.99,
+     "why": "no cost row in the cost model"
+    },
+    {
      "sku_id": "1732604751738343643",
      "name": "Back \u00b7 Bubble",
      "units": 0,
@@ -71,20 +85,6 @@
      "why": "no cost row in the cost model"
     },
     {
-     "sku_id": "1732604751738212571",
-     "name": "Seat \u00b7 Open-U",
-     "units": 0,
-     "price": 73.99,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732843324499661019",
-     "name": "Set \u00b7 Open-U+Winged",
-     "units": 0,
-     "price": 109.99,
-     "why": "no cost row in the cost model"
-    },
-    {
      "sku_id": "1732843324499726555",
      "name": "Set \u00b7 Open-U+Bubble",
      "units": 0,
@@ -92,15 +92,15 @@
      "why": "no cost row in the cost model"
     }
    ],
-   "spend": 287.72,
+   "spend": 290.99,
    "revenue": 68.99,
    "orders": 1,
-   "roi": 0.24,
+   "roi": 0.237,
    "roas_target": 3.0,
    "be_roas": 2.0,
    "pause_below_roas": 1.7,
    "margin_ad_pct": 50.0,
-   "cm3_after_ads": -253.23,
+   "cm3_after_ads": -256.5,
    "status": "ENABLE",
    "flag": "Pause",
    "action": "Raise the return target to at least 2.0x (break-even), or pause and move the budget to a campaign above break-even.",
@@ -160,10 +160,10 @@
      "why": "no cost row in the cost model"
     }
    ],
-   "spend": 3594.11,
+   "spend": 3643.93,
    "revenue": 4903.02,
    "orders": 95,
-   "roi": 1.364,
+   "roi": 1.346,
    "roas_target": 2.0,
    "be_roas": null,
    "pause_below_roas": null,
@@ -189,7 +189,7 @@
    "sku_coverage": {
     "skus_total": 5,
     "skus_mapped": 0,
-    "units_total": 64,
+    "units_total": 63,
     "units_covered": 0,
     "pct_units_covered": 0.0
    },
@@ -197,14 +197,14 @@
     {
      "sku_id": "1732777295697252571",
      "name": "Saddle Sun",
-     "units": 6,
+     "units": 7,
      "price": 69.0,
      "why": "no cost row in the cost model"
     },
     {
      "sku_id": "1732777321793818843",
      "name": "Starlight",
-     "units": 20,
+     "units": 21,
      "price": 69.0,
      "why": "no cost row in the cost model"
     },
@@ -218,22 +218,22 @@
     {
      "sku_id": "1732777295697121499",
      "name": "Canyon Blue",
-     "units": 17,
+     "units": 16,
      "price": 69.0,
      "why": "no cost row in the cost model"
     },
     {
      "sku_id": "1732777295697055963",
      "name": "Moon Dust",
-     "units": 11,
+     "units": 9,
      "price": 69.0,
      "why": "no cost row in the cost model"
     }
    ],
-   "spend": 2607.43,
-   "revenue": 3179.22,
-   "orders": 62,
-   "roi": 1.219,
+   "spend": 2545.96,
+   "revenue": 3277.62,
+   "orders": 64,
+   "roi": 1.287,
    "roas_target": 2.0,
    "be_roas": null,
    "pause_below_roas": null,
@@ -245,7 +245,7 @@
    "target_is_below_break_even": null
   }
  ],
- "live_window": "2026-12-22 to 2026-12-28",
+ "live_window": "2026-12-23 to 2026-12-29",
  "products": [
   {
    "product": "Screen Door",
@@ -340,10 +340,10 @@
    "units": 0,
    "gmv": 0.0,
    "units_ad": 1,
-   "ads_spend": 287.72,
+   "ads_spend": 290.99,
    "ads_revenue": 68.99,
    "organic_revenue": 0.0,
-   "cm3": -257.71,
+   "cm3": -260.98,
    "cm3_per_unit": null,
    "margin_ad_pct": 50.0,
    "be_roas_ad": 2.0,
@@ -359,7 +359,7 @@
    "variants": 1,
    "gmv": 2776.6,
    "units": 98,
-   "ads_spend": 3594.11,
+   "ads_spend": 3643.93,
    "ads_revenue": 4903.02,
    "units_ad": 95,
    "cm3": null,
@@ -395,14 +395,14 @@
   "watch": 0,
   "keep": 0,
   "no_break_even": 1,
-  "cm3_after_ads_total": -253.23,
+  "cm3_after_ads_total": -256.5,
   "target_below_break_even": 0,
   "products_missing_inputs": 2,
-  "week_cm3_total": -141.28,
+  "week_cm3_total": -144.55,
   "live_campaigns_judged": 1,
   "live_pause": 0,
   "live_cm3_after_ads_total": 0,
-  "live_spend_total": 2607.43
+  "live_spend_total": 2545.96
  },
  "privacy_note": "Per-product COGS, MCF and storage are withheld from this file: it is published on a public URL. The full cost stack stays in breakeven_flags_full.json."
 }

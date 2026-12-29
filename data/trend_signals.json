@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:02:03.756031+00:00",
+  "generated_at": "2026-12-29T07:02:07.160616+00:00",
   "weeks": [
     {
       "total_gmv": 2738.81,
@@ -56,17 +56,17 @@
       "total_gmv": 3818.34,
       "platform_orders": 121,
       "total_units_sold": 131.0,
-      "affiliate_gmv": 2813.12,
+      "affiliate_gmv": 3113.56,
       "live_gmv": 0,
-      "video_views": 334651,
+      "video_views": 373181,
       "dms_sent": 283,
       "tc_invites_sent": 0,
       "replies": 19,
       "sample_requests": 199,
       "samples_shipped": 5,
       "samples_delivered": 7,
-      "videos_posted": 285,
-      "distinct_creators": 160,
+      "videos_posted": 304,
+      "distinct_creators": 175,
       "_range": "2026-12-21 to 2026-12-27"
     }
   ],
@@ -93,7 +93,7 @@
       1227.53,
       1744.44,
       4637.52,
-      2813.12
+      3113.56
     ],
     "live_gmv": [
       0.0,
@@ -105,7 +105,7 @@
       88800.0,
       116497.0,
       346247.0,
-      334651.0
+      373181.0
     ],
     "dms_sent": [
       77.0,
@@ -147,13 +147,13 @@
       76.0,
       157.0,
       603.0,
-      285.0
+      304.0
     ],
     "distinct_creators": [
       45.0,
       89.0,
       346.0,
-      160.0
+      175.0
     ]
   },
   "changes": [
@@ -190,27 +190,27 @@
       "direction": "down"
     },
     {
-      "metric": "distinct_creators",
-      "label": "Creators posting",
-      "current": 160.0,
-      "prior": 346.0,
-      "pct": -53.8,
-      "direction": "down"
-    },
-    {
-      "metric": "videos_posted",
-      "label": "Videos posted",
-      "current": 285.0,
-      "prior": 603.0,
-      "pct": -52.7,
-      "direction": "down"
-    },
-    {
       "metric": "total_gmv",
       "label": "GMV",
       "current": 3818.34,
       "prior": 7947.07,
       "pct": -52.0,
+      "direction": "down"
+    },
+    {
+      "metric": "videos_posted",
+      "label": "Videos posted",
+      "current": 304.0,
+      "prior": 603.0,
+      "pct": -49.6,
+      "direction": "down"
+    },
+    {
+      "metric": "distinct_creators",
+      "label": "Creators posting",
+      "current": 175.0,
+      "prior": 346.0,
+      "pct": -49.4,
       "direction": "down"
     },
     {
@@ -240,18 +240,18 @@
     {
       "metric": "affiliate_gmv",
       "label": "Affiliate GMV",
-      "current": 2813.12,
+      "current": 3113.56,
       "prior": 4637.52,
-      "pct": -39.3,
+      "pct": -32.9,
       "direction": "down"
     },
     {
       "metric": "video_views",
       "label": "Video views",
-      "current": 334651.0,
+      "current": 373181.0,
       "prior": 346247.0,
-      "pct": -3.3,
-      "direction": "down"
+      "pct": 7.8,
+      "direction": "up"
     },
     {
       "metric": "dms_sent",
@@ -307,9 +307,9 @@
   "ratios": {
     "gmv_per_sample_shipped": 763.67,
     "reply_rate_pct": 6.71,
-    "videos_per_creator": 1.78,
+    "videos_per_creator": 1.74,
     "live_share_of_gmv_pct": 0.0,
-    "affiliate_share_of_gmv_pct": 73.7
+    "affiliate_share_of_gmv_pct": 81.5
   },
   "freshness": {
     "pull_age_days": 0.3,

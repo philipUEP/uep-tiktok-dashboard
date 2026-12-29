@@ -33,19 +33,19 @@
     }
   ],
   "freshness": {
-    "pulled_on": "2026-12-28",
+    "pulled_on": "2026-12-29",
     "data_through": "2026-12-27",
     "status": "complete",
-    "note": "Pulled from Cruva REST API on 2026-12-28. Complete attribution through 2026-12-27."
+    "note": "Pulled from Cruva REST API on 2026-12-29. Complete attribution through 2026-12-27."
   },
   "latest_source_check": {
-    "date": "2026-12-27",
-    "seller_center_gmv": 341.03,
-    "orders": 11,
-    "units": 12,
-    "gmv_max_revenue": 251.0,
-    "gmv_max_spend": 249.5,
-    "gmv_max_roas": 1.006012024048096,
+    "date": "2026-12-28",
+    "seller_center_gmv": 623.91,
+    "orders": 15,
+    "units": 16,
+    "gmv_max_revenue": 360.19,
+    "gmv_max_spend": 181.35,
+    "gmv_max_roas": 1.9861593603529089,
     "attribution_status": "complete"
   },
   "periods": {
@@ -60,16 +60,16 @@
         "gmvDelta": "-52.0% vs prior period",
         "down": true,
         "adRevenue": 4972.01,
-        "adSpend": 3881.83,
-        "roas": 1.2808,
+        "adSpend": 3934.92,
+        "roas": 1.2636,
         "m": {
           "Orders": 121,
           "Units sold": 131.0,
-          "Affiliate GMV": 2813.12,
-          "Commission": 340.89,
-          "Videos posted": 285,
-          "Creators posting": 160,
-          "Video views": 334651,
+          "Affiliate GMV": 3113.56,
+          "Commission": 375.5,
+          "Videos posted": 304,
+          "Creators posting": 175,
+          "Video views": 373181,
           "LIVE GMV": 0.0,
           "DMs sent": 283,
           "Sample requests": 199,
@@ -79,11 +79,11 @@
         "deltas": {
           "Orders": -48.73,
           "Units sold": -48.22,
-          "Affiliate GMV": -39.34,
-          "Commission": -39.29,
-          "Videos posted": -52.74,
-          "Creators posting": -53.76,
-          "Video views": -3.35,
+          "Affiliate GMV": -32.86,
+          "Commission": -33.13,
+          "Videos posted": -49.59,
+          "Creators posting": -49.42,
+          "Video views": 7.78,
           "LIVE GMV": -100.0,
           "DMs sent": 33.49,
           "Sample requests": -47.49,
@@ -109,7 +109,7 @@
           "Samples approved": 2,
           "Samples shipped": 5.0,
           "Samples delivered": 7,
-          "Creators with sales": 28
+          "Creators with sales": 33
         },
         "daily": [
           [
@@ -188,20 +188,30 @@
         [
           "Christian Johnson",
           "christianjohnson2022",
-          674.47,
-          20,
-          18084,
-          60.42,
+          742.27,
+          23,
+          20239,
+          67.95,
           0,
           0
         ],
         [
           "Gabbie Egan",
           "bbyegan_",
-          609.26,
-          23,
-          56840,
-          70.98,
+          725.97,
+          28,
+          60713,
+          83.53,
+          0,
+          0
+        ],
+        [
+          "jordan",
+          "jordan.kelly13",
+          112.5,
+          5,
+          7966,
+          12.55,
           0,
           0
         ],
@@ -210,7 +220,7 @@
           "sylviaapproved",
           107.42,
           2,
-          2095,
+          2569,
           17.63,
           0,
           0
@@ -220,7 +230,7 @@
           "everydaykaymarie",
           94.61,
           1,
-          307,
+          363,
           12.64,
           0,
           0
@@ -230,7 +240,7 @@
           "buffy_thegymslayer",
           91.1,
           2,
-          5283,
+          5870,
           5.02,
           0,
           0
@@ -240,7 +250,7 @@
           "seashelltides",
           89.99,
           1,
-          74,
+          84,
           9.0,
           0,
           0
@@ -250,18 +260,18 @@
           "aanaundercover",
           83.84,
           2,
-          2272,
+          2703,
           12.04,
           0,
           0
         ],
         [
-          "jordan",
-          "jordan.kelly13",
-          67.3,
-          3,
-          7196,
-          7.53,
+          "Aric  Christy",
+          "aricandchristy",
+          55.93,
+          2,
+          555,
+          12.04,
           0,
           0
         ],
@@ -270,19 +280,9 @@
           "oh.snap.ariana",
           50.2,
           1,
-          325,
+          389,
           6.02,
           1,
-          0
-        ],
-        [
-          "UPPER ECHELON PRODUCTS",
-          "upperechelonproducts_",
-          50.2,
-          1,
-          0,
-          0,
-          36,
           0
         ]
       ],
@@ -294,8 +294,8 @@
           "oh.snap.ariana",
           50.2,
           1,
-          325,
-          7,
+          389,
+          9,
           "https://tiktok.com/@oh.snap.ariana/video/7723288915108433182"
         ],
         [
@@ -305,7 +305,7 @@
           "tammybrazil29",
           47.44,
           1,
-          309,
+          320,
           2,
           "https://tiktok.com/@tammybrazil29/video/7722370507810606350"
         ],
@@ -316,7 +316,7 @@
           "miranda_2566",
           22.6,
           1,
-          345,
+          352,
           2,
           "https://tiktok.com/@miranda_2566/video/7722695249155476749"
         ],
@@ -327,9 +327,20 @@
           "aracanenguez",
           22.6,
           1,
-          515,
-          6,
+          556,
+          7,
           "https://tiktok.com/@aracanenguez/video/7723379819303554334"
+        ],
+        [
+          "7723631267895463198",
+          "It\u2019s like cuddling with a fluffy cloud \u2728\ud83e\udd0d\u2601\ufe0f #plushblanket #cozytiktok #fauxfur ",
+          "lillasfavorites",
+          "lillasfavorites",
+          22.6,
+          1,
+          150,
+          0,
+          "https://tiktok.com/@lillasfavorites/video/7723631267895463198"
         ],
         [
           "7717781659776470285",
@@ -371,7 +382,7 @@
           "upperechelonproducts_",
           0,
           0,
-          274,
+          280,
           0,
           "https://tiktok.com/@upperechelonproducts_/video/7720676378303122702"
         ],
@@ -382,20 +393,9 @@
           "upperechelonproducts_",
           0,
           0,
-          254,
+          259,
           1,
           "https://tiktok.com/@upperechelonproducts_/video/7720676592216788238"
-        ],
-        [
-          "7720676862959127821",
-          "\"HOME OFFICE BACK PAIN? \ud83d\ude29 \u2192 NO MORE! \u2705 \ud83d\udcbb\u2728\" Drop the Everlasting Comfort Memory Foam Seat Cushion on ",
-          "upperechelonproducts_",
-          "upperechelonproducts_",
-          0,
-          0,
-          3,
-          0,
-          "https://tiktok.com/@upperechelonproducts_/video/7720676862959127821"
         ]
       ]
     },
@@ -410,16 +410,16 @@
         "gmvDelta": "+61.8% vs prior period",
         "down": false,
         "adRevenue": 12323.869999999999,
-        "adSpend": 7862.740000000001,
-        "roas": 1.5674,
+        "adSpend": 7915.830000000001,
+        "roas": 1.5569,
         "m": {
           "Orders": 357,
           "Units sold": 384.0,
-          "Affiliate GMV": 7450.64,
-          "Commission": 902.42,
-          "Videos posted": 888,
-          "Creators posting": 460,
-          "Video views": 680898,
+          "Affiliate GMV": 7751.08,
+          "Commission": 937.03,
+          "Videos posted": 907,
+          "Creators posting": 474,
+          "Video views": 719428,
           "LIVE GMV": 70.04,
           "DMs sent": 495,
           "Sample requests": 578,
@@ -429,11 +429,11 @@
         "deltas": {
           "Orders": 64.52,
           "Units sold": 66.96,
-          "Affiliate GMV": 150.7,
-          "Commission": 134.6,
-          "Videos posted": 281.12,
-          "Creators posting": 256.59,
-          "Video views": 231.66,
+          "Affiliate GMV": 160.81,
+          "Commission": 143.6,
+          "Videos posted": 289.27,
+          "Creators posting": 267.44,
+          "Video views": 250.43,
           "LIVE GMV": -55.83,
           "DMs sent": -22.29,
           "Sample requests": -38.84,
@@ -459,7 +459,7 @@
           "Samples approved": 56,
           "Samples shipped": 189.0,
           "Samples delivered": 356,
-          "Creators with sales": 60
+          "Creators with sales": 64
         },
         "daily": [
           [
@@ -608,20 +608,20 @@
         [
           "Christian Johnson",
           "christianjohnson2022",
-          2037.94,
-          61,
-          37038,
-          191.81,
+          2105.74,
+          64,
+          39193,
+          199.34,
           0,
           0
         ],
         [
           "Gabbie Egan",
           "bbyegan_",
-          1406.81,
-          51,
-          111748,
-          155.38,
+          1523.52,
+          56,
+          115621,
+          167.93,
           1,
           0
         ],
@@ -630,9 +630,19 @@
           "aanaundercover",
           313.89,
           8,
-          4640,
+          5071,
           44.65,
           0,
+          0
+        ],
+        [
+          "jordan",
+          "jordan.kelly13",
+          281.39,
+          11,
+          13180,
+          34.27,
+          1,
           0
         ],
         [
@@ -640,19 +650,9 @@
           "muscle_dad",
           244.89,
           5,
-          172305,
+          185077,
           37.5,
           0,
-          0
-        ],
-        [
-          "jordan",
-          "jordan.kelly13",
-          236.19,
-          9,
-          12410,
-          29.25,
-          1,
           0
         ],
         [
@@ -660,7 +660,7 @@
           "sylviaapproved",
           176.99,
           5,
-          4569,
+          5043,
           28.43,
           0,
           0
@@ -670,7 +670,7 @@
           "seashelltides",
           169.98,
           2,
-          362,
+          372,
           18.0,
           0,
           0
@@ -690,7 +690,7 @@
           "everydaykaymarie",
           94.61,
           1,
-          1339,
+          1395,
           12.64,
           1,
           0
@@ -700,7 +700,7 @@
           "juliacvlogs",
           94.41,
           2,
-          527,
+          532,
           18.9,
           0,
           0
@@ -712,10 +712,10 @@
           "For the price you seriously cannot get a better blanket \ud83d\ude0d it feels like an actual cloud \u2601\ufe0f #cloudfur",
           "bbyegan_",
           "bbyegan_",
-          1523.52,
-          61,
-          111748,
-          5536,
+          1546.12,
+          62,
+          115621,
+          5655,
           "https://tiktok.com/@bbyegan_/video/7720830830653754655"
         ],
         [
@@ -725,8 +725,8 @@
           "jordan.kelly13",
           281.39,
           12,
-          12410,
-          62,
+          13180,
+          68,
           "https://tiktok.com/@jordan.kelly13/video/7720424258479967519"
         ],
         [
@@ -736,7 +736,7 @@
           "buffy_thegymslayer",
           91.1,
           2,
-          5794,
+          6381,
           2,
           "https://tiktok.com/@buffy_thegymslayer/video/7720405921859489055"
         ],
@@ -747,7 +747,7 @@
           "kristynicole.styledit",
           90.04,
           3,
-          1733,
+          1867,
           2,
           "https://tiktok.com/@kristynicole.styledit/video/7719485608632077598"
         ],
@@ -758,7 +758,7 @@
           "aricandchristy",
           78.53,
           3,
-          1203,
+          1262,
           10,
           "https://tiktok.com/@aricandchristy/video/7721214692193996045"
         ],
@@ -769,7 +769,7 @@
           "lifeoflala55",
           56.24,
           2,
-          171,
+          172,
           2,
           "https://tiktok.com/@lifeoflala55/video/7719955161812045070"
         ],
@@ -780,7 +780,7 @@
           "upperechelonproducts_",
           50.2,
           1,
-          12,
+          16,
           0,
           "https://tiktok.com/@upperechelonproducts_/video/7717789519482834189"
         ],
@@ -802,8 +802,8 @@
           "oh.snap.ariana",
           50.2,
           1,
-          325,
-          7,
+          389,
+          9,
           "https://tiktok.com/@oh.snap.ariana/video/7723288915108433182"
         ],
         [
@@ -813,7 +813,7 @@
           "kappleberry",
           47.44,
           1,
-          115,
+          116,
           5,
           "https://tiktok.com/@kappleberry/video/7720437821164522765"
         ]
@@ -830,16 +830,16 @@
         "gmvDelta": "+147.9% vs prior period",
         "down": false,
         "adRevenue": 15013.63,
-        "adSpend": 10444.02,
-        "roas": 1.4375,
+        "adSpend": 10497.11,
+        "roas": 1.4303,
         "m": {
           "Orders": 617,
           "Units sold": 661.0,
-          "Affiliate GMV": 11015.44,
-          "Commission": 1362.15,
-          "Videos posted": 1212,
-          "Creators posting": 573,
-          "Video views": 954426,
+          "Affiliate GMV": 11315.88,
+          "Commission": 1396.76,
+          "Videos posted": 1231,
+          "Creators posting": 587,
+          "Video views": 992956,
           "LIVE GMV": 228.62,
           "DMs sent": 1141,
           "Sample requests": 1528,
@@ -849,11 +849,11 @@
         "deltas": {
           "Orders": 97.76,
           "Units sold": 95.56,
-          "Affiliate GMV": 105.3,
-          "Commission": 84.27,
-          "Videos posted": 177.98,
-          "Creators posting": 416.22,
-          "Video views": 7.08,
+          "Affiliate GMV": 110.9,
+          "Commission": 88.96,
+          "Videos posted": 182.34,
+          "Creators posting": 428.83,
+          "Video views": 11.4,
           "LIVE GMV": 237.05,
           "DMs sent": 14.9,
           "Sample requests": 217.67,
@@ -879,7 +879,7 @@
           "Samples approved": 598,
           "Samples shipped": 598.0,
           "Samples delivered": 597,
-          "Creators with sales": 82
+          "Creators with sales": 85
         },
         "daily": [
           [
@@ -1188,20 +1188,20 @@
         [
           "Christian Johnson",
           "christianjohnson2022",
-          2178.32,
-          66,
-          42640,
-          206.87,
+          2246.12,
+          69,
+          44795,
+          214.4,
           0,
           0
         ],
         [
           "Gabbie Egan",
           "bbyegan_",
-          1406.81,
-          51,
-          111748,
-          155.38,
+          1523.52,
+          56,
+          115621,
+          167.93,
           1,
           0
         ],
@@ -1210,7 +1210,7 @@
           "sylviaapproved",
           996.77,
           40,
-          42841,
+          43315,
           136.48,
           4,
           0
@@ -1220,7 +1220,7 @@
           "muscle_dad",
           458.3,
           9,
-          258851,
+          271623,
           69.75,
           0,
           0
@@ -1230,7 +1230,7 @@
           "lolaslife365",
           396.14,
           14,
-          3466,
+          3532,
           42.0,
           0,
           0
@@ -1240,7 +1240,7 @@
           "np.shelleyfinds",
           381.3,
           6,
-          725,
+          737,
           58.94,
           3,
           12
@@ -1250,9 +1250,19 @@
           "aanaundercover",
           313.89,
           8,
-          8603,
+          9034,
           44.65,
           3,
+          0
+        ],
+        [
+          "jordan",
+          "jordan.kelly13",
+          281.39,
+          11,
+          13180,
+          34.27,
+          1,
           0
         ],
         [
@@ -1260,19 +1270,9 @@
           "seashelltides",
           238.83,
           3,
-          742,
+          752,
           27.0,
           0,
-          0
-        ],
-        [
-          "jordan",
-          "jordan.kelly13",
-          236.19,
-          9,
-          12410,
-          29.25,
-          1,
           0
         ],
         [
@@ -1280,7 +1280,7 @@
           "ivf.momtok",
           198.27,
           12,
-          6113,
+          6307,
           24.0,
           0,
           0
@@ -1292,10 +1292,10 @@
           "For the price you seriously cannot get a better blanket \ud83d\ude0d it feels like an actual cloud \u2601\ufe0f #cloudfur",
           "bbyegan_",
           "bbyegan_",
-          1523.52,
-          61,
-          111748,
-          5536,
+          1546.12,
+          62,
+          115621,
+          5655,
           "https://tiktok.com/@bbyegan_/video/7720830830653754655"
         ],
         [
@@ -1303,9 +1303,9 @@
           "I always overthink what to get, and this faux fur blanket feels like such a cozy little surprise. It",
           "aanaundercover",
           "aanaundercover",
-          291.29,
-          7,
-          6396,
+          338.44,
+          8,
+          6804,
           12,
           "https://tiktok.com/@aanaundercover/video/7717499449005657357"
         ],
@@ -1316,8 +1316,8 @@
           "jordan.kelly13",
           281.39,
           12,
-          12410,
-          62,
+          13180,
+          68,
           "https://tiktok.com/@jordan.kelly13/video/7720424258479967519"
         ],
         [
@@ -1338,7 +1338,7 @@
           "np.shelleyfinds",
           116.8,
           3,
-          143,
+          150,
           8,
           "https://tiktok.com/@np.shelleyfinds/video/7718555221424721183"
         ],
@@ -1349,7 +1349,7 @@
           "np.shelleyfinds",
           105.92,
           3,
-          581,
+          586,
           10,
           "https://tiktok.com/@np.shelleyfinds/video/7718741584916892959"
         ],
@@ -1360,7 +1360,7 @@
           "everydaykaymarie",
           94.61,
           2,
-          1446,
+          1479,
           6,
           "https://tiktok.com/@everydaykaymarie/video/7717411029222755614"
         ],
@@ -1371,7 +1371,7 @@
           "buffy_thegymslayer",
           91.1,
           2,
-          5794,
+          6381,
           2,
           "https://tiktok.com/@buffy_thegymslayer/video/7720405921859489055"
         ],
@@ -1382,7 +1382,7 @@
           "little.bit.lex",
           90.28,
           4,
-          674,
+          685,
           10,
           "https://tiktok.com/@little.bit.lex/video/7718695242521677086"
         ],
@@ -1393,7 +1393,7 @@
           "kristynicole.styledit",
           90.04,
           3,
-          1733,
+          1867,
           2,
           "https://tiktok.com/@kristynicole.styledit/video/7719485608632077598"
         ]
@@ -1410,16 +1410,16 @@
         "gmvDelta": "-49.8% vs prior period",
         "down": true,
         "adRevenue": 19344.32,
-        "adSpend": 13142.419999999998,
-        "roas": 1.4719,
+        "adSpend": 13195.509999999998,
+        "roas": 1.466,
         "m": {
           "Orders": 929,
           "Units sold": 999.0,
-          "Affiliate GMV": 16380.99,
-          "Commission": 2101.35,
-          "Videos posted": 1648,
-          "Creators posting": 659,
-          "Video views": 1845766,
+          "Affiliate GMV": 16681.43,
+          "Commission": 2135.96,
+          "Videos posted": 1667,
+          "Creators posting": 673,
+          "Video views": 1884296,
           "LIVE GMV": 296.45,
           "DMs sent": 2134,
           "Sample requests": 2009,
@@ -1429,12 +1429,12 @@
         "deltas": {
           "Orders": -55.99,
           "Units sold": -56.01,
-          "Affiliate GMV": -64.8,
-          "Commission": -77.49,
-          "Videos posted": 42.31,
-          "Creators posting": 83.06,
-          "Video views": -45.73,
-          "LIVE GMV": -98.22,
+          "Affiliate GMV": -64.16,
+          "Commission": -77.12,
+          "Videos posted": 43.96,
+          "Creators posting": 86.94,
+          "Video views": -44.6,
+          "LIVE GMV": -98.19,
           "DMs sent": -96.73,
           "Sample requests": 76.54,
           "Samples approved": 166.11,
@@ -1459,7 +1459,7 @@
           "Samples approved": 636,
           "Samples shipped": 635.0,
           "Samples delivered": 633,
-          "Creators with sales": 115
+          "Creators with sales": 118
         },
         "daily": [
           [
@@ -2070,7 +2070,7 @@
           "sylviaapproved",
           3186.09,
           141,
-          165976,
+          166450,
           467.71,
           66,
           0
@@ -2078,20 +2078,20 @@
         [
           "Christian Johnson",
           "christianjohnson2022",
-          2178.32,
-          66,
-          45380,
-          206.87,
+          2246.12,
+          69,
+          47535,
+          214.4,
           3,
           0
         ],
         [
           "Gabbie Egan",
           "bbyegan_",
-          1406.81,
-          51,
-          111748,
-          155.38,
+          1523.52,
+          56,
+          115621,
+          167.93,
           1,
           0
         ],
@@ -2100,7 +2100,7 @@
           "muscle_dad",
           608.27,
           12,
-          759883,
+          772655,
           92.25,
           1,
           0
@@ -2110,7 +2110,7 @@
           "boldvideos7",
           514.64,
           25,
-          53561,
+          53644,
           74.86,
           0,
           1
@@ -2120,7 +2120,7 @@
           "lolaslife365",
           447.79,
           16,
-          4129,
+          4195,
           48.0,
           0,
           0
@@ -2130,7 +2130,7 @@
           "seashelltides",
           418.81,
           5,
-          979,
+          989,
           45.0,
           0,
           0
@@ -2140,7 +2140,7 @@
           "np.shelleyfinds",
           381.3,
           6,
-          725,
+          737,
           58.94,
           3,
           12
@@ -2150,7 +2150,7 @@
           "ivf.momtok",
           346.1,
           20,
-          9832,
+          10026,
           43.0,
           0,
           0
@@ -2160,7 +2160,7 @@
           "buckeyeupnorth",
           334.03,
           4,
-          1542,
+          1559,
           36.0,
           0,
           0
@@ -2172,10 +2172,10 @@
           "If you have a cozy girl in your life this is the perfect gift. @UPPER ECHELON PRODUCTS #TikTokShopBl",
           "christianjohnson2022",
           "christianjohnson2022",
-          2246.12,
-          78,
-          40654,
-          122,
+          2318.26,
+          80,
+          42792,
+          127,
           "https://tiktok.com/@christianjohnson2022/video/7706213352762051871"
         ],
         [
@@ -2183,10 +2183,10 @@
           "For the price you seriously cannot get a better blanket \ud83d\ude0d it feels like an actual cloud \u2601\ufe0f #cloudfur",
           "bbyegan_",
           "bbyegan_",
-          1523.52,
-          61,
-          111748,
-          5536,
+          1546.12,
+          62,
+          115621,
+          5655,
           "https://tiktok.com/@bbyegan_/video/7720830830653754655"
         ],
         [
@@ -2194,9 +2194,9 @@
           "I always overthink what to get, and this faux fur blanket feels like such a cozy little surprise. It",
           "aanaundercover",
           "aanaundercover",
-          291.29,
-          7,
-          6396,
+          338.44,
+          8,
+          6804,
           12,
           "https://tiktok.com/@aanaundercover/video/7717499449005657357"
         ],
@@ -2207,8 +2207,8 @@
           "jordan.kelly13",
           281.39,
           12,
-          12410,
-          62,
+          13180,
+          68,
           "https://tiktok.com/@jordan.kelly13/video/7720424258479967519"
         ],
         [
@@ -2229,7 +2229,7 @@
           "np.shelleyfinds",
           116.8,
           3,
-          143,
+          150,
           8,
           "https://tiktok.com/@np.shelleyfinds/video/7718555221424721183"
         ],
@@ -2240,7 +2240,7 @@
           "np.shelleyfinds",
           105.92,
           3,
-          581,
+          586,
           10,
           "https://tiktok.com/@np.shelleyfinds/video/7718741584916892959"
         ],
@@ -2251,7 +2251,7 @@
           "everydaykaymarie",
           94.61,
           2,
-          1446,
+          1479,
           6,
           "https://tiktok.com/@everydaykaymarie/video/7717411029222755614"
         ],
@@ -2262,7 +2262,7 @@
           "helinaye4",
           91.97,
           3,
-          536,
+          537,
           27,
           "https://tiktok.com/@helinaye4/video/7704320208403451149"
         ],
@@ -2273,7 +2273,7 @@
           "buffy_thegymslayer",
           91.1,
           2,
-          5794,
+          6381,
           2,
           "https://tiktok.com/@buffy_thegymslayer/video/7720405921859489055"
         ]
@@ -2290,16 +2290,16 @@
         "gmvDelta": "-71.7% vs prior period",
         "down": true,
         "adRevenue": 34792.560000000005,
-        "adSpend": 23902.7,
-        "roas": 1.4556,
+        "adSpend": 23955.79,
+        "roas": 1.4524,
         "m": {
           "Orders": 1893,
           "Units sold": 2036.0,
-          "Affiliate GMV": 35221.95,
-          "Commission": 5756.56,
-          "Videos posted": 2481,
-          "Creators posting": 850,
-          "Video views": 3456159,
+          "Affiliate GMV": 35522.39,
+          "Commission": 5791.17,
+          "Videos posted": 2500,
+          "Creators posting": 864,
+          "Video views": 3494689,
           "LIVE GMV": 6850.3,
           "DMs sent": 8307,
           "Sample requests": 2522,
@@ -2309,12 +2309,12 @@
         "deltas": {
           "Orders": -74.51,
           "Units sold": -75.73,
-          "Affiliate GMV": -78.3,
-          "Commission": -84.9,
-          "Videos posted": 31.76,
-          "Creators posting": 6.12,
-          "Video views": -74.14,
-          "LIVE GMV": -84.33,
+          "Affiliate GMV": -78.11,
+          "Commission": -84.81,
+          "Videos posted": 32.77,
+          "Creators posting": 7.87,
+          "Video views": -73.85,
+          "LIVE GMV": -83.93,
           "DMs sent": -93.72,
           "Sample requests": 14.38,
           "Samples approved": 12.24,
@@ -2339,7 +2339,7 @@
           "Samples approved": 807,
           "Samples shipped": 819.0,
           "Samples delivered": 817,
-          "Creators with sales": 178
+          "Creators with sales": 181
         },
         "daily": [
           [
@@ -3250,7 +3250,7 @@
           "sylviaapproved",
           8863.85,
           434,
-          695801,
+          696275,
           1753.11,
           111,
           0
@@ -3268,10 +3268,10 @@
         [
           "Christian Johnson",
           "christianjohnson2022",
-          2277.81,
-          68,
-          51963,
-          228.47,
+          2345.61,
+          71,
+          54118,
+          236.0,
           7,
           0
         ],
@@ -3280,7 +3280,7 @@
           "muscle_dad",
           2088.67,
           46,
-          1018999,
+          1031771,
           397.0,
           2,
           0
@@ -3288,10 +3288,10 @@
         [
           "Gabbie Egan",
           "bbyegan_",
-          1406.81,
-          51,
-          111748,
-          155.38,
+          1523.52,
+          56,
+          115621,
+          167.93,
           1,
           0
         ],
@@ -3310,7 +3310,7 @@
           "jaterao92",
           979.97,
           23,
-          30937,
+          30994,
           195.1,
           0,
           0
@@ -3320,7 +3320,7 @@
           "keniaher.77",
           730.27,
           31,
-          36773,
+          36814,
           113.54,
           1,
           0
@@ -3330,7 +3330,7 @@
           "courtney_gonzales19",
           687.05,
           36,
-          64368,
+          64488,
           134.25,
           83,
           0
@@ -3352,10 +3352,10 @@
           "If you have a cozy girl in your life this is the perfect gift. @UPPER ECHELON PRODUCTS #TikTokShopBl",
           "christianjohnson2022",
           "christianjohnson2022",
-          2246.12,
-          78,
-          40654,
-          122,
+          2318.26,
+          80,
+          42792,
+          127,
           "https://tiktok.com/@christianjohnson2022/video/7706213352762051871"
         ],
         [
@@ -3363,10 +3363,10 @@
           "For the price you seriously cannot get a better blanket \ud83d\ude0d it feels like an actual cloud \u2601\ufe0f #cloudfur",
           "bbyegan_",
           "bbyegan_",
-          1523.52,
-          61,
-          111748,
-          5536,
+          1546.12,
+          62,
+          115621,
+          5655,
           "https://tiktok.com/@bbyegan_/video/7720830830653754655"
         ],
         [
@@ -3381,6 +3381,17 @@
           "https://tiktok.com/@boldvideos7/video/7697010109947350302"
         ],
         [
+          "7717499449005657357",
+          "I always overthink what to get, and this faux fur blanket feels like such a cozy little surprise. It",
+          "aanaundercover",
+          "aanaundercover",
+          338.44,
+          8,
+          6804,
+          12,
+          "https://tiktok.com/@aanaundercover/video/7717499449005657357"
+        ],
+        [
           "7694099956629507359",
           "Your kids will actually want this umbrella #umbrella #automaticumbrella #windproofumbrella #rainysea",
           "mrhotpicks",
@@ -3392,25 +3403,14 @@
           "https://tiktok.com/@mrhotpicks/video/7694099956629507359"
         ],
         [
-          "7717499449005657357",
-          "I always overthink what to get, and this faux fur blanket feels like such a cozy little surprise. It",
-          "aanaundercover",
-          "aanaundercover",
-          291.29,
-          7,
-          6396,
-          12,
-          "https://tiktok.com/@aanaundercover/video/7717499449005657357"
-        ],
-        [
           "7720424258479967519",
           "a blanket that\u2019s actaully affordable and SO SOFT\u203c\ufe0f\u2728#blanket #puffyblanket #cloud #soft #cozy ",
           "jordan.kelly13",
           "jordan.kelly13",
           281.39,
           12,
-          12410,
-          62,
+          13180,
+          68,
           "https://tiktok.com/@jordan.kelly13/video/7720424258479967519"
         ],
         [
@@ -3453,7 +3453,7 @@
           "np.shelleyfinds",
           116.8,
           3,
-          143,
+          150,
           8,
           "https://tiktok.com/@np.shelleyfinds/video/7718555221424721183"
         ]
