@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T07:20:00+00:00",
+  "updated_at": "2026-12-30T07:22:00+00:00",
   "items": [
     {
       "metric": "LIVE GMV",
@@ -16,8 +16,8 @@
       "prior": 349.0,
       "pct": -98.0,
       "direction": "down",
-      "effect": "With almost no samples reaching creators this week, seeded content should fall again in 2 to 4 weeks.",
-      "action": "Clear the 139 requests in To Review in daily batches and ship approved samples within 48 hours."
+      "effect": "With only 7 samples delivered and 5 shipped this week, seeded creator content should stay depressed for 2 to 3 weeks.",
+      "action": "Clear the 122 requests in To Review in daily batches and ship approved samples within 48 hours."
     },
     {
       "metric": "Samples shipped",
@@ -25,8 +25,8 @@
       "prior": 184.0,
       "pct": -97.3,
       "direction": "down",
-      "effect": "Shipping has fallen three weeks in a row (379, 184, 5), leaving the content pipeline with no input behind it.",
-      "action": "Assign the sample queue to a named owner daily and report shipped count against requests approved."
+      "effect": "Shipping fell for a third week in a row (379, 184, 5) and posting creators already dropped from 346 to 175.",
+      "action": "Assign the sample queue to a named owner daily and report shipped count against approvals."
     },
     {
       "metric": "Sample requests",
@@ -34,26 +34,26 @@
       "prior": 379.0,
       "pct": -47.5,
       "direction": "down",
-      "effect": "Requests declined for a third week while 129 of 300 requests expired and 139 sit in To Review, so inbound interest is being lost to response time.",
-      "action": "Apply a 48-hour decision rule to the To Review queue and stop letting requests reach expiry unanswered."
-    },
-    {
-      "metric": "Cloudfur GMV Max ROAS",
-      "current": 1.346,
-      "prior": 1.993,
-      "pct": -32.5,
-      "direction": "down",
-      "effect": "The campaign carries 98.6% of GMV Max revenue and 72.7% of shop GMV, and its fall under the 2.0 target pulled blended ROAS to 0.97 and net to -$1,215.75.",
-      "action": "Hold spend growth on this campaign until ROAS is back above its 2.0 target."
+      "effect": "Requests declined for a third week (742, 379, 199) while 146 of 300 requests expired and 122 sit in To Review.",
+      "action": "Apply a 48-hour decision rule to the To Review queue so inbound interest stops expiring unanswered."
     },
     {
       "metric": "Holiday Haul_Elevate GMV Max ROAS",
       "current": 0.237,
-      "prior": 0.524,
-      "pct": -54.8,
+      "prior": 0.402,
+      "pct": -41.0,
       "direction": "down",
-      "effect": "The campaign spent $290.99 to return $68.99 on 1 order, far under its 3.0 target.",
+      "effect": "The enabled campaign spent $290.99 to return $68.99 on 1 order against a 3.0 ROAS target.",
       "action": "Pause the campaign and reallocate budget only to campaigns holding ROAS above target."
+    },
+    {
+      "metric": "Sample approvals",
+      "current": 2.0,
+      "prior": 54.0,
+      "pct": -96.3,
+      "direction": "down",
+      "effect": "The funnel is bottlenecked at approval, with 122 requests unreviewed and 0 ready to ship, 0 shipped and 0 posted.",
+      "action": "Work the To Review queue down below 40 items within 48 hours and expire stale requests."
     }
   ]
 }
