@@ -1,8 +1,8 @@
 {
- "generated_on": "2026-12-29T07:02:57Z",
+ "generated_on": "2026-12-30T07:02:31Z",
  "window": "2026-12-21 to 2026-12-27",
  "source": "Google Sheets 1XozV2gPcRuSCECMa7FIF9ELmOH4icawplxL-FFH3dcI tab 'Break-even by Product'",
- "assumptions_generated_on": "2026-12-29T07:02:50Z",
+ "assumptions_generated_on": "2026-12-30T07:02:26Z",
  "assumptions": {
   "watch_band_pct": 15.0,
   "min_ad_spend": 200.0,
@@ -125,16 +125,16 @@
    },
    "unmapped_skus": [
     {
-     "sku_id": "1732777295697252571",
-     "name": "Saddle Sun",
-     "units": 7,
+     "sku_id": "1732777321793818843",
+     "name": "Starlight",
+     "units": 28,
      "price": 69.0,
      "why": "no cost row in the cost model"
     },
     {
-     "sku_id": "1732777321793818843",
-     "name": "Starlight",
-     "units": 28,
+     "sku_id": "1732777295697252571",
+     "name": "Saddle Sun",
+     "units": 7,
      "price": 69.0,
      "why": "no cost row in the cost model"
     },
@@ -146,24 +146,24 @@
      "why": "no cost row in the cost model"
     },
     {
-     "sku_id": "1732777295697121499",
-     "name": "Canyon Blue",
-     "units": 28,
-     "price": 69.0,
-     "why": "no cost row in the cost model"
-    },
-    {
      "sku_id": "1732777295697055963",
      "name": "Moon Dust",
      "units": 25,
      "price": 69.0,
      "why": "no cost row in the cost model"
+    },
+    {
+     "sku_id": "1732777295697121499",
+     "name": "Canyon Blue",
+     "units": 28,
+     "price": 69.0,
+     "why": "no cost row in the cost model"
     }
    ],
    "spend": 3643.93,
-   "revenue": 4903.02,
-   "orders": 95,
-   "roi": 1.346,
+   "revenue": 4953.22,
+   "orders": 96,
+   "roi": 1.359,
    "roas_target": 2.0,
    "be_roas": null,
    "pause_below_roas": null,
@@ -189,51 +189,51 @@
    "sku_coverage": {
     "skus_total": 5,
     "skus_mapped": 0,
-    "units_total": 63,
+    "units_total": 86,
     "units_covered": 0,
     "pct_units_covered": 0.0
    },
    "unmapped_skus": [
     {
-     "sku_id": "1732777295697252571",
-     "name": "Saddle Sun",
-     "units": 7,
+     "sku_id": "1732777321793818843",
+     "name": "Starlight",
+     "units": 30,
      "price": 69.0,
      "why": "no cost row in the cost model"
     },
     {
-     "sku_id": "1732777321793818843",
-     "name": "Starlight",
-     "units": 21,
+     "sku_id": "1732777295697252571",
+     "name": "Saddle Sun",
+     "units": 9,
      "price": 69.0,
      "why": "no cost row in the cost model"
     },
     {
      "sku_id": "1732777295697187035",
      "name": "Mesa Rose",
-     "units": 10,
-     "price": 69.0,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732777295697121499",
-     "name": "Canyon Blue",
-     "units": 16,
+     "units": 13,
      "price": 69.0,
      "why": "no cost row in the cost model"
     },
     {
      "sku_id": "1732777295697055963",
      "name": "Moon Dust",
-     "units": 9,
+     "units": 12,
+     "price": 69.0,
+     "why": "no cost row in the cost model"
+    },
+    {
+     "sku_id": "1732777295697121499",
+     "name": "Canyon Blue",
+     "units": 22,
      "price": 69.0,
      "why": "no cost row in the cost model"
     }
    ],
-   "spend": 2545.96,
-   "revenue": 3277.62,
-   "orders": 64,
-   "roi": 1.287,
+   "spend": 3093.54,
+   "revenue": 4361.34,
+   "orders": 85,
+   "roi": 1.41,
    "roas_target": 2.0,
    "be_roas": null,
    "pause_below_roas": null,
@@ -245,7 +245,7 @@
    "target_is_below_break_even": null
   }
  ],
- "live_window": "2026-12-23 to 2026-12-29",
+ "live_window": "2026-12-24 to 2026-12-30",
  "products": [
   {
    "product": "Screen Door",
@@ -360,8 +360,8 @@
    "gmv": 2776.6,
    "units": 98,
    "ads_spend": 3643.93,
-   "ads_revenue": 4903.02,
-   "units_ad": 95,
+   "ads_revenue": 4953.22,
+   "units_ad": 96,
    "cm3": null,
    "cm3_per_unit": null,
    "margin_ad_pct": null,
@@ -402,7 +402,7 @@
   "live_campaigns_judged": 1,
   "live_pause": 0,
   "live_cm3_after_ads_total": 0,
-  "live_spend_total": 2545.96
+  "live_spend_total": 3093.54
  },
  "privacy_note": "Per-product COGS, MCF and storage are withheld from this file: it is published on a public URL. The full cost stack stays in breakeven_flags_full.json."
 }

@@ -1,7 +1,7 @@
 {
   "_provenance": {
     "source": "Cruva REST API /shop/stats, /ads/campaigns, /timeseries/products, /shop/skus",
-    "pulled_on": "2026-12-29",
+    "pulled_on": "2026-12-30",
     "note": "Operational P&L view. COGS is not populated in Cruva, so no gross-profit line is computed; the net line excludes COGS."
   },
   "cogs": {
@@ -18,7 +18,7 @@
         "video_gmv": 2959.64,
         "live_gmv": 0,
         "shop_tab_gmv": 1255.85,
-        "gmv_max_revenue": 4972.01,
+        "gmv_max_revenue": 5022.21,
         "subscription_revenue": 0
       },
       "spend": {
@@ -30,7 +30,7 @@
       "net_after_ads_commissions_refunds": -1215.75,
       "ratios": {
         "blended_roas": 0.9704,
-        "gmv_max_roas": 1.2636,
+        "gmv_max_roas": 1.2763,
         "commission_rate_pct": 12.06,
         "refund_rate_pct": 18.95,
         "aov": 31.56,
@@ -419,7 +419,7 @@
         "video_gmv": 7197.3,
         "live_gmv": 70.04,
         "shop_tab_gmv": 4838.29,
-        "gmv_max_revenue": 12323.869999999999,
+        "gmv_max_revenue": 12374.07,
         "subscription_revenue": 0
       },
       "spend": {
@@ -431,7 +431,7 @@
       "net_after_ads_commissions_refunds": 1756.69,
       "ratios": {
         "blended_roas": 1.4863,
-        "gmv_max_roas": 1.5569,
+        "gmv_max_roas": 1.5632,
         "commission_rate_pct": 12.09,
         "refund_rate_pct": 9.82,
         "aov": 32.96,
@@ -820,7 +820,7 @@
         "video_gmv": 10331.9,
         "live_gmv": 228.62,
         "shop_tab_gmv": 10404.46,
-        "gmv_max_revenue": 15013.63,
+        "gmv_max_revenue": 15063.83,
         "subscription_revenue": 0
       },
       "spend": {
@@ -832,7 +832,7 @@
       "net_after_ads_commissions_refunds": 6562.04,
       "ratios": {
         "blended_roas": 1.9085,
-        "gmv_max_roas": 1.4303,
+        "gmv_max_roas": 1.435,
         "commission_rate_pct": 12.34,
         "refund_rate_pct": 7.88,
         "aov": 32.47,
@@ -1221,7 +1221,7 @@
         "video_gmv": 15302.86,
         "live_gmv": 296.45,
         "shop_tab_gmv": 13728.62,
-        "gmv_max_revenue": 19344.32,
+        "gmv_max_revenue": 19394.520000000004,
         "subscription_revenue": 0
       },
       "spend": {
@@ -1233,7 +1233,7 @@
       "net_after_ads_commissions_refunds": 10358.59,
       "ratios": {
         "blended_roas": 2.1306,
-        "gmv_max_roas": 1.466,
+        "gmv_max_roas": 1.4698,
         "commission_rate_pct": 12.8,
         "refund_rate_pct": 8.62,
         "aov": 30.26,
@@ -1633,7 +1633,7 @@
         "video_gmv": 28122.98,
         "live_gmv": 6850.3,
         "shop_tab_gmv": 19483.76,
-        "gmv_max_revenue": 34792.560000000005,
+        "gmv_max_revenue": 34842.76,
         "subscription_revenue": 0
       },
       "spend": {
@@ -1645,7 +1645,7 @@
       "net_after_ads_commissions_refunds": 16379.04,
       "ratios": {
         "blended_roas": 2.1631,
-        "gmv_max_roas": 1.4524,
+        "gmv_max_roas": 1.4545,
         "commission_rate_pct": 16.3,
         "refund_rate_pct": 10.99,
         "aov": 27.37,
