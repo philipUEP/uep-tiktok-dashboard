@@ -1,8 +1,8 @@
 {
- "generated_on": "2026-12-30T07:02:31Z",
+ "generated_on": "2026-12-31T07:02:40Z",
  "window": "2026-12-21 to 2026-12-27",
  "source": "Google Sheets 1XozV2gPcRuSCECMa7FIF9ELmOH4icawplxL-FFH3dcI tab 'Break-even by Product'",
- "assumptions_generated_on": "2026-12-30T07:02:26Z",
+ "assumptions_generated_on": "2026-12-31T07:02:35Z",
  "assumptions": {
   "watch_band_pct": 15.0,
   "min_ad_spend": 200.0,
@@ -139,16 +139,16 @@
      "why": "no cost row in the cost model"
     },
     {
-     "sku_id": "1732777295697187035",
-     "name": "Mesa Rose",
-     "units": 10,
+     "sku_id": "1732777295697055963",
+     "name": "Moon Dust",
+     "units": 25,
      "price": 69.0,
      "why": "no cost row in the cost model"
     },
     {
-     "sku_id": "1732777295697055963",
-     "name": "Moon Dust",
-     "units": 25,
+     "sku_id": "1732777295697187035",
+     "name": "Mesa Rose",
+     "units": 10,
      "price": 69.0,
      "why": "no cost row in the cost model"
     },
@@ -189,7 +189,7 @@
    "sku_coverage": {
     "skus_total": 5,
     "skus_mapped": 0,
-    "units_total": 86,
+    "units_total": 96,
     "units_covered": 0,
     "pct_units_covered": 0.0
    },
@@ -197,43 +197,43 @@
     {
      "sku_id": "1732777321793818843",
      "name": "Starlight",
-     "units": 30,
+     "units": 34,
      "price": 69.0,
      "why": "no cost row in the cost model"
     },
     {
      "sku_id": "1732777295697252571",
      "name": "Saddle Sun",
-     "units": 9,
-     "price": 69.0,
-     "why": "no cost row in the cost model"
-    },
-    {
-     "sku_id": "1732777295697187035",
-     "name": "Mesa Rose",
-     "units": 13,
+     "units": 10,
      "price": 69.0,
      "why": "no cost row in the cost model"
     },
     {
      "sku_id": "1732777295697055963",
      "name": "Moon Dust",
-     "units": 12,
+     "units": 17,
+     "price": 69.0,
+     "why": "no cost row in the cost model"
+    },
+    {
+     "sku_id": "1732777295697187035",
+     "name": "Mesa Rose",
+     "units": 15,
      "price": 69.0,
      "why": "no cost row in the cost model"
     },
     {
      "sku_id": "1732777295697121499",
      "name": "Canyon Blue",
-     "units": 22,
+     "units": 20,
      "price": 69.0,
      "why": "no cost row in the cost model"
     }
    ],
-   "spend": 3093.54,
-   "revenue": 4361.34,
-   "orders": 85,
-   "roi": 1.41,
+   "spend": 3522.5,
+   "revenue": 4869.84,
+   "orders": 95,
+   "roi": 1.382,
    "roas_target": 2.0,
    "be_roas": null,
    "pause_below_roas": null,
@@ -245,7 +245,7 @@
    "target_is_below_break_even": null
   }
  ],
- "live_window": "2026-12-24 to 2026-12-30",
+ "live_window": "2026-12-25 to 2026-12-31",
  "products": [
   {
    "product": "Screen Door",
@@ -402,7 +402,7 @@
   "live_campaigns_judged": 1,
   "live_pause": 0,
   "live_cm3_after_ads_total": 0,
-  "live_spend_total": 3093.54
+  "live_spend_total": 3522.5
  },
  "privacy_note": "Per-product COGS, MCF and storage are withheld from this file: it is published on a public URL. The full cost stack stays in breakeven_flags_full.json."
 }
