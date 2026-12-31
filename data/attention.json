@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T07:22:00+00:00",
+  "updated_at": "2026-12-31T07:20:00+00:00",
   "items": [
     {
       "metric": "LIVE GMV",
@@ -8,7 +8,7 @@
       "pct": -100.0,
       "direction": "down",
       "effect": "A third consecutive weekly decline leaves 146 streams and 233,216 views producing no shop revenue.",
-      "action": "Pin a product and an offer to the streams that already draw views, or pause the live program until one converts."
+      "action": "Pin a product and an offer to the streams that already draw views, or pause the live sample program until one format converts."
     },
     {
       "metric": "Samples delivered",
@@ -16,8 +16,8 @@
       "prior": 349.0,
       "pct": -98.0,
       "direction": "down",
-      "effect": "With only 7 samples delivered and 5 shipped this week, seeded creator content should stay depressed for 2 to 3 weeks.",
-      "action": "Clear the 122 requests in To Review in daily batches and ship approved samples within 48 hours."
+      "effect": "With 7 samples delivered and 5 shipped, seeded creator content should stay depressed for 2 to 3 weeks.",
+      "action": "Work the 113 requests sitting in To Review in daily batches and ship approved samples within 48 hours."
     },
     {
       "metric": "Samples shipped",
@@ -25,8 +25,8 @@
       "prior": 184.0,
       "pct": -97.3,
       "direction": "down",
-      "effect": "Shipping fell for a third week in a row (379, 184, 5) and posting creators already dropped from 346 to 175.",
-      "action": "Assign the sample queue to a named owner daily and report shipped count against approvals."
+      "effect": "Shipping fell for a third week (379, 184, 5) while 0 requests are Ready to Ship and 156 of 300 have expired.",
+      "action": "Assign the sample queue to a named daily owner and report shipped count against approvals."
     },
     {
       "metric": "Sample requests",
@@ -34,8 +34,17 @@
       "prior": 379.0,
       "pct": -47.5,
       "direction": "down",
-      "effect": "Requests declined for a third week (742, 379, 199) while 146 of 300 requests expired and 122 sit in To Review.",
+      "effect": "Requests declined for a third week (742, 379, 199) while 156 of 300 expired, so creator demand is lapsing unanswered.",
       "action": "Apply a 48-hour decision rule to the To Review queue so inbound interest stops expiring unanswered."
+    },
+    {
+      "metric": "Collab invites sent",
+      "current": 0.0,
+      "prior": 0.0,
+      "pct": 0.0,
+      "direction": "down",
+      "effect": "The collab invite channel sent 0 invites for a fourth consecutive week while replies fell 64.8% to 19.",
+      "action": "Test collab invites with a small batch of prior top sellers to open a second outreach channel beside DMs."
     },
     {
       "metric": "Holiday Haul_Elevate GMV Max ROAS",
@@ -44,16 +53,7 @@
       "pct": -41.0,
       "direction": "down",
       "effect": "The enabled campaign spent $290.99 to return $68.99 on 1 order against a 3.0 ROAS target.",
-      "action": "Pause the campaign and reallocate budget only to campaigns holding ROAS above target."
-    },
-    {
-      "metric": "Sample approvals",
-      "current": 2.0,
-      "prior": 54.0,
-      "pct": -96.3,
-      "direction": "down",
-      "effect": "The funnel is bottlenecked at approval, with 122 requests unreviewed and 0 ready to ship, 0 shipped and 0 posted.",
-      "action": "Work the To Review queue down below 40 items within 48 hours and expire stale requests."
+      "action": "Pause the campaign and hold budget only in campaigns running above a 1.3 ROAS."
     }
   ]
 }
