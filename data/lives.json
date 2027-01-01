@@ -1,19 +1,19 @@
 {
   "_provenance": {
     "source": "Cruva REST /affiliate/lives/list",
-    "pulled_on": "2026-12-31"
+    "pulled_on": "2027-01-01"
   },
   "periods": {
     "week": {
       "range": "2026-12-21 to 2026-12-27",
-      "total": 146,
-      "total_count": 146,
+      "total": 165,
+      "total_count": 165,
       "truncated": false,
       "totals": {
         "gmv": 0,
         "units": 0,
-        "views": 233216,
-        "streams": 146
+        "views": 287157,
+        "streams": 165
       },
       "lives": [
         {
@@ -320,14 +320,14 @@
     },
     "14d": {
       "range": "2026-12-14 to 2026-12-27",
-      "total": 365,
-      "total_count": 365,
+      "total": 384,
+      "total_count": 384,
       "truncated": false,
       "totals": {
         "gmv": 70.04,
         "units": 2,
-        "views": 432668,
-        "streams": 365
+        "views": 486609,
+        "streams": 384
       },
       "lives": [
         {
@@ -634,14 +634,14 @@
     },
     "month": {
       "range": "2026-11-28 to 2026-12-27",
-      "total": 512,
-      "total_count": 512,
+      "total": 531,
+      "total_count": 531,
       "truncated": false,
       "totals": {
         "gmv": 228.62,
         "units": 5,
-        "views": 750975,
-        "streams": 512
+        "views": 804916,
+        "streams": 531
       },
       "lives": [
         {
@@ -948,14 +948,14 @@
     },
     "60d": {
       "range": "2026-10-29 to 2026-12-27",
-      "total": 775,
-      "total_count": 775,
+      "total": 794,
+      "total_count": 794,
       "truncated": false,
       "totals": {
         "gmv": 296.45,
         "units": 8,
-        "views": 1692838,
-        "streams": 775
+        "views": 1746779,
+        "streams": 794
       },
       "lives": [
         {
@@ -1263,7 +1263,7 @@
     "90d": {
       "range": "2026-09-29 to 2026-12-27",
       "total": 1000,
-      "total_count": 1246,
+      "total_count": 1265,
       "truncated": true,
       "totals": {
         "gmv": 6850.3,
