@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T07:20:00+00:00",
+  "updated_at": "2027-01-02T07:20:00+00:00",
   "items": [
     {
       "metric": "LIVE GMV",
@@ -17,7 +17,7 @@
       "pct": -98.0,
       "direction": "down",
       "effect": "With 7 samples delivered and 5 shipped, seeded creator content should stay depressed for 2 to 3 weeks.",
-      "action": "Work the 107 requests sitting in To Review in daily batches and ship approved samples within 48 hours."
+      "action": "Work the 101 requests sitting in To Review in daily batches and ship approved samples within 48 hours."
     },
     {
       "metric": "Samples shipped",
@@ -25,7 +25,7 @@
       "prior": 184.0,
       "pct": -97.3,
       "direction": "down",
-      "effect": "Shipping fell for a third week (379, 184, 5) while 0 requests are Ready to Ship and 160 of 300 have expired.",
+      "effect": "Shipping fell for a third week (379, 184, 5) while 0 requests are Ready to Ship and 163 of 300 have expired.",
       "action": "Assign the sample queue to a named daily owner and report shipped count against approvals."
     },
     {
@@ -34,7 +34,7 @@
       "prior": 379.0,
       "pct": -47.5,
       "direction": "down",
-      "effect": "Requests declined for a third week (742, 379, 199) while 160 of 300 expired, so creator demand is lapsing unanswered.",
+      "effect": "Requests declined for a third week (742, 379, 199) while 163 of 300 expired and 101 sit unworked.",
       "action": "Apply a 48-hour decision rule to the To Review queue so inbound interest stops expiring unanswered."
     },
     {
