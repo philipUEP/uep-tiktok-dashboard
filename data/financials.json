@@ -1,7 +1,7 @@
 {
   "_provenance": {
     "source": "Cruva REST API /shop/stats, /ads/campaigns, /timeseries/products, /shop/skus",
-    "pulled_on": "2027-01-01",
+    "pulled_on": "2027-01-02",
     "note": "Operational P&L view. COGS is not populated in Cruva, so no gross-profit line is computed; the net line excludes COGS."
   },
   "cogs": {
@@ -224,7 +224,7 @@
         },
         {
           "product_id": "1729387931860635867",
-          "product_name": "Cafe Du Chateau 34oz French Press Coffee Maker, 304 Stainless Steel Body with Handle, BPA-Free, Thermal Lid, 4-Level Filtration System, Thick Heat-Resistant Glass Carafe, 1.75 lbs, Detailed Instructions, Lifetime Replacement Guarantee",
+          "product_name": "Cafe Du Chateau 34oz French Press Coffee Maker Machine, 304 Stainless Steel Body with Handle, BPA-Free, Thermal Lid, 4-Level Filter Strainer System, Thick Heat-Resistant Glass Carafe, 1.75 lbs, Detailed Instructions, Lifetime Replacement Guarantee",
           "price": 37.99,
           "total_gmv": 0,
           "share_pct": 0.0,
@@ -669,7 +669,7 @@
         },
         {
           "product_id": "1729387931860635867",
-          "product_name": "Cafe Du Chateau 34oz French Press Coffee Maker, 304 Stainless Steel Body with Handle, BPA-Free, Thermal Lid, 4-Level Filtration System, Thick Heat-Resistant Glass Carafe, 1.75 lbs, Detailed Instructions, Lifetime Replacement Guarantee",
+          "product_name": "Cafe Du Chateau 34oz French Press Coffee Maker Machine, 304 Stainless Steel Body with Handle, BPA-Free, Thermal Lid, 4-Level Filter Strainer System, Thick Heat-Resistant Glass Carafe, 1.75 lbs, Detailed Instructions, Lifetime Replacement Guarantee",
           "price": 37.99,
           "total_gmv": 0,
           "share_pct": 0.0,
@@ -1059,7 +1059,7 @@
         },
         {
           "product_id": "1729387931860635867",
-          "product_name": "Cafe Du Chateau 34oz French Press Coffee Maker, 304 Stainless Steel Body with Handle, BPA-Free, Thermal Lid, 4-Level Filtration System, Thick Heat-Resistant Glass Carafe, 1.75 lbs, Detailed Instructions, Lifetime Replacement Guarantee",
+          "product_name": "Cafe Du Chateau 34oz French Press Coffee Maker Machine, 304 Stainless Steel Body with Handle, BPA-Free, Thermal Lid, 4-Level Filter Strainer System, Thick Heat-Resistant Glass Carafe, 1.75 lbs, Detailed Instructions, Lifetime Replacement Guarantee",
           "price": 37.99,
           "total_gmv": 37.99,
           "share_pct": 0.2,
@@ -1449,7 +1449,7 @@
         },
         {
           "product_id": "1729387931860635867",
-          "product_name": "Cafe Du Chateau 34oz French Press Coffee Maker, 304 Stainless Steel Body with Handle, BPA-Free, Thermal Lid, 4-Level Filtration System, Thick Heat-Resistant Glass Carafe, 1.75 lbs, Detailed Instructions, Lifetime Replacement Guarantee",
+          "product_name": "Cafe Du Chateau 34oz French Press Coffee Maker Machine, 304 Stainless Steel Body with Handle, BPA-Free, Thermal Lid, 4-Level Filter Strainer System, Thick Heat-Resistant Glass Carafe, 1.75 lbs, Detailed Instructions, Lifetime Replacement Guarantee",
           "price": 37.99,
           "total_gmv": 74.1,
           "share_pct": 0.3,
@@ -1656,7 +1656,7 @@
       "volume": {
         "orders": 1893,
         "units_sold": 2036.0,
-        "creators": 864,
+        "creators": 865,
         "samples_delivered": 817,
         "video_views": 3494689
       },
@@ -1916,7 +1916,7 @@
         },
         {
           "product_id": "1729387931860635867",
-          "product_name": "Cafe Du Chateau 34oz French Press Coffee Maker, 304 Stainless Steel Body with Handle, BPA-Free, Thermal Lid, 4-Level Filtration System, Thick Heat-Resistant Glass Carafe, 1.75 lbs, Detailed Instructions, Lifetime Replacement Guarantee",
+          "product_name": "Cafe Du Chateau 34oz French Press Coffee Maker Machine, 304 Stainless Steel Body with Handle, BPA-Free, Thermal Lid, 4-Level Filter Strainer System, Thick Heat-Resistant Glass Carafe, 1.75 lbs, Detailed Instructions, Lifetime Replacement Guarantee",
           "price": 37.99,
           "total_gmv": 74.1,
           "share_pct": 0.1,
